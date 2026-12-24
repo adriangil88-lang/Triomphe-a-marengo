@@ -1,0 +1,35 @@
+k01_d|||if(k==='d'||k==='D'){docs(true);return;}|||if(k==='d'){docs(true);return;}
+k02_r|||if(k==='r'||k==='R'){replay();return;}|||if(k==='r'){replay();return;}
+k03_zoom|||else if(k==='+'||k==='=')zoomAt(1.3);else if(k==='-')zoomAt(1/1.3)|||else if(k==='+'||k==='=')zoomAt(1.25);else if(k==='-')zoomAt(1/1.3)
+k04_zoomout|||else if(k==='-')zoomAt(1/1.3)|||else if(k==='-')zoomAt(1/1.25)
+k05_fit|||k==='0'||k==='f'||k==='F'|||k==='0'||k==='f'
+k06_t|||else if(k==='t'||k==='T')trToggle()|||else if(k==='t')trToggle()
+k07_o|||else if(k==='o'||k==='O')east()|||else if(k==='o')east()
+k08_3|||else if(k==='3')vista3d()|||else if(k==='4')vista3d()
+k09_enter|||else if(k==='Enter')fin();|||else if(k==='Enter'&&!e.shiftKey&&false)fin();
+k10_textarea|||if(/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||'')))return;|||if(/INPUT|SELECT/.test((e.target.tagName||'')))return;
+k11_select|||if(/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||'')))return;|||if(/INPUT|TEXTAREA/.test((e.target.tagName||'')))return;
+k12_modal9|||if(/^[1-9]$/.test(k)&&modalKeys&&modalKeys[+k-1])|||if(/^[1-8]$/.test(k)&&modalKeys&&modalKeys[+k-1])
+k13_modalidx|||modalKeys[+k-1]();return;}|||modalKeys[+k-1]();}
+k14_menu|||if(!$('menu').hidden){menu(false);return;}|||if(!$('menu').hidden){menu(false);}
+k15_esc_sel|||if(!c&&g){sel=[];|||if(g){sel=[];
+k16_esc_list|||['ajustes','partidas','reglas','tuto','zcard','zloc','train','online']|||['ajustes','partidas','reglas','tuto','zcard','zloc','online']
+k17_a|||else if(k==='a'||k==='A')ajustes()|||else if(k==='a')ajustes()
+k18_h|||else if(k==='h'||k==='H')reglas(true)|||else if(k==='h')reglas(true)
+k19_u|||if(k==='u'||k==='U')undo();|||if(k==='u')undo();
+t01_msg|||Termina o abandona la partida antes de entrenar.|||Termina la partida antes de entrenar.
+t02_over|||if(g&&!g.s.over&&!quiet)|||if(g&&!quiet)
+t03_stopflag|||while(!trainStopFlag&&(!ms|||while((!ms
+t04_inf|||(!ms||Date.now()-t0<ms)|||(Date.now()-t0<ms)
+t05_wins|||if(r.winner==='A')wa++;else wf++;|||if(r.winner==='A')wf++;else wa++;
+t06_text|||Terminado: ${n} partidas (Austria ${wa} · Francia ${wf})|||Terminado: ${n} partidas (Austria ${wf} · Francia ${wa})
+t07_aiP|||if(ai)ai.P=window.TAMAI.loadParams(params);|||
+t08_save|||store.set('tam.P2',JSON.stringify(params));training=false;|||training=false;
+t09_fill|||$('tr-fill').style.width='0';|||$('tr-fill').style.width='5%';
+t10_bar|||ms?Math.min(100,(Date.now()-t0)/ms*100)+'%':'100%'|||ms?Math.min(100,(Date.now()-t0)/ms*50)+'%':'100%'
+t12_auto|||entrena(45000,true)|||entrena(40000,true)
+t13_autoq|||if(cfg.autotrain&&!online&&!training)|||if(!online&&!training)
+t14_btns|||$('tr-go').disabled=true;$('tr-stop').disabled=false;|||$('tr-stop').disabled=false;
+t15_info|||La IA lleva ${P.gen} partidas de autoentrenamiento.|||La IA lleva ${P.gen} partidas.
+t16_prog|||total acumulado ${params.gen}|||total acumulado ${n}
+t11_reset|||window.TAMAI.loadParams(window.TAMPRE);trainInfo();}|||window.TAMAI.loadParams(window.TAMPRE);}

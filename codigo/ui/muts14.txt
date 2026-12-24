@@ -1,0 +1,32 @@
+m01_camoff|||if(!cfg.cam||!locs||!locs.length)return;|||if(!locs||!locs.length)return;
+m02_w|||Math.max(300,x1-x0+340)|||Math.max(300,x1-x0+320)
+m03_h|||Math.max(300,y1-y0+340)|||Math.max(300,y1-y0+300)
+m04_kmin|||Math.max(0.3,Math.min(0.9,Math.min(r.width/w,r.height/h)))|||Math.max(0.25,Math.min(0.9,Math.min(r.width/w,r.height/h)))
+m05_kmax|||Math.max(0.3,Math.min(0.9,Math.min(r.width/w,r.height/h)))|||Math.max(0.3,Math.min(1,Math.min(r.width/w,r.height/h)))
+m06_dur250|||centerOn((x0+x1)/2,(y0+y1)/2,k,Math.max(250,ms||420));|||centerOn((x0+x1)/2,(y0+y1)/2,k,Math.max(200,ms||420));
+m07_dur420|||centerOn((x0+x1)/2,(y0+y1)/2,k,Math.max(250,ms||420));|||centerOn((x0+x1)/2,(y0+y1)/2,k,Math.max(250,ms||380));
+m08_cy|||centerOn((x0+x1)/2,(y0+y1)/2,k,|||centerOn((x0+x1)/2,y0,k,
+m09_kmax2|||Math.min(r.width/w,r.height/h)))|||Math.max(r.width/w,r.height/h)))
+m11_id0|||ad(c.ids);if(c.id!=null)ad([c.id]);|||ad(c.ids);if(c.id)ad([c.id]);
+m12_off|||if(c.k==='off'&&c.d)L.push(c.d.loc);|||
+m13_asl0|||if(c.k==='asl'&&c.loc!=null)L.push(c.loc);|||if(c.k==='asl'&&c.loc)L.push(c.loc);
+m14_to0|||if(s&&s.to!=null)L.push(s.to);|||if(s&&s.to)L.push(s.to);
+m15_ab|||L.push(a.a,a.b);|||L.push(a.a);
+m16_filter|||return L.filter(x=>x!=null);|||return L;
+m17_ckmax|||const nk=k||Math.max(view.k,0.5);|||const nk=k||Math.min(view.k,0.5);
+m18_ms380|||(ms||380)|||(ms||400)
+m19_ease|||e=1-Math.pow(1-u,3);view.x|||e=u;view.x
+m20_auto|||if(loc!=null&&view.k<0.3){|||if(loc!=null&&view.k<=0.3){
+m21_auto5|||centerOn(l.ax,l.ay,0.5);}}|||centerOn(l.ax,l.ay,0.6);}}
+m22_k0|||const nk=k||Math.max(view.k,0.5);|||const nk=k===undefined?Math.max(view.k,0.5):k;
+m23_cancel|||svg.addEventListener('pointerdown',e=>{anim++;|||svg.addEventListener('pointerdown',e=>{
+m24_live420|||camTo(L,dur(420));await wait(dur(560));|||camTo(L,dur(400));await wait(dur(560));
+m25_focus|||if(L.length){focus=L[L.length-1];drawHi();camTo(L,dur(420));|||if(L.length){focus=L[0];drawHi();camTo(L,dur(420));
+m26_rep420|||if(f.locs.length)camTo(f.locs,rdur(420));|||if(f.locs.length)camTo(f.locs,rdur(400));
+m27_repall|||if(f.locs.length)camTo(f.locs,rdur(420));|||camTo(f.locs,rdur(420));
+m28_3d900|||900 / (k || 0.5)|||800 / (k || 0.5)
+m29_3dmin|||Math.max(minD, Math.min(fitDist(), 900 / (k || 0.5)))|||Math.max(minD, Math.max(fitDist(), 900 / (k || 0.5)))
+m30_3dms|||goTo(bx, by, Math.max(minD, Math.min(fitDist(), 900 / (k || 0.5))), ms || 420);|||goTo(bx, by, Math.max(minD, Math.min(fitDist(), 900 / (k || 0.5))), ms || 300);
+m31_is3|||function centerOn(x,y,k,ms){if(is3&&v3)return v3.centerOn(x,y,k,ms);|||function centerOn(x,y,k,ms){
+m32_uniq|||const pts=[...new Set(locs)].map(l=>g.d.loc[l]).filter(Boolean);|||const pts=[...new Set(locs)].map(l=>g.d.loc[l]);
+m33_minD|||Math.max(minD, Math.min(fitDist()|||Math.max(200, Math.min(fitDist()

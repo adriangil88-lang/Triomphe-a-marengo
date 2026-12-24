@@ -1,0 +1,18 @@
+c01_prefixexp|||if(k&&k.indexOf('tam.')===0)o.data[k]=localStorage.getItem(k);|||if(k)o.data[k]=localStorage.getItem(k);
+c02_prefiximp|||if(k.indexOf('tam.')!==0)continue;store.set(k,o.data[k]);|||store.set(k,o.data[k]);
+c03_app|||o.app!=='tam'||!o.data|||!o.data
+c04_nodata|||if(!o||o.app!=='tam'||!o.data)throw|||if(!o||o.app!=='tam')throw
+c05_count|||toast(n+' datos restaurados|||toast((n+1)+' datos restaurados
+c06_nostore|||store.set(k,o.data[k]);n++;|||try{localStorage.setItem(k,o.data[k]);}catch(e){}n++;
+c07_noreload|||setTimeout(()=>location.reload(),900);}catch(e){toast('No se pudo importar|||}catch(e){toast('No se pudo importar
+c08_version|||{app:'tam',v:1,t:Date.now(),data:{}}|||{app:'tam',v:2,t:Date.now(),data:{}}
+c09_filename|||a.download='marengo-copia-'+new Date().toISOString().slice(0,10)+'.json'|||a.download='marengo-copia-'+new Date().toISOString().slice(0,9)+'.json'
+c10_toasterr|||toast('No se pudo importar: '+e.message,4500)|||void 0
+c11_nofile|||const f=i.files[0];if(!f)return;|||const f=i.files[0];
+c12_miss|||const miss=!store.get('tam.tuto')&&!store.get('tam.slots')&&!store.get('tam.P2')&&!store.get('tam.save')&&!store.get('tam.cfg');|||const miss=!store.get('tam.tuto')&&!store.get('tam.slots')&&!store.get('tam.P2')&&!store.get('tam.save');
+c13_loop|||&&!sessionStorage.getItem('tam.rest')|||
+c14_restore|||for(const k in all)try{localStorage.setItem(k,all[k]);}catch(e){}location.reload();|||location.reload();
+c15_sync|||if(v!=null&&all[k]!==v)idb.put(k,v);|||if(v!=null&&all[k]===v)idb.put(k,v);
+c16_idbput|||else tx.objectStore('kv').put(v,k);|||else tx.objectStore('kv').put(v,k+'x');
+c17_exportval|||o.data[k]=localStorage.getItem(k)|||o.data[k]=localStorage.getItem(k).slice(0,100000)
+c18_exporttoast|||toast('Copia de seguridad generada',3000);|||

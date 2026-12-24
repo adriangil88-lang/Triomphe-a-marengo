@@ -1,0 +1,23 @@
+g01_thresh|||if(Math.hypot(dx,dy)>6)moved=true;|||if(Math.hypot(dx,dy)>8)moved=true;
+g02_thresh0|||if(Math.hypot(dx,dy)>6)moved=true;|||if(Math.hypot(dx,dy)>=0)moved=true;
+g03_panx|||view.x=start.vx+dx;view.y=start.vy+dy;|||view.x=start.vx+dx;view.y=start.vy+dy*0.9;
+g04_pinchk|||pinch.k*d/pinch.d|||pinch.k*Math.sqrt(d/pinch.d)
+g05_pinchmax|||const nk=Math.max(0.08,Math.min(2.2,pinch.k*d/pinch.d))|||const nk=Math.max(0.08,Math.min(2.5,pinch.k*d/pinch.d))
+g06_pinchmin|||const nk=Math.max(0.08,Math.min(2.2,pinch.k*d/pinch.d))|||const nk=Math.max(0.1,Math.min(2.2,pinch.k*d/pinch.d))
+g07_pinchmid|||const cx=(a.x+b.x)/2-r.left,cy=(a.y+b.y)/2-r.top;const pcx=pinch.cx-r.left|||const cx=(a.x+b.x)/2-r.left,cy=pinch.cy-r.top;const pcx=pinch.cx-r.left
+g08_rest|||start={x:q.x,y:q.y,vx:view.x,vy:view.y};moved=true;}if(!ptrs.size)start=null;});|||if(!ptrs.size)start=null;});
+g09_restup|||if(was&&ptrs.size===1){const q=[...ptrs.values()][0];start={x:q.x,y:q.y,vx:view.x,vy:view.y};moved=true;}|||
+g10_dbl|||zoomAt(1.8,e.clientX-r.left,e.clientY-r.top);});|||zoomAt(1.5,e.clientX-r.left,e.clientY-r.top);});
+g11_dblobj|||(lastObjTap&&performance.now()-lastObjTap<700)|||false
+g12_wheel|||zoomAt(e.deltaY<0?1.2:1/1.2,|||zoomAt(e.deltaY<0?1.25:1/1.25,
+g13_wheelsign|||zoomAt(e.deltaY<0?1.2:1/1.2,|||zoomAt(e.deltaY>0?1.2:1/1.2,
+g14_dtap|||now-lastTap.t<380|||now-lastTap.t<250
+g15_dtap2|||now-lastTap.t<380|||now-lastTap.t<600
+g16_toggle|||else if(sel.length<3)sel.push(id);|||else if(sel.length<4)sel.push(id);
+g17_samepos|||first.loc===p.loc&&first.pos===p.pos&&p.loc!=null|||first.loc===p.loc&&p.loc!=null
+g18_enemy|||if(p.side!==H){focus=p.loc;sel=[];dests=[];mode='idle';render();return;}|||if(p.side!==H){focus=p.loc;dests=[];mode='idle';render();return;}
+g19_locsel|||focus=id;sel=[];dests=[];mode='idle';render();autoView(id);}|||focus=id;dests=[];mode='idle';render();autoView(id);}
+g20_cancel|||svg.addEventListener('pointercancel',e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;|||svg.addEventListener('pointercancel',e=>{if(ptrs.size<2)pinch=null;
+g21_zoomat|||const nk=Math.max(0.08,Math.min(2.2,view.k*f));const real=nk/view.k;view.x=cx-(cx-view.x)*real;view.y=cy-(cy-view.y)*real;|||const nk=Math.max(0.08,Math.min(2.2,view.k*f));const real=nk/view.k;view.x=cx-(cx-view.x)*real;
+g22_tip|||pieza oculta'}${p.side==='F'&&!p.org&&mine?' · desorganizada':''}<br>Locale ${p.loc}|||pieza oculta'}${p.side==='F'&&!p.org&&mine?' · desorganizada':''}<br>Zona ${p.loc}
+g23_card|||if(!de&&pe&&dtap('p'+pe.getAttribute('data-pid')))return showCard|||if(!de&&pe&&dtap('q'+pe.getAttribute('data-pid')))return showCard

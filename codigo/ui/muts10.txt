@@ -1,0 +1,15 @@
+d01_scope|||x.id===($('dsel').value||pdfId)|||x.id===pdfId
+d02_cap|||while(dRes.length<400)|||while(dRes.length<399)
+d03_snip|||s.slice(Math.max(0,a-45),a)|||s.slice(Math.max(0,a-44),a)
+d04_snipz|||s.slice(z,z+60)|||s.slice(z,z+59)
+d05_zoom|||ZS=[0.6,0.8,1,1.25,1.5,2,2.5,3]|||ZS=[0.6,0.8,1,1.25,1.5,2,2.5,2.8]
+d06_wrap|||dCur=(i+dRes.length)%dRes.length|||dCur=Math.max(0,Math.min(dRes.length-1,i))
+d07_none|||R.innerHTML=dRes.length?'':'<div>Sin resultados.</div>'|||R.innerHTML=dRes.length?'':'<div>Sin resultado.</div>'
+d08_cnt|||dRes.length>=400?'+':''|||dRes.length>400?'+':''
+d09_first|||if(dRes.length)dir(0);else|||if(dRes.length)dir(1);else
+d10_step|||pos=i+Math.max(1,q.length)|||pos=i+1
+d11_nth|||nth:k++|||nth:0
+d12_page|||page:pi+1|||page:pi
+d13_cnt0|||'0 resultados'|||'0 resultado'
+d14_docsel|||pdfOpen(sel.value,1);if($('dq')|||pdfOpen(sel.value,1);if(false&&$('dq')
+d15_seq|||const my=++showTok;|||const my=showTok;

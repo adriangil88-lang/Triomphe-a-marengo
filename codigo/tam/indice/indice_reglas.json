@@ -1,0 +1,6510 @@
+[
+{
+"i": 0,
+"p": 1,
+"s": null,
+"h": "957bb3ffd571",
+"t": "Northern Italy, 1800, during the War of the",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 1,
+"p": 1,
+"s": null,
+"h": "798a46f1ed8c",
+"t": "Bernard Pass in mid-May.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 2,
+"p": 1,
+"s": null,
+"h": "373281ad22ad",
+"t": "After cutting the Austrian line of communications by",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 3,
+"p": 1,
+"s": null,
+"h": "d20c2d5d8abb",
+"t": "However, deceived by a local double agent, Bonaparte",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 4,
+"p": 1,
+"s": null,
+"h": "66a0b4492f4a",
+"t": "On 14 June, Melas launched an early morning",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 5,
+"p": 1,
+"s": null,
+"h": "060a6bad2078",
+"t": "The Austrian assaults against the French center at",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 6,
+"p": 1,
+"s": null,
+"h": "6fca1b06387f",
+"t": "But it was only at 10:00 am that",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 7,
+"p": 1,
+"s": null,
+"h": "a5f5dc63baa0",
+"t": "Meanwhile, the Austrian left had taken Castelceriolo and,",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 8,
+"p": 1,
+"s": null,
+"h": "416b01af7b93",
+"t": "By 2:30 pm the French were withdrawing steadily",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 9,
+"p": 1,
+"s": null,
+"h": "782e4109430c",
+"t": "With the French outnumbered and driven from their",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 10,
+"p": 1,
+"s": null,
+"h": "a00c85a2a4f1",
+"t": "Melas, 71 years old and slightly wounded, handed",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 11,
+"p": 1,
+"s": null,
+"h": "1a0bdb4d5128",
+"t": "However, Desaix’s arrival around 5:30 pm stabilized the",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 12,
+"p": 1,
+"s": null,
+"h": "c38b9c7ca9b0",
+"t": "When the pursuing Austrian troops arrived, heavy musketry",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 13,
+"p": 1,
+"s": null,
+"h": "d1ed08dc0d09",
+"t": "The French casualties were on the order of",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 14,
+"p": 1,
+"s": null,
+"h": "ef4c5993a1be",
+"t": "The Battle of Marengo sealed une victoire politique",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 15,
+"p": 1,
+"s": null,
+"h": "dc292d6e5812",
+"t": "Although a last-gasp victory in reality, Marengo was",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 16,
+"p": 2,
+"s": "1 Introduction",
+"h": "1d9eafb4cedf",
+"t": "TRIOMPHE À MARENGO is a two-player game based",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 17,
+"p": 2,
+"s": "1 Introduction",
+"h": "9fefa9b7d9bf",
+"t": "In the game, the French army occupies the",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 18,
+"p": 2,
+"s": "1 Introduction",
+"h": "4fbff845ab81",
+"t": "The Austrian army enters the map from the",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 19,
+"p": 2,
+"s": "1 Introduction",
+"h": "bae14f17e361",
+"t": "The Austrians must drive hard and fast to",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 20,
+"p": 2,
+"s": "1 Introduction",
+"h": "f4122972d50f",
+"t": "The game’s visual style and color scheme is",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 21,
+"p": 2,
+"s": "1 Introduction",
+"h": "3e1e00642d64",
+"t": "The game includes the following components:",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 22,
+"p": 2,
+"s": "1 Introduction",
+"h": "1326039fe515",
+"t": "One game board.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 23,
+"p": 2,
+"s": "1 Introduction",
+"h": "26d6f9f5ba64",
+"t": "80 rectangular red and blue wooden blocks.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 24,
+"p": 2,
+"s": "1 Introduction",
+"h": "fb2029ae6ff9",
+"t": "12 red and 15 blue tokens for tracking",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 25,
+"p": 2,
+"s": "1 Introduction",
+"h": "89821584a684",
+"t": "One black token for tracking time.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 26,
+"p": 2,
+"s": "1 Introduction",
+"h": "b654541021cb",
+"t": "This rules booklet.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 27,
+"p": 2,
+"s": "1 Introduction",
+"h": "06a192ae304b",
+"t": "Special Note: Players familiar with Bonaparte at Marengo",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 28,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "036ded09c544",
+"t": "The wooden blocks are the game’s playing pieces.",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 29,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "3189ae8e39dd",
+"t": "Color identifies army.",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 30,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "b2ffaf90e1c2",
+"t": "Each piece has a face marked with symbols.",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I2"
+]
+},
+{
+"i": 31,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "c919fae0f34c",
+"t": "The number of symbols is the piece’s strength.",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I2"
+]
+},
+{
+"i": 32,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "4fa5c9f56393",
+"t": "The kind of symbol is the piece’s type:",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I2"
+]
+},
+{
+"i": 33,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "d741649866f5",
+"t": "See the examples below: Generally, players can see",
+"estado": "cubierta",
+"anclas": [
+"audit6_leak.js",
+"audit6_vista.js",
+"audit24_nombres_direccion.js#N1"
+]
+},
+{
+"i": 34,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "7875863ca1e8",
+"t": "In certain situations the rules require a player",
+"estado": "cubierta",
+"anclas": [
+"audit24_nombres_direccion.js#N1",
+"audit22_asalto_robusto.js#D3",
+"audit18_retirada.js#R9"
+]
+},
+{
+"i": 35,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "a5ae0c8dd751",
+"t": "During play, pieces can be reduced in strength",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#W2",
+"audit15_asalto.js#R2",
+"audit12_bombardeo.js#B4",
+"audit18_retirada.js#R2"
+]
+},
+{
+"i": 36,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "3a3c64e7bf36",
+"t": "A piece is reduced by removing it and",
+"estado": "cubierta",
+"anclas": [
+"audit3.js"
+]
+},
+{
+"i": 37,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "fe454bd41199",
+"t": "(For example, a 3-strength infantry is reduced by",
+"estado": "ejemplo",
+"anclas": []
+},
+{
+"i": 38,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "b7c97460463f",
+"t": "A piece reduced to 0strength is removed without",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R6",
+"audit14_maniobra.js#W3"
+]
+},
+{
+"i": 39,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "8d84768fe140",
+"t": "The faces of reduced pieces and their replacements",
+"estado": "no_normativa",
+"motivo": "físico: sustitución de piezas"
+},
+{
+"i": 40,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "06f2e6f97579",
+"t": "At full strength, an infantry piece represents about",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 41,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "a1d387c3dfbc",
+"t": "The game’s morale tokens do not represent military",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 42,
+"p": 2,
+"s": "2 Playing Pieces",
+"h": "73e29227ab72",
+"t": "They exist solely to track morale (see section",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 43,
+"p": 2,
+"s": "3 The Game Map",
+"h": "cc98218142e5",
+"t": "The game map is overlaid with polygons.",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 44,
+"p": 2,
+"s": "3 The Game Map",
+"h": "349d0bf026a2",
+"t": "The polygons are locales.",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 45,
+"p": 2,
+"s": "3 The Game Map",
+"h": "86376c993934",
+"t": "Locales regulate pieces’ location and movement.",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 46,
+"p": 2,
+"s": "3 The Game Map",
+"h": "33f512853d21",
+"t": "Within a locale are multiple positions: The locale",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 47,
+"p": 2,
+"s": "3 The Game Map",
+"h": "d1135bc60c4d",
+"t": "Each locale side is an approach position.",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 48,
+"p": 2,
+"s": "3 The Game Map",
+"h": "d726e3dd9205",
+"t": "A piece in a locale occupies a specific",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I3"
+]
+},
+{
+"i": 49,
+"p": 2,
+"s": "3 The Game Map",
+"h": "c40921a3a8f9",
+"t": "That can be either in reserve or blocking",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I3"
+]
+},
+{
+"i": 50,
+"p": 2,
+"s": "3 The Game Map",
+"h": "62241d4c7e55",
+"t": "Multiple pieces can be in the same position.",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I3"
+]
+},
+{
+"i": 51,
+"p": 2,
+"s": "3 The Game Map",
+"h": "502d02c643d6",
+"t": "A locale is considered to be occupied by",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I3"
+]
+},
+{
+"i": 52,
+"p": 2,
+"s": "3 The Game Map",
+"h": "f6a350a86e7c",
+"t": "Pieces in the same position can be arranged",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 53,
+"p": 2,
+"s": "3 The Game Map",
+"h": "e6541cb83d5f",
+"t": "Locales are adjacent if they meet at parallel",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 54,
+"p": 2,
+"s": "3 The Game Map",
+"h": "829b074e0277",
+"t": "They are not adjacent if they meet only",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 55,
+"p": 2,
+"s": "3 The Game Map",
+"h": "2fd4bea3ec41",
+"t": "The approaches between adjacent locales are opposite approaches.",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 56,
+"p": 2,
+"s": "3 The Game Map",
+"h": "917350c3bab0",
+"t": "Approaches can be narrow or wide.",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R7"
+]
+},
+{
+"i": 57,
+"p": 2,
+"s": "3 The Game Map",
+"h": "f07bda5da474",
+"t": "To fully block an approach, at least two",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R7",
+"audit14_maniobra.js#B1"
+]
+},
+{
+"i": 58,
+"p": 2,
+"s": "3 The Game Map",
+"h": "a7764ea8d1b8",
+"t": "A wide approach blocked by a single piece",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#B1"
+]
+},
+{
+"i": 59,
+"p": 2,
+"s": "3 The Game Map",
+"h": "03f2701ee040",
+"t": "Locale symbols are explained below: Infantry and cavalry",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 60,
+"p": 2,
+"s": "3 The Game Map",
+"h": "fe964e615a1d",
+"t": "Assaults across them led by the matching piece",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 61,
+"p": 2,
+"s": "3 The Game Map",
+"h": "d1edbef1ee88",
+"t": "Artillery penalty.",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1",
+"audit15_asalto.js#S3"
+]
+},
+{
+"i": 62,
+"p": 2,
+"s": "3 The Game Map",
+"h": "c03ddcb896bb",
+"t": "Artillery cannot bombard or conduct assault defensive artillery",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1",
+"audit15_asalto.js#S3"
+]
+},
+{
+"i": 63,
+"p": 2,
+"s": "3 The Game Map",
+"h": "6018db01c865",
+"t": "Pieces can neither occupy nor cross it.",
+"estado": "sin_datos",
+"anclas": [
+"audit28_huecos_reglamento.js#G13"
+]
+},
+{
+"i": 64,
+"p": 2,
+"s": "3 The Game Map",
+"h": "e1295af439e8",
+"t": "Cavalry-obstructing.",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1",
+"audit15_asalto.js#S1",
+"audit35_ayuda.js#R9"
+]
+},
+{
+"i": 65,
+"p": 2,
+"s": "3 The Game Map",
+"h": "d9838a1468ad",
+"t": "When in the defending side’s approach, cavalry is",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1",
+"audit15_asalto.js#S1",
+"audit35_ayuda.js#R9"
+]
+},
+{
+"i": 66,
+"p": 2,
+"s": "3 The Game Map",
+"h": "7cedf96ef466",
+"t": "Locale capacity.",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R8",
+"audit25_inicio_indices.js#I3",
+"audit14_maniobra.js#L1",
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 67,
+"p": 2,
+"s": "3 The Game Map",
+"h": "5dd3e85d7e33",
+"t": "Pieces may not enter a locale (even to",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R8",
+"audit25_inicio_indices.js#I3",
+"audit14_maniobra.js#L1",
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 68,
+"p": 2,
+"s": "3 The Game Map",
+"h": "c76582bee67a",
+"t": "Main roads (top) and local roads (bottom).",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js",
+"audit35_ayuda.js#R3"
+]
+},
+{
+"i": 69,
+"p": 2,
+"s": "3 The Game Map",
+"h": "91e8c6cb1e37",
+"t": "Pieces can move up to three locales a",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js",
+"audit35_ayuda.js#R3"
+]
+},
+{
+"i": 70,
+"p": 2,
+"s": "3 The Game Map",
+"h": "3a634fba0dc5",
+"t": "French set-up.",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P",
+"audit25_inicio_indices.js#I2"
+]
+},
+{
+"i": 71,
+"p": 2,
+"s": "3 The Game Map",
+"h": "50beaaa84614",
+"t": "The symbol count is the piece count.",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P",
+"audit25_inicio_indices.js#I2"
+]
+},
+{
+"i": 72,
+"p": 2,
+"s": "3 The Game Map",
+"h": "f21a33802878",
+"t": "Objective line.",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M5",
+"audit35_ayuda.js#R15"
+]
+},
+{
+"i": 73,
+"p": 2,
+"s": "3 The Game Map",
+"h": "c7cdafb0a71c",
+"t": "Used in marginal victory conditions.",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M5",
+"audit35_ayuda.js#R15"
+]
+},
+{
+"i": 74,
+"p": 2,
+"s": "3 The Game Map",
+"h": "2e53dc736e6c",
+"t": "Approach direction.",
+"estado": "cubierta",
+"anclas": [
+"audit24_nombres_direccion.js#N2",
+"audit24_nombres_direccion.js#N3",
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 75,
+"p": 2,
+"s": "3 The Game Map",
+"h": "adee1bccfc3f",
+"t": "An arrow pointing west to east.",
+"estado": "cubierta",
+"anclas": [
+"audit24_nombres_direccion.js#N2",
+"audit24_nombres_direccion.js#N3",
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 76,
+"p": 2,
+"s": "3 The Game Map",
+"h": "7e6fae1dbc17",
+"t": "The Austrians can retreat east and the French",
+"estado": "cubierta",
+"anclas": [
+"audit24_nombres_direccion.js#N2",
+"audit24_nombres_direccion.js#N3",
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 77,
+"p": 2,
+"s": "3 The Game Map",
+"h": "8d5a614dfc65",
+"t": "All the remaining map artwork (towns, swamps, elevation",
+"estado": "no_normativa",
+"motivo": "decorativo"
+},
+{
+"i": 78,
+"p": 3,
+"s": "4 Set-up",
+"h": "aeaa4d2a716f",
+"t": "(1) On the time track (PISTE HORAIRE), put",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I2",
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 79,
+"p": 3,
+"s": "4 Set-up",
+"h": "a3f0ce298aa9",
+"t": "(2) Put 3 French morale tokens in the",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I2",
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 80,
+"p": 3,
+"s": "4 Set-up",
+"h": "a27d4aee3525",
+"t": "(3) Put pieces face-up in the three set-up",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I2"
+]
+},
+{
+"i": 81,
+"p": 3,
+"s": "4 Set-up",
+"h": "ddad02120c07",
+"t": "Many pieces will be left over.",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 82,
+"p": 3,
+"s": "4 Set-up",
+"h": "538b5c5c425f",
+"t": "Left-over pieces are used as reduction replacements.",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 83,
+"p": 3,
+"s": "4 Set-up",
+"h": "b3211a959bc2",
+"t": "(4) Randomly shuffle the pieces from the French",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 84,
+"p": 3,
+"s": "4 Set-up",
+"h": "18a3b782e021",
+"t": "(The top of the game box can be",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 85,
+"p": 3,
+"s": "4 Set-up",
+"h": "6fb69241e1ad",
+"t": "Pieces are placed in reserve.",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 86,
+"p": 3,
+"s": "4 Set-up",
+"h": "d9d01aaf8160",
+"t": "The French player may look at the faces",
+"estado": "no_normativa",
+"motivo": "físico: sorteo con piezas"
+},
+{
+"i": 87,
+"p": 3,
+"s": "4 Set-up",
+"h": "d3863be57355",
+"t": "(5) Randomly shuffle as above, but this time",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 88,
+"p": 3,
+"s": "4 Set-up",
+"h": "ea36c0dda16b",
+"t": "The French player may look at the faces",
+"estado": "no_normativa",
+"motivo": "físico: sorteo con piezas"
+},
+{
+"i": 89,
+"p": 3,
+"s": "4 Set-up",
+"h": "0a8a62e188b9",
+"t": "(6) The Austrian player hides the faces of",
+"estado": "no_normativa",
+"motivo": "físico: sorteo con piezas"
+},
+{
+"i": 90,
+"p": 3,
+"s": "5 Sequence of Play",
+"h": "e66a98f10699",
+"t": "The game is played as a series of",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M5",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 91,
+"p": 3,
+"s": "5 Sequence of Play",
+"h": "da3858dd6181",
+"t": "Each represents one hour of historical time.",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M5",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 92,
+"p": 3,
+"s": "5 Sequence of Play",
+"h": "33f89755c499",
+"t": "In a round, each player takes a turn:",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M5",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 93,
+"p": 3,
+"s": "5 Sequence of Play",
+"h": "c355a739a40f",
+"t": "The time marker is then advanced one hour.",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M5",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 94,
+"p": 3,
+"s": "5 Sequence of Play",
+"h": "2e835c23a345",
+"t": "The game ends after the 9:00PM round.",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M5",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 95,
+"p": 3,
+"s": "5 Sequence of Play",
+"h": "e82f2bf085ab",
+"t": "In a player’s turn, they first perform any",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit13_turno.js#M1",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 96,
+"p": 3,
+"s": "6 Actions",
+"h": "81544e39b34f",
+"t": "In a player’s turn, actions are used to",
+"estado": "cubierta",
+"anclas": [
+"audit3.js"
+]
+},
+{
+"i": 97,
+"p": 3,
+"s": "6 Actions",
+"h": "50d4f15c119f",
+"t": "March actions have two types: off-road march (see",
+"estado": "cubierta",
+"anclas": [
+"audit3.js"
+]
+},
+{
+"i": 98,
+"p": 3,
+"s": "6 Actions",
+"h": "dbf2000467a4",
+"t": "Attack actions have three types: maneuver attack (see",
+"estado": "cubierta",
+"anclas": [
+"audit3.js"
+]
+},
+{
+"i": 99,
+"p": 3,
+"s": "6 Actions",
+"h": "059569edd6e9",
+"t": "One additional special action type of is organize",
+"estado": "cubierta",
+"anclas": [
+"audit3.js"
+]
+},
+{
+"i": 100,
+"p": 3,
+"s": "6 Actions",
+"h": "660c5c600944",
+"t": "A player gets a total of three (3)",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R1"
+]
+},
+{
+"i": 101,
+"p": 3,
+"s": "6 Actions",
+"h": "6baed7b703a0",
+"t": "Most actions require that a command be expended",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R2",
+"audit10_carreteras.js",
+"audit12_bombardeo.js#B2"
+]
+},
+{
+"i": 102,
+"p": 3,
+"s": "6 Actions",
+"h": "487ec3248b84",
+"t": "Exceptions are off-road marches that qualify as defensive",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R2",
+"audit10_carreteras.js",
+"audit12_bombardeo.js#B2"
+]
+},
+{
+"i": 103,
+"p": 3,
+"s": "6 Actions",
+"h": "b416c49176f8",
+"t": "Actions are performed sequentially.",
+"estado": "cubierta",
+"anclas": [
+"audit3.js"
+]
+},
+{
+"i": 104,
+"p": 3,
+"s": "6 Actions",
+"h": "6bdffe4cfde8",
+"t": "One must be completed before another can begin.",
+"estado": "cubierta",
+"anclas": [
+"audit3.js"
+]
+},
+{
+"i": 105,
+"p": 3,
+"s": "6 Actions",
+"h": "fc7233640afd",
+"t": "Once a piece has participated in an action",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js",
+"audit12_bombardeo.js#B1",
+"scen9.js"
+]
+},
+{
+"i": 106,
+"p": 3,
+"s": "6 Actions",
+"h": "d9b8f2fe95ef",
+"t": "There is one exception to this restriction: the",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D",
+"scen9.js"
+]
+},
+{
+"i": 107,
+"p": 3,
+"s": "6 Actions",
+"h": "57e1765b26a4",
+"t": "A piece that participates in an organize action",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D",
+"scen9.js"
+]
+},
+{
+"i": 108,
+"p": 3,
+"s": "6 Actions",
+"h": "4cadbb9e249a",
+"t": "No more than three (3) pieces can ever",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js",
+"audit14_maniobra.js#L1",
+"audit15_asalto.js#S2"
+]
+},
+{
+"i": 109,
+"p": 3,
+"s": "6 Actions",
+"h": "18f55904dcc4",
+"t": "Even lower limits apply to road marches (one",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js",
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 110,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "695692cb714e",
+"t": "A piece performing an off-road march action can",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 111,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "bbbc4d4c0036",
+"t": "An off-road march cannot be made into an",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 112,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "15163d341832",
+"t": "To make an off-road march together as a",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 113,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "b726993d5b2c",
+"t": "From reserve, a piece can off-road march as",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 114,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "28e86b9be3da",
+"t": "It may march into the reserve position in",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 115,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "7cea8f341e2c",
+"t": "It may march to block an approach of",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 116,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "baf533a08458",
+"t": "The locale opposite the approach must be enemyoccupied.",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 117,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "38ade0dcc311",
+"t": "The march can qualify as a defensive march",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js",
+"audit35_ayuda.js#R2"
+]
+},
+{
+"i": 118,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "bc9e41c1b290",
+"t": "From an approach, a piece can off-road march",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 119,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "2a17fb43aa6b",
+"t": "It may march into reserve in its own",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 120,
+"p": 3,
+"s": "7 Off-Road Marches",
+"h": "516850404ebc",
+"t": "It may march into reserve in the adjacent",
+"estado": "cubierta",
+"anclas": [
+"audit11_marcha.js"
+]
+},
+{
+"i": 121,
+"p": 3,
+"s": "8 Road Marches",
+"h": "cefaad67733f",
+"t": "A piece performing a road march action can",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 122,
+"p": 3,
+"s": "8 Road Marches",
+"h": "cf4df8dc5f81",
+"t": "The start locale, the approaches and locales crossed,",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 123,
+"p": 3,
+"s": "8 Road Marches",
+"h": "039bafde674c",
+"t": "(A piece starting or arriving at an intersection",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 124,
+"p": 3,
+"s": "8 Road Marches",
+"h": "e5be495deaec",
+"t": "An intersection does not break a road.",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 125,
+"p": 3,
+"s": "8 Road Marches",
+"h": "0a1f5b3cf57a",
+"t": "To road march, a piece must start its",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G02"
+]
+},
+{
+"i": 126,
+"p": 4,
+"s": "8 Road Marches",
+"h": "30bb03d30318",
+"t": "A single road march action can move exactly",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js",
+"audit35_ayuda.js#R3"
+]
+},
+{
+"i": 127,
+"p": 4,
+"s": "8 Road Marches",
+"h": "4403100ebb74",
+"t": "If, however, a piece marches entirely on main",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js",
+"audit35_ayuda.js#R3"
+]
+},
+{
+"i": 128,
+"p": 4,
+"s": "8 Road Marches",
+"h": "67e7475375ef",
+"t": "Historically, road marches were greatly complicated and slowed",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 129,
+"p": 4,
+"s": "8 Road Marches",
+"h": "98edcdd95e02",
+"t": "To simulate this, traffic limits are imposed at",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 130,
+"p": 4,
+"s": "8 Road Marches",
+"h": "e28b3c21364e",
+"t": "A crossing is where a road passes from",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 131,
+"p": 4,
+"s": "8 Road Marches",
+"h": "5c025f567929",
+"t": "(If there are multiple roads passing between a",
+"estado": "cubierta",
+"anclas": [
+"audit25_inicio_indices.js#I1"
+]
+},
+{
+"i": 132,
+"p": 4,
+"s": "8 Road Marches",
+"h": "aaf61ad33a4a",
+"t": "A piece marching by road counts off its",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 133,
+"p": 4,
+"s": "8 Road Marches",
+"h": "d235909f4526",
+"t": "In each step, a piece can either move",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 134,
+"p": 4,
+"s": "8 Road Marches",
+"h": "3e008c779297",
+"t": "Each crossing has a traffic limit.",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 135,
+"p": 4,
+"s": "8 Road Marches",
+"h": "3f63a19bb469",
+"t": "Only three pieces can march through a crossing",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 136,
+"p": 4,
+"s": "8 Road Marches",
+"h": "f97ff18e3f2e",
+"t": "This can force a piece to count off",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 137,
+"p": 4,
+"s": "8 Road Marches",
+"h": "eeb7cbd084af",
+"t": "The following example shows how pieces can be",
+"estado": "ejemplo",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 138,
+"p": 4,
+"s": "8 Road Marches",
+"h": "acd0b6f9a32b",
+"t": "Second, the artillery marches: on step 1 it",
+"estado": "ejemplo",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 139,
+"p": 4,
+"s": "8 Road Marches",
+"h": "e666f4db677e",
+"t": "Third, the 2-infantry marches: on step 1 and",
+"estado": "ejemplo",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 140,
+"p": 4,
+"s": "8 Road Marches",
+"h": "05295f9590f3",
+"t": "Last, the 3-infantry does not road march.",
+"estado": "ejemplo",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 141,
+"p": 4,
+"s": "8 Road Marches",
+"h": "bb013e04451f",
+"t": "It would have to use all three of",
+"estado": "ejemplo",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 142,
+"p": 4,
+"s": "8 Road Marches",
+"h": "015d6592d4a6",
+"t": "Pieces marching by road cannot march through the",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js"
+]
+},
+{
+"i": 143,
+"p": 4,
+"s": "8 Road Marches",
+"h": "763e2907d5ba",
+"t": "Traffic limits do not affect and are not",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G03"
+]
+},
+{
+"i": 144,
+"p": 4,
+"s": "8 Road Marches",
+"h": "b7525e52a98b",
+"t": "Traffic limits only affect and are affected by",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G03"
+]
+},
+{
+"i": 145,
+"p": 4,
+"s": "8 Road Marches",
+"h": "f2d3673c80be",
+"t": "A cavalry piece during a road march can",
+"estado": "cubierta",
+"anclas": [
+"audit20_ataque_carretera.js#P1",
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 146,
+"p": 4,
+"s": "8 Road Marches",
+"h": "fdcb4553f1f9",
+"t": "At the time such a step occurs, it",
+"estado": "cubierta",
+"anclas": [
+"audit20_ataque_carretera.js#P1",
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 147,
+"p": 4,
+"s": "8 Road Marches",
+"h": "5606770dde87",
+"t": "The road march can continue after a win",
+"estado": "hueco_conocido",
+"id": "PENDIENTE_G15"
+},
+{
+"i": 148,
+"p": 4,
+"s": "8 Road Marches",
+"h": "b1749934cc1b",
+"t": "Maneuver attacks during a road march are not",
+"estado": "cubierta",
+"anclas": [
+"audit20_ataque_carretera.js#P1"
+]
+},
+{
+"i": 149,
+"p": 4,
+"s": "8 Road Marches",
+"h": "d8e5d581e125",
+"t": "A road crossing cannot be used for more",
+"estado": "cubierta",
+"anclas": [
+"audit20_ataque_carretera.js#P2",
+"audit10_carreteras.js"
+]
+},
+{
+"i": 150,
+"p": 4,
+"s": "8 Road Marches",
+"h": "95f1d9dc8217",
+"t": "For traffic calculations, the cavalry is considered to",
+"estado": "cubierta",
+"anclas": [
+"audit20_ataque_carretera.js#P2",
+"audit10_carreteras.js"
+]
+},
+{
+"i": 151,
+"p": 4,
+"s": "8 Road Marches",
+"h": "6c8cce2e7229",
+"t": "At the end of a road march in",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G11"
+]
+},
+{
+"i": 152,
+"p": 4,
+"s": "8 Road Marches",
+"h": "c300538ec133",
+"t": "Apart from cavalry maneuver attacks, a piece moving",
+"estado": "cubierta",
+"anclas": [
+"audit10_carreteras.js",
+"audit20_ataque_carretera.js#P4"
+]
+},
+{
+"i": 153,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "28bb1a7b6159",
+"t": "A maneuver attack is a type of attack.",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 154,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "f089246f216d",
+"t": "It is an attempt to take an adjacent",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 155,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "609d565f65db",
+"t": "(A maneuver attack cannot be made if the",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 156,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "f523c093bdab",
+"t": "A maneuver attack can be performed as an",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 157,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "8591b9d53dff",
+"t": "A maneuver attack can be made from reserve",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 158,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "78dc6fb987d7",
+"t": "If from an approach, the attack must be",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 159,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "9ab2845f75e4",
+"t": "A maneuver attack must include infantry if the",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 160,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "2a89ba28c099",
+"t": "The attacker must reveal the face of one",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G05"
+]
+},
+{
+"i": 161,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "431b26471b57",
+"t": "(Cavalry-obstructing terrain in the attack approach is ignored.",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G05"
+]
+},
+{
+"i": 162,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "bafd916eff29",
+"t": "The maneuver attack procedure, with examples, is as",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 163,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "aaef328862dd",
+"t": "Attack declaration.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 164,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "8157af0d4dd4",
+"t": "The attacker names the attacking pieces for the",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1",
+"audit6_meta.js"
+]
+},
+{
+"i": 165,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "5b4d413e24ce",
+"t": "(He cannot name more than three pieces, since",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1",
+"audit6_meta.js"
+]
+},
+{
+"i": 166,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "44169b1d5a08",
+"t": "All the attacking pieces must occupy the same",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G04"
+]
+},
+{
+"i": 167,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "5adfcba85b93",
+"t": "The attack direction specifies the locale being attacked",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 168,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "1e351ebfb0ba",
+"t": "For a road march maneuver attack, the direction",
+"estado": "cubierta",
+"anclas": [
+"audit20_ataque_carretera.js#P2"
+]
+},
+{
+"i": 169,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "19b611eb73ad",
+"t": "The attack declaration implicitly defines the attack approach",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 170,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "7a0fdbd8fa74",
+"t": "Because they are implicit, they do not have",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#L1"
+]
+},
+{
+"i": 171,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "0e4b4779b43c",
+"t": "Defense response.",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#R1"
+]
+},
+{
+"i": 172,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "c7159cb5a10e",
+"t": "If the attack is from reserve in the",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#R1"
+]
+},
+{
+"i": 173,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "f3f55c9e9b4d",
+"t": "The defender cannot choose more responding pieces than",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#R1"
+]
+},
+{
+"i": 174,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "6139a77ca4b6",
+"t": "If the attack is from the attack approach,",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#R1"
+]
+},
+{
+"i": 175,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "e5f10005caf2",
+"t": "Result determination.",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#B1"
+]
+},
+{
+"i": 176,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "c099a3da1eff",
+"t": "The defender wins if the attack is blocked,",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#B1"
+]
+},
+{
+"i": 177,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "2c9b4f9c1344",
+"t": "The attack is blocked if either:",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#B1"
+]
+},
+{
+"i": 178,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "b558221faae8",
+"t": "The defense approach is fully blocked.",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#B1"
+]
+},
+{
+"i": 179,
+"p": 4,
+"s": "9 Maneuver Attacks",
+"h": "06c77c039f6e",
+"t": "The defense approach is partly blocked, and (1)",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#B1"
+]
+},
+{
+"i": 180,
+"p": 5,
+"s": "9 Maneuver Attacks",
+"h": "fd04560f9f1f",
+"t": "Attack completion.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 181,
+"p": 5,
+"s": "9 Maneuver Attacks",
+"h": "80ce188a2549",
+"t": "Completion is as follows:",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 182,
+"p": 5,
+"s": "9 Maneuver Attacks",
+"h": "a36640d7a90c",
+"t": "If the attacker won: All of the defender’s",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#W1"
+]
+},
+{
+"i": 183,
+"p": 5,
+"s": "9 Maneuver Attacks",
+"h": "eb675fc5dce1",
+"t": "All the attacking pieces advance into reserve in",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#W1"
+]
+},
+{
+"i": 184,
+"p": 5,
+"s": "9 Maneuver Attacks",
+"h": "99b357ec35b1",
+"t": "If the defender won: The defender’s pieces remain",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#V1"
+]
+},
+{
+"i": 185,
+"p": 5,
+"s": "9 Maneuver Attacks",
+"h": "fc5912a718f1",
+"t": "If the attack was from the attack approach,",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#V1"
+]
+},
+{
+"i": 186,
+"p": 5,
+"s": "9 Maneuver Attacks",
+"h": "e756d14a2ee3",
+"t": "If the attack was from reserve in the",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#V1"
+]
+},
+{
+"i": 187,
+"p": 5,
+"s": "10 Bombardment",
+"h": "8740ab0e8e85",
+"t": "A bombardment is a type of attack.",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1"
+]
+},
+{
+"i": 188,
+"p": 5,
+"s": "10 Bombardment",
+"h": "25d34970089f",
+"t": "Only an artillery piece can conduct bombardment.",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1"
+]
+},
+{
+"i": 189,
+"p": 5,
+"s": "10 Bombardment",
+"h": "45ba3e6c49ff",
+"t": "Bombardment is a two-action, twoturn process: a player",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B2",
+"audit12_bombardeo.js#B3"
+]
+},
+{
+"i": 190,
+"p": 5,
+"s": "10 Bombardment",
+"h": "eb960fcc704b",
+"t": "Neither bombardment declaration nor completion has a command",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B2"
+]
+},
+{
+"i": 191,
+"p": 5,
+"s": "10 Bombardment",
+"h": "4c1b36ca9359",
+"t": "Bombardment can be made only from an approach.",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1"
+]
+},
+{
+"i": 192,
+"p": 5,
+"s": "10 Bombardment",
+"h": "2c16d021d02a",
+"t": "The attack must be into the locale opposite",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1"
+]
+},
+{
+"i": 193,
+"p": 5,
+"s": "10 Bombardment",
+"h": "74f3c471f72b",
+"t": "Enemy pieces can be anywhere in the attacked",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1"
+]
+},
+{
+"i": 194,
+"p": 5,
+"s": "10 Bombardment",
+"h": "afa6ceb2436f",
+"t": "(An artillery piece in reserve cannot make a",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1"
+]
+},
+{
+"i": 195,
+"p": 5,
+"s": "10 Bombardment",
+"h": "eccf7ac4a17b",
+"t": "A bombardment attack is not permitted if there",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1"
+]
+},
+{
+"i": 196,
+"p": 5,
+"s": "10 Bombardment",
+"h": "ff7d2025b566",
+"t": "(An artillery penalty in the artillery’s approach is",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1"
+]
+},
+{
+"i": 197,
+"p": 5,
+"s": "10 Bombardment",
+"h": "072f920e25f9",
+"t": "A player can cancel his bombardment declaration before",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B5"
+]
+},
+{
+"i": 198,
+"p": 5,
+"s": "10 Bombardment",
+"h": "8c7acd32ea7e",
+"t": "It is automatically canceled if, for any reason,",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B3",
+"audit13_turno.js#M7"
+]
+},
+{
+"i": 199,
+"p": 5,
+"s": "10 Bombardment",
+"h": "94d90038bc1b",
+"t": "(Canceling a bombardment declaration before completing it leaves",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B5"
+]
+},
+{
+"i": 200,
+"p": 5,
+"s": "10 Bombardment",
+"h": "96fbd915b1ac",
+"t": "The bombardment attack procedure, with an example, is",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 201,
+"p": 5,
+"s": "10 Bombardment",
+"h": "e1bb516e18f0",
+"t": "Bombardment declaration.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 202,
+"p": 5,
+"s": "10 Bombardment",
+"h": "71d5c49f5e7b",
+"t": "The attacker names the bombarding artillery and turns",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B2"
+]
+},
+{
+"i": 203,
+"p": 5,
+"s": "10 Bombardment",
+"h": "7688ad96248e",
+"t": "Bombardment completion.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 204,
+"p": 5,
+"s": "10 Bombardment",
+"h": "274fa3b66b20",
+"t": "Completion is in the attacker’s next turn after",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B3"
+]
+},
+{
+"i": 205,
+"p": 5,
+"s": "10 Bombardment",
+"h": "60667e744edb",
+"t": "The defender chooses one of his pieces in",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B4"
+]
+},
+{
+"i": 206,
+"p": 5,
+"s": "10 Bombardment",
+"h": "e8ba81bf5037",
+"t": "First choice must be from the approach opposite",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B4"
+]
+},
+{
+"i": 207,
+"p": 5,
+"s": "10 Bombardment",
+"h": "16c358a80198",
+"t": "The piece is then reduced.",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B4"
+]
+},
+{
+"i": 208,
+"p": 5,
+"s": "10 Bombardment",
+"h": "6ef6f4cf4ab6",
+"t": "The artillery should be left face-up until the",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G01"
+]
+},
+{
+"i": 209,
+"p": 5,
+"s": "10 Bombardment",
+"h": "4301453029ac",
+"t": "(Completion has no effect if the defender has",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B4"
+]
+},
+{
+"i": 210,
+"p": 5,
+"s": "11 Assaults",
+"h": "3c8a66f00b0e",
+"t": "An assault is a type of attack.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2"
+]
+},
+{
+"i": 211,
+"p": 5,
+"s": "11 Assaults",
+"h": "fc58f883eb3f",
+"t": "It is an attempt to take an adjacent",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2"
+]
+},
+{
+"i": 212,
+"p": 5,
+"s": "11 Assaults",
+"h": "199e4a2a2ee8",
+"t": "(The enemy approach can be fully or partly",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2"
+]
+},
+{
+"i": 213,
+"p": 5,
+"s": "11 Assaults",
+"h": "d343093ab1a7",
+"t": "Pieces must be blocking an approach to make",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2"
+]
+},
+{
+"i": 214,
+"p": 5,
+"s": "11 Assaults",
+"h": "834c1f0a3b6f",
+"t": "The approach must be opposite the enemy-blocked approach",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2"
+]
+},
+{
+"i": 215,
+"p": 5,
+"s": "11 Assaults",
+"h": "932e9740c8ac",
+"t": "(Pieces in reserve cannot make an assault.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen6.js"
+]
+},
+{
+"i": 216,
+"p": 5,
+"s": "11 Assaults",
+"h": "5e4343e22e19",
+"t": "An assault must have at least one leading",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 217,
+"p": 5,
+"s": "11 Assaults",
+"h": "265fb643f228",
+"t": "It is not legal to declare an assault",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 218,
+"p": 5,
+"s": "11 Assaults",
+"h": "5d4a070923e0",
+"t": "After an assault lost by the attacker, no",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#C1",
+"audit28_huecos_reglamento.js#G06"
+]
+},
+{
+"i": 219,
+"p": 5,
+"s": "11 Assaults",
+"h": "36e70657deab",
+"t": "(This prevents a march even if the defender",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#C1",
+"audit28_huecos_reglamento.js#G06"
+]
+},
+{
+"i": 220,
+"p": 5,
+"s": "11 Assaults",
+"h": "cee8708b14a6",
+"t": "Not prevented is a maneuver attack or bombardment",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G06"
+]
+},
+{
+"i": 221,
+"p": 5,
+"s": "11 Assaults",
+"h": "a154bbf1d7bc",
+"t": "After an assault won by the attacker, no",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#C1",
+"audit28_huecos_reglamento.js#G07"
+]
+},
+{
+"i": 222,
+"p": 5,
+"s": "11 Assaults",
+"h": "b4b99a1c3d20",
+"t": "(Not prevented is later entry by off-road march.",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G07"
+]
+},
+{
+"i": 223,
+"p": 5,
+"s": "11 Assaults",
+"h": "2fd3bd643418",
+"t": "The assault resolution procedure, along with an example,",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1"
+]
+},
+{
+"i": 224,
+"p": 5,
+"s": "11 Assaults",
+"h": "639cd8fe4742",
+"t": "Assault declaration.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1"
+]
+},
+{
+"i": 225,
+"p": 5,
+"s": "11 Assaults",
+"h": "fa38efe75784",
+"t": "The attacker names the attack approach: the approach",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1"
+]
+},
+{
+"i": 226,
+"p": 5,
+"s": "11 Assaults",
+"h": "bc5fc39d1790",
+"t": "The opposite approach is the defense approach.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1"
+]
+},
+{
+"i": 227,
+"p": 5,
+"s": "11 Assaults",
+"h": "6931c4bf3dd5",
+"t": "The locale containing the attack approach is the",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1"
+]
+},
+{
+"i": 228,
+"p": 5,
+"s": "11 Assaults",
+"h": "91fc27cbdca5",
+"t": "The locale containing the defense approach is the",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1"
+]
+},
+{
+"i": 229,
+"p": 5,
+"s": "11 Assaults",
+"h": "b1077378cb6d",
+"t": "Defense pieces declaration.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1",
+"audit28_huecos_reglamento.js#G09"
+]
+},
+{
+"i": 230,
+"p": 5,
+"s": "11 Assaults",
+"h": "1746505c296f",
+"t": "All of the defender’s pieces in the defense",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1",
+"audit28_huecos_reglamento.js#G09"
+]
+},
+{
+"i": 231,
+"p": 5,
+"s": "11 Assaults",
+"h": "64196c9a0d05",
+"t": "From his assault pieces, the defender can select",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1",
+"audit28_huecos_reglamento.js#G09"
+]
+},
+{
+"i": 232,
+"p": 5,
+"s": "11 Assaults",
+"h": "56a0728298f6",
+"t": "Selection is governed as follows:",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 233,
+"p": 5,
+"s": "11 Assaults",
+"h": "7b9429e6e685",
+"t": "In a narrow approach, the defender can select",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1",
+"scen3.js"
+]
+},
+{
+"i": 234,
+"p": 5,
+"s": "11 Assaults",
+"h": "cf97fcb6cbff",
+"t": "Two leading pieces must be the same type.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1",
+"scen3.js"
+]
+},
+{
+"i": 235,
+"p": 5,
+"s": "11 Assaults",
+"h": "7cf832b46f20",
+"t": "Cavalry cannot lead if the defense approach is",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S1",
+"scen3.js"
+]
+},
+{
+"i": 236,
+"p": 6,
+"s": "11 Assaults",
+"h": "82e437b86c55",
+"t": "Attack pieces declaration.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"audit28_huecos_reglamento.js#G09"
+]
+},
+{
+"i": 237,
+"p": 6,
+"s": "11 Assaults",
+"h": "b9e76259b2e4",
+"t": "The attacker names which of his pieces in",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2"
+]
+},
+{
+"i": 238,
+"p": 6,
+"s": "11 Assaults",
+"h": "5b4d413e24ce",
+"t": "(He cannot name more than three pieces, since",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2"
+]
+},
+{
+"i": 239,
+"p": 6,
+"s": "11 Assaults",
+"h": "e9985b246ebe",
+"t": "From his assault pieces, the attacker must select",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 240,
+"p": 6,
+"s": "11 Assaults",
+"h": "eebfd06ecedd",
+"t": "Selection requirements are as follows:",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 241,
+"p": 6,
+"s": "11 Assaults",
+"h": "0bbb82c602db",
+"t": "In a narrow approach, the attacker must select",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 242,
+"p": 6,
+"s": "11 Assaults",
+"h": "cf97fcb6cbff",
+"t": "Two leading pieces must be the same type.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 243,
+"p": 6,
+"s": "11 Assaults",
+"h": "7cf832b46f20",
+"t": "Cavalry cannot lead if the defense approach is",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 244,
+"p": 6,
+"s": "11 Assaults",
+"h": "286e4a07c2b7",
+"t": "Each leading piece must have a strength of",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 245,
+"p": 6,
+"s": "11 Assaults",
+"h": "c73bd02f15fb",
+"t": "(The named assault pieces must include at least",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 246,
+"p": 6,
+"s": "11 Assaults",
+"h": "ed58ea8f4c3d",
+"t": "The attacker, unlike the defender, cannot select zero",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"scen3.js"
+]
+},
+{
+"i": 247,
+"p": 6,
+"s": "11 Assaults",
+"h": "f4d25ed56d09",
+"t": "(Pieces in the attack approach which are not",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S2",
+"audit22_asalto_robusto.js#D1"
+]
+},
+{
+"i": 248,
+"p": 6,
+"s": "11 Assaults",
+"h": "b466a991322f",
+"t": "Artillery defense.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 249,
+"p": 6,
+"s": "11 Assaults",
+"h": "96e17718ba20",
+"t": "The defender can choose to conduct an artillery",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S3",
+"audit22_asalto_robusto.js#D2"
+]
+},
+{
+"i": 250,
+"p": 6,
+"s": "11 Assaults",
+"h": "75fe7c7451cf",
+"t": "The defender’s assault pieces include an artillery piece.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S3",
+"audit22_asalto_robusto.js#D2"
+]
+},
+{
+"i": 251,
+"p": 6,
+"s": "11 Assaults",
+"h": "1033b5afa835",
+"t": "The artillery is not a leading piece.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S3",
+"audit22_asalto_robusto.js#D2"
+]
+},
+{
+"i": 252,
+"p": 6,
+"s": "11 Assaults",
+"h": "8b219be9e590",
+"t": "The artillery did not declare or complete a",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S3",
+"audit22_asalto_robusto.js#D2"
+]
+},
+{
+"i": 253,
+"p": 6,
+"s": "11 Assaults",
+"h": "6b6a9d9acff0",
+"t": "There is not an artillery penalty in the",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S3",
+"audit22_asalto_robusto.js#D2"
+]
+},
+{
+"i": 254,
+"p": 6,
+"s": "11 Assaults",
+"h": "56e8bd91e156",
+"t": "To conduct the defense, the defender briefly reveals",
+"estado": "cubierta",
+"anclas": [
+"audit22_asalto_robusto.js#D3"
+]
+},
+{
+"i": 255,
+"p": 6,
+"s": "11 Assaults",
+"h": "7bed2461235e",
+"t": "The attacker then chooses one of his leading",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S3",
+"audit22_asalto_robusto.js#D2"
+]
+},
+{
+"i": 256,
+"p": 6,
+"s": "11 Assaults",
+"h": "6500857d516b",
+"t": "Defense counter-attack.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 257,
+"p": 6,
+"s": "11 Assaults",
+"h": "25d2175853bd",
+"t": "The defender has the option to name counter-attacking",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 258,
+"p": 6,
+"s": "11 Assaults",
+"h": "b96d3de74384",
+"t": "If the defender does so, the following requirements",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 259,
+"p": 6,
+"s": "11 Assaults",
+"h": "18b83eb0447d",
+"t": "A counter-attacking piece cannot also be a leading",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 260,
+"p": 6,
+"s": "11 Assaults",
+"h": "db9ec647d140",
+"t": "In a narrow approach, the defender must name",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 261,
+"p": 6,
+"s": "11 Assaults",
+"h": "476cd832b1a6",
+"t": "Two counter-attacking pieces must be the same type.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 262,
+"p": 6,
+"s": "11 Assaults",
+"h": "c98a4363222b",
+"t": "Cavalry pieces cannot be named if the defense",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 263,
+"p": 6,
+"s": "11 Assaults",
+"h": "16f6de15ad24",
+"t": "Each counter-attacking piece must have a strength of",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 264,
+"p": 6,
+"s": "11 Assaults",
+"h": "a3b1978e7476",
+"t": "The counter-attacking pieces immediately take as many reductions",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 265,
+"p": 6,
+"s": "11 Assaults",
+"h": "ef8d9f07f9f4",
+"t": "If a player has two counter-attacking pieces, he",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
+},
+{
+"i": 266,
+"p": 6,
+"s": "11 Assaults",
+"h": "b2084f531d61",
+"t": "(There is no defense benefit in naming counter-attacking",
+"estado": "no_normativa",
+"motivo": "nota/encabezado"
+},
+{
+"i": 267,
+"p": 6,
+"s": "11 Assaults",
+"h": "9d1218b2a312",
+"t": "Result calculation.",
+"estado": "no_normativa",
+"motivo": "nota/encabezado"
+},
+{
+"i": 268,
+"p": 6,
+"s": "11 Assaults",
+"h": "4b9ec422a64e",
+"t": "Calculate as follows:",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 269,
+"p": 6,
+"s": "11 Assaults",
+"h": "7c3ce681599c",
+"t": "Total the strengths of the attacker’s leading pieces,",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 270,
+"p": 6,
+"s": "11 Assaults",
+"h": "84dee923faff",
+"t": "Subtract one for each infantry or cavalry penalty",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 271,
+"p": 6,
+"s": "11 Assaults",
+"h": "6e1c97ff36b2",
+"t": "Subtract the total strength of the defender’s leading",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 272,
+"p": 6,
+"s": "11 Assaults",
+"h": "4c94e13849fb",
+"t": "Subtract the total strength of the counter-attacking pieces.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 273,
+"p": 6,
+"s": "11 Assaults",
+"h": "61e4dcfe1826",
+"t": "The attacker wins on a result greater than",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 274,
+"p": 6,
+"s": "11 Assaults",
+"h": "99df80e2a182",
+"t": "(Note that the defender can win even if",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R1"
+]
+},
+{
+"i": 275,
+"p": 6,
+"s": "11 Assaults",
+"h": "ee15cfe21212",
+"t": "Reduction calculation.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 276,
+"p": 6,
+"s": "11 Assaults",
+"h": "023a2dd4ebfd",
+"t": "Reductions are calculated as follows:",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R2"
+]
+},
+{
+"i": 277,
+"p": 6,
+"s": "11 Assaults",
+"h": "d6dfeabbc63c",
+"t": "Each side will suffer one reduction for each",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R2"
+]
+},
+{
+"i": 278,
+"p": 6,
+"s": "11 Assaults",
+"h": "cb5a2f168fb7",
+"t": "The attacker takes one additional reduction for each",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R2"
+]
+},
+{
+"i": 279,
+"p": 6,
+"s": "11 Assaults",
+"h": "38500d427803",
+"t": "On an attacker loss, if the negative of",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R2"
+]
+},
+{
+"i": 280,
+"p": 6,
+"s": "11 Assaults",
+"h": "d37f6c3c3536",
+"t": "(In the example, the negative of the -1",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R2"
+]
+},
+{
+"i": 281,
+"p": 7,
+"s": "11 Assaults",
+"h": "443d786130d7",
+"t": "Reduction assessment.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 282,
+"p": 7,
+"s": "11 Assaults",
+"h": "27daa8396723",
+"t": "A player applies reductions to his pieces as",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 283,
+"p": 7,
+"s": "11 Assaults",
+"h": "6c3107ddc988",
+"t": "All reductions must be applied to leading pieces",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R3"
+]
+},
+{
+"i": 284,
+"p": 7,
+"s": "11 Assaults",
+"h": "e4d982b2d4d8",
+"t": "If a player has two leading pieces, he",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R3"
+]
+},
+{
+"i": 285,
+"p": 7,
+"s": "11 Assaults",
+"h": "f2c3cc7fed51",
+"t": "If the number of reductions is greater than",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R3"
+]
+},
+{
+"i": 286,
+"p": 7,
+"s": "11 Assaults",
+"h": "f6eec5a8343c",
+"t": "If the result calls for more reductions than",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R3"
+]
+},
+{
+"i": 287,
+"p": 7,
+"s": "11 Assaults",
+"h": "888ad5595c1d",
+"t": "(Ignored reductions do not affect morale.",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#R3"
+]
+},
+{
+"i": 288,
+"p": 7,
+"s": "11 Assaults",
+"h": "a7cd323c45b9",
+"t": "Assault completion.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 289,
+"p": 7,
+"s": "11 Assaults",
+"h": "80ce188a2549",
+"t": "Completion is as follows:",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 290,
+"p": 7,
+"s": "11 Assaults",
+"h": "27991603987a",
+"t": "If the defender won: All pieces remain in",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#C1"
+]
+},
+{
+"i": 291,
+"p": 7,
+"s": "11 Assaults",
+"h": "a36640d7a90c",
+"t": "If the attacker won: All of the defender’s",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#C1"
+]
+},
+{
+"i": 292,
+"p": 7,
+"s": "11 Assaults",
+"h": "62d7244b1a93",
+"t": "All the attacker’s assault pieces advance into reserve",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#C1"
+]
+},
+{
+"i": 293,
+"p": 7,
+"s": "11 Assaults",
+"h": "e614640c5594",
+"t": "At the end of the assault, all revealed",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G08"
+]
+},
+{
+"i": 294,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "b001b5211313",
+"t": "Cavalry has the ability of continuation.",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C1"
+]
+},
+{
+"i": 295,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "f18966083fcf",
+"t": "At the end of a maneuver attack, assault,",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C1"
+]
+},
+{
+"i": 296,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "0c310f42d1fc",
+"t": "The locale opposite that approach must be enemy-occupied.",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C1"
+]
+},
+{
+"i": 297,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "52e15b236380",
+"t": "Continuation (as the name suggests) continues an action;",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C3"
+]
+},
+{
+"i": 298,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "72a0a4289925",
+"t": "Continuation does not expend a command, unless it",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C3",
+"scen7.js"
+]
+},
+{
+"i": 299,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "98060333e2f4",
+"t": "In that case, each additional destination expends an",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C3",
+"scen7.js"
+]
+},
+{
+"i": 300,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "d51ed9da46ae",
+"t": "Cavalry can use continuation at the end of",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C1"
+]
+},
+{
+"i": 301,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "1a33fad8a461",
+"t": "Continuation at the end of a maneuver attack",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C4"
+]
+},
+{
+"i": 302,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "e4fdd640c5e3",
+"t": "Note: a cavalry piece in reserve can “road",
+"estado": "cubierta",
+"anclas": [
+"audit21_continuacion_suelta.js"
+]
+},
+{
+"i": 303,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "1db7a0fa4580",
+"t": "In a maneuver attack, if the attacker lost,",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C1"
+]
+},
+{
+"i": 304,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "cafba9a19a7b",
+"t": "In an assault, continuation is permitted only if",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C1"
+]
+},
+{
+"i": 305,
+"p": 7,
+"s": "12 Cavalry Continuation",
+"h": "834776c54286",
+"t": "To use continuation, a piece’s face must be",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C3"
+]
+},
+{
+"i": 306,
+"p": 7,
+"s": "13 Retreats",
+"h": "f8c1082c0d69",
+"t": "A retreat is the evacuation of a locale",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R1",
+"audit14_maniobra.js#W1"
+]
+},
+{
+"i": 307,
+"p": 7,
+"s": "13 Retreats",
+"h": "b310a67439c4",
+"t": "When a defeated defender has to retreat from",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R1",
+"audit14_maniobra.js#W1"
+]
+},
+{
+"i": 308,
+"p": 7,
+"s": "13 Retreats",
+"h": "71866bdb7858",
+"t": "A retreat is not an action and does",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R1",
+"audit14_maniobra.js#W1"
+]
+},
+{
+"i": 309,
+"p": 7,
+"s": "13 Retreats",
+"h": "68415f4d1c14",
+"t": "The retreat procedure, along with an example, is",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 310,
+"p": 7,
+"s": "13 Retreats",
+"h": "443d786130d7",
+"t": "Reduction assessment.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 311,
+"p": 7,
+"s": "13 Retreats",
+"h": "edf444e83939",
+"t": "The defender reveals the pieces’ faces, then applies",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R2"
+]
+},
+{
+"i": 312,
+"p": 7,
+"s": "13 Retreats",
+"h": "143631e69f70",
+"t": "First, artillery in any position is eliminated.",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R1"
+]
+},
+{
+"i": 313,
+"p": 7,
+"s": "13 Retreats",
+"h": "d22b473f1029",
+"t": "Then, in each approach, the pieces blocking the",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R2"
+]
+},
+{
+"i": 314,
+"p": 7,
+"s": "13 Retreats",
+"h": "09bd2ca67cde",
+"t": "Finally, infantry pieces in reserve take a total",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R3"
+]
+},
+{
+"i": 315,
+"p": 7,
+"s": "13 Retreats",
+"h": "8b65c980d9f4",
+"t": "In reserve, cavalry never takes reductions when it",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R3"
+]
+},
+{
+"i": 316,
+"p": 7,
+"s": "13 Retreats",
+"h": "f017ceb77384",
+"t": "For each position, the defender chooses the pieces",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R2"
+]
+},
+{
+"i": 317,
+"p": 7,
+"s": "13 Retreats",
+"h": "7a519cf3967f",
+"t": "If there are not enough pieces of the",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R3",
+"audit14_maniobra.js#W2"
+]
+},
+{
+"i": 318,
+"p": 8,
+"s": "13 Retreats",
+"h": "e8fce2b14506",
+"t": "Retreat pieces.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 319,
+"p": 8,
+"s": "13 Retreats",
+"h": "dfc3e38e59ad",
+"t": "All pieces in the locale are retreated into",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 320,
+"p": 8,
+"s": "13 Retreats",
+"h": "a692b958c46e",
+"t": "The defender chooses which pieces will go where.",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 321,
+"p": 8,
+"s": "13 Retreats",
+"h": "634d91d985e4",
+"t": "Pieces cannot retreat into a locale from which",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 322,
+"p": 8,
+"s": "13 Retreats",
+"h": "8e8141bf7de6",
+"t": "Of the three types of approach directions (east,",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 323,
+"p": 8,
+"s": "13 Retreats",
+"h": "ecb8f1b4074f",
+"t": "(The French do not have to prefer east",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R5"
+]
+},
+{
+"i": 324,
+"p": 8,
+"s": "13 Retreats",
+"h": "90cb69ab4841",
+"t": "Any pieces that have no locale where they",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R6"
+]
+},
+{
+"i": 325,
+"p": 8,
+"s": "13 Retreats",
+"h": "3f352f642208",
+"t": "If locale capacity is enough for some retreating",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R6"
+]
+},
+{
+"i": 326,
+"p": 8,
+"s": "13 Retreats",
+"h": "5049b19fad98",
+"t": "After all pieces are retreated, their faces are",
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R9"
+]
+},
+{
+"i": 327,
+"p": 8,
+"s": "13 Retreats",
+"h": "468824ebbdaf",
+"t": "(The attacking player does see which pieces retreat",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 328,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "6eaa2ce4f071",
+"t": "In the historical battle, the Austrian attack surprised",
+"estado": "no_normativa",
+"motivo": "explicación histórica"
+},
+{
+"i": 329,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "55256438f0d9",
+"t": "To reflect this, the following rules are in",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 330,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "1201f324d802",
+"t": "Also, all French pieces on the map at",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 331,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "df6d4e91e402",
+"t": "They are converted to organized (the normal state",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 332,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "cf676b6e3aa0",
+"t": "A disorganized piece cannot attack.",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D",
+"audit35_ayuda.js#R11"
+]
+},
+{
+"i": 333,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "4f0c1d39bf75",
+"t": "It can march between positions within its locale,",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 334,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "3f2160b9bcc0",
+"t": "A disorganized piece can leave its locale by",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G12"
+]
+},
+{
+"i": 335,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "05caac7c1e87",
+"t": "If there are fewer than three organized French",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 336,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "37161bab8bc2",
+"t": "If there are three or more organized French",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 337,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "28395bd35fb2",
+"t": "The French player chooses the pieces to be",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 338,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "e27ec526589f",
+"t": "If two pieces, they do not have to",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 339,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "093263f8a56e",
+"t": "In a single turn, it is not permitted",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 340,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "56237f8650dd",
+"t": "Either enough actions must be used to organize",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D"
+]
+},
+{
+"i": 341,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "5472f1417c93",
+"t": "A piece can be organized by an organize",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D",
+"scen9.js"
+]
+},
+{
+"i": 342,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "f4ed93f86f63",
+"t": "Any command cost of that other action is",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D",
+"scen9.js"
+]
+},
+{
+"i": 343,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "7f7a94f62fe5",
+"t": "If a retreat or march puts organized and",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D",
+"audit18_retirada.js#R8"
+]
+},
+{
+"i": 344,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "5ac630a7408a",
+"t": "(A road march would end in that locale.",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#D",
+"audit10_carreteras.js"
+]
+},
+{
+"i": 345,
+"p": 8,
+"s": "14 French Disorganization",
+"h": "7335491650ef",
+"t": "French reinforcements enter the game already organized without",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 346,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "9dc13e13acba",
+"t": "Pieces placed in holding areas during set-up are",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R"
+]
+},
+{
+"i": 347,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "73ce1bd78079",
+"t": "(The Austrian set-up area is also a holding",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#P"
+]
+},
+{
+"i": 348,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "79fa90c5cdd8",
+"t": "A piece entering the map as a reinforcement",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R"
+]
+},
+{
+"i": 349,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "c131928f0474",
+"t": "Where the road enters the map is considered",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R"
+]
+},
+{
+"i": 350,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "5d7aa49e6a82",
+"t": "If more pieces are available to enter than",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R"
+]
+},
+{
+"i": 351,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "df9f52eb4a0a",
+"t": "Eligible reinforcement pieces are never required to enter.",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G10"
+]
+},
+{
+"i": 352,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "8681226cba59",
+"t": "(They can be voluntarily held off-map.",
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G10"
+]
+},
+{
+"i": 353,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "967bda8bd456",
+"t": "They can enter in any order the moving",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R"
+]
+},
+{
+"i": 354,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "a3acfbc345f9",
+"t": "While there are reinforcements in a holding area",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#B"
+]
+},
+{
+"i": 355,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "4511b9ffd8ed",
+"t": "In the historical battle, the Austrians threw a",
+"estado": "no_normativa",
+"motivo": "explicación histórica"
+},
+{
+"i": 356,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "4f89b1ff656a",
+"t": "To reflect this, in addition to being able",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R",
+"scen8.js"
+]
+},
+{
+"i": 357,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "bda84c2cba08",
+"t": "A piece entering by pontoon bridge must end",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R",
+"scen8.js"
+]
+},
+{
+"i": 358,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "46156ea72943",
+"t": "(There is no road from the pontoon bridge",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R",
+"scen8.js"
+]
+},
+{
+"i": 359,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "bdfca2778f63",
+"t": "Pontoon bridge entry does not require the expenditure",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R",
+"scen8.js"
+]
+},
+{
+"i": 360,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "5c4a7782377b",
+"t": "The Austrian artillery cannot enter before the 7:00AM",
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R"
+]
+},
+{
+"i": 361,
+"p": 8,
+"s": "15 Reinforcements",
+"h": "28323ed34484",
+"t": "Prior that round it stays face-up in the",
+"estado": "no_normativa",
+"motivo": "componente"
+},
+{
+"i": 362,
+"p": 8,
+"s": "16 Approach Clean-up",
+"h": "ad6474ba5168",
+"t": "A player performs approach clean-up for his pieces",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 363,
+"p": 8,
+"s": "16 Approach Clean-up",
+"h": "f0bbe9cf00ec",
+"t": "(Only at the start of his own turn",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 364,
+"p": 8,
+"s": "16 Approach Clean-up",
+"h": "80000da2016f",
+"t": "During approach clean-up, if a piece is blocking",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 365,
+"p": 8,
+"s": "16 Approach Clean-up",
+"h": "150683a02192",
+"t": "Where clean-up is not mandatory it is forbidden.",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 366,
+"p": 8,
+"s": "16 Approach Clean-up",
+"h": "b1232bf4ae3a",
+"t": "Approach clean-up is not an action and does",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 367,
+"p": 8,
+"s": "16 Approach Clean-up",
+"h": "80f813166057",
+"t": "(A piece that is cleaned-up can perform an",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 368,
+"p": 8,
+"s": "17 Shuffling Pieces",
+"h": "f948882d25c6",
+"t": "To conceal the identity of reinforcement pieces or",
+"estado": "no_normativa",
+"motivo": "físico: barajar piezas"
+},
+{
+"i": 369,
+"p": 8,
+"s": "17 Shuffling Pieces",
+"h": "2b248da49717",
+"t": "Shuffling can be done at any time (even",
+"estado": "no_normativa",
+"motivo": "físico: barajar piezas"
+},
+{
+"i": 370,
+"p": 9,
+"s": "18 Morale",
+"h": "245eb3605b98",
+"t": "Each army in the game has a morale",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R13",
+"audit25_inicio_indices.js#I3"
+]
+},
+{
+"i": 371,
+"p": 9,
+"s": "18 Morale",
+"h": "da2b0412bbe1",
+"t": "Morale can be gained or lost during play.",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R13",
+"audit25_inicio_indices.js#I3"
+]
+},
+{
+"i": 372,
+"p": 9,
+"s": "18 Morale",
+"h": "9879baa82278",
+"t": "An army’s morale level at any given time",
+"estado": "cubierta",
+"anclas": [
+"audit35_ayuda.js#R13",
+"audit25_inicio_indices.js#I3"
+]
+},
+{
+"i": 373,
+"p": 9,
+"s": "18 Morale",
+"h": "63464750262b",
+"t": "When an army’s morale level drops to zero,",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M3",
+"audit35_ayuda.js#R14"
+]
+},
+{
+"i": 374,
+"p": 9,
+"s": "18 Morale",
+"h": "bd4e9fd4a904",
+"t": "Scheduled morale updates.",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 375,
+"p": 9,
+"s": "18 Morale",
+"h": "9134de1bc8ac",
+"t": "At the start of each army’s turn, scheduled",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 376,
+"p": 9,
+"s": "18 Morale",
+"h": "89de63a6b2cd",
+"t": "Any morale tokens the army has on the",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M6",
+"audit23_moral_final.js#M4"
+]
+},
+{
+"i": 377,
+"p": 9,
+"s": "18 Morale",
+"h": "e3d1cdc316aa",
+"t": "Committing morale.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 378,
+"p": 9,
+"s": "18 Morale",
+"h": "a7f45e001ed9",
+"t": "Through actions, morale can be committed as follows:",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 379,
+"p": 9,
+"s": "18 Morale",
+"h": "d60cbd2e7eef",
+"t": "If the defender wins in a maneuver attack,",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#C1"
+]
+},
+{
+"i": 380,
+"p": 9,
+"s": "18 Morale",
+"h": "ac145b6d05d1",
+"t": "However, two defender morale tokens are committed instead",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#C1"
+]
+},
+{
+"i": 381,
+"p": 9,
+"s": "18 Morale",
+"h": "7fa74f835089",
+"t": "If the defender wins in an assault, commit",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#C1"
+]
+},
+{
+"i": 382,
+"p": 9,
+"s": "18 Morale",
+"h": "68baca1ee8de",
+"t": "The Austrians (only) must commit one morale token",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#W4",
+"audit18_retirada.js#R7"
+]
+},
+{
+"i": 383,
+"p": 9,
+"s": "18 Morale",
+"h": "f42220e8e2ef",
+"t": "No commitment is required for eliminated pieces.",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#W4",
+"audit18_retirada.js#R7"
+]
+},
+{
+"i": 384,
+"p": 9,
+"s": "18 Morale",
+"h": "2fd80e3ad86a",
+"t": "(The penalty reflects that the Austrian army was",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 385,
+"p": 9,
+"s": "18 Morale",
+"h": "2b830078849f",
+"t": "Morale commitment requirements for a locale are first",
+"estado": "cubierta",
+"anclas": [
+"audit23_moral_final.js#M2",
+"audit18_retirada.js#R7"
+]
+},
+{
+"i": 386,
+"p": 9,
+"s": "18 Morale",
+"h": "2bb793127eaf",
+"t": "If there are not enough uncommitted tokens, the",
+"estado": "cubierta",
+"anclas": [
+"audit23_moral_final.js#M2",
+"audit18_retirada.js#R7"
+]
+},
+{
+"i": 387,
+"p": 9,
+"s": "18 Morale",
+"h": "5c73588a9a3a",
+"t": "Morale tokens committed to a locale can accumulate",
+"estado": "cubierta",
+"anclas": [
+"audit23_moral_final.js#M2"
+]
+},
+{
+"i": 388,
+"p": 9,
+"s": "18 Morale",
+"h": "d8d8af19a0ac",
+"t": "Losing morale.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 389,
+"p": 9,
+"s": "18 Morale",
+"h": "905a98c930d1",
+"t": "Through actions, morale can be lost as follows:",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 390,
+"p": 9,
+"s": "18 Morale",
+"h": "a7f311691dcf",
+"t": "For each reduction an army suffers from an",
+"estado": "cubierta",
+"anclas": [
+"audit14_maniobra.js#W3",
+"audit12_bombardeo.js#B4",
+"audit18_retirada.js#R4",
+"audit15_asalto.js#M1"
+]
+},
+{
+"i": 391,
+"p": 9,
+"s": "18 Morale",
+"h": "dedfd0bb0f38",
+"t": "(The winner in an assault does not suffer",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#M1"
+]
+},
+{
+"i": 392,
+"p": 9,
+"s": "18 Morale",
+"h": "07c3b3362c32",
+"t": "Loser assault morale losses for artillery defense and",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#M1"
+]
+},
+{
+"i": 393,
+"p": 9,
+"s": "18 Morale",
+"h": "a9a3db4db9a0",
+"t": "Morale losses for reductions are first taken from",
+"estado": "cubierta",
+"anclas": [
+"audit23_moral_final.js#M1",
+"audit18_retirada.js#R4"
+]
+},
+{
+"i": 394,
+"p": 9,
+"s": "18 Morale",
+"h": "c16ec71529bf",
+"t": "If there are not enough uncommitted tokens, the",
+"estado": "cubierta",
+"anclas": [
+"audit23_moral_final.js#M1",
+"audit18_retirada.js#R4"
+]
+},
+{
+"i": 395,
+"p": 9,
+"s": "18 Morale",
+"h": "d41de8cc29d0",
+"t": "Morale clean-up.",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M1",
+"audit13_turno.js#M2",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 396,
+"p": 9,
+"s": "18 Morale",
+"h": "90e272cc4c6b",
+"t": "At the end of each army’s turn, the",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M1",
+"audit13_turno.js#M2",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 397,
+"p": 9,
+"s": "18 Morale",
+"h": "10ef49b392a9",
+"t": "The clean-up procedure for the army’s morale is",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M1",
+"audit13_turno.js#M2",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 398,
+"p": 9,
+"s": "18 Morale",
+"h": "755176e3c660",
+"t": "For each locale where the army has committed",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M1",
+"audit13_turno.js#M2",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 399,
+"p": 9,
+"s": "18 Morale",
+"h": "62d9efc4fbad",
+"t": "(Steps 2 and 3 only apply to tokens",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M1",
+"audit13_turno.js#M2",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 400,
+"p": 9,
+"s": "18 Morale",
+"h": "da4810aa7664",
+"t": "For each locale where the army has committed",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M1",
+"audit13_turno.js#M2",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 401,
+"p": 9,
+"s": "18 Morale",
+"h": "3fad7de7dcc1",
+"t": "If it is a French turn prior to",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M4",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 402,
+"p": 9,
+"s": "18 Morale",
+"h": "7f3f67d2fc5f",
+"t": "A token is not eligible to be chosen",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M4",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 403,
+"p": 9,
+"s": "18 Morale",
+"h": "0872950ac8be",
+"t": "(If the French have no eligible tokens for",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M4",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 404,
+"p": 9,
+"s": "18 Morale",
+"h": "d155164b5441",
+"t": "The French player cannot choose a return token",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M4",
+"audit23_moral_final.js#M3"
+]
+},
+{
+"i": 405,
+"p": 9,
+"s": "19 How to Win",
+"h": "f11385f48959",
+"t": "Demoralization of either army ends the game immediately,",
+"estado": "cubierta",
+"anclas": [
+"audit13_turno.js#M3",
+"audit13_turno.js#M5",
+"audit23_moral_final.js#M3",
+"audit35_ayuda.js#R15"
+]
+},
+{
+"i": 406,
+"p": 9,
+"s": "19 How to Win",
+"h": "9c5715e88fc1",
+"t": "GAME DESIGN: Bowen Simmons GRAPHICS & RULES: Bowen",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 407,
+"p": 9,
+"s": "19 How to Win",
+"h": "550761d5dfc3",
+"t": "Many thanks!",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 408,
+"p": 9,
+"s": "19 How to Win",
+"h": "64e574e98a97",
+"t": "FRENCH PROOFREAD: Christophe Sancy, Christophe Denoize.",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 409,
+"p": 9,
+"s": "19 How to Win",
+"h": "550761d5dfc3",
+"t": "Many thanks!",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 410,
+"p": 9,
+"s": "19 How to Win",
+"h": "0372f94cf6c6",
+"t": "ARTS ADVISOR: Birte Wolmeyer.",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 411,
+"p": 9,
+"s": "19 How to Win",
+"h": "550761d5dfc3",
+"t": "Many thanks!",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 412,
+"p": 9,
+"s": "19 How to Win",
+"h": "0328907ab659",
+"t": "HISTORICAL INTRO: Richard Sivél and the English Wikipedia",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 413,
+"p": 9,
+"s": "19 How to Win",
+"h": "fbc655c2238d",
+"t": "Many thanks to all!",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 414,
+"p": 9,
+"s": "19 How to Win",
+"h": "d74d7683307e",
+"t": "The background of the cover shows the death",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 415,
+"p": 9,
+"s": "19 How to Win",
+"h": "feea2d9ddd43",
+"t": "Pencil sketch of Irina Kovaleva based on an",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 416,
+"p": 9,
+"s": "19 How to Win",
+"h": "beb1fba869d6",
+"t": "70, 10435 Berlin, Germany, www.histogame.de).",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 417,
+"p": 9,
+"s": "19 How to Win",
+"h": "365a942f9f5d",
+"t": "All rights by Bowen Simmons and Histogame.",
+"estado": "no_normativa",
+"motivo": "créditos"
+},
+{
+"i": 418,
+"p": 9,
+"s": "Marengo Trivia",
+"h": "8efa99288e91",
+"t": "Napoleon’s horse (1793-1831), ridden for instance at Marengo",
+"estado": "no_normativa",
+"motivo": "créditos/título"
+},
+{
+"i": 419,
+"p": 9,
+"s": "Marengo Trivia",
+"h": "f824304ce063",
+"t": "Its skeleton is exhibited in the National Army",
+"estado": "no_normativa",
+"motivo": "créditos/título"
+},
+{
+"i": 420,
+"p": 9,
+"s": "Marengo Trivia",
+"h": "096d08c574a1",
+"t": "Chicken Marengo.",
+"estado": "no_normativa",
+"motivo": "créditos/título"
+},
+{
+"i": 421,
+"p": 9,
+"s": "Marengo Trivia",
+"h": "f9bf3938bd26",
+"t": "A French dish consisting of a chicken sautéed",
+"estado": "no_normativa",
+"motivo": "créditos/título"
+},
+{
+"i": 422,
+"p": 9,
+"s": "Marengo Trivia",
+"h": "2da107b51b70",
+"t": "According to a popular myth, the dish was",
+"estado": "no_normativa",
+"motivo": "créditos/título"
+},
+{
+"i": 423,
+"p": 9,
+"s": "20 Terrain",
+"h": "2cffbb6ee05a",
+"t": "For ease of reference, terrain rules distributed throughout",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 424,
+"p": 9,
+"s": "20 Terrain",
+"h": "faef349e4a2f",
+"t": "Infantry and Cavalry Penalties: In an assault, for",
+"estado": "espejo",
+"de": [
+270
+]
+},
+{
+"i": 425,
+"p": 9,
+"s": "20 Terrain",
+"h": "abacf88872c8",
+"t": "Artillery Penalties: In bombardment, if there is an",
+"estado": "espejo",
+"de": [
+195,
+62
+]
+},
+{
+"i": 426,
+"p": 9,
+"s": "20 Terrain",
+"h": "2ecf554734a2",
+"t": "In an assault, if there is an artillery",
+"estado": "espejo",
+"de": [
+253
+]
+},
+{
+"i": 427,
+"p": 9,
+"s": "20 Terrain",
+"h": "569a593349d6",
+"t": "Impassable Approaches: Pieces can never occupy, march, attack,",
+"estado": "espejo",
+"de": [
+63
+]
+},
+{
+"i": 428,
+"p": 9,
+"s": "20 Terrain",
+"h": "789e801250af",
+"t": "Cavalry-obstructing Approaches: A maneuver attack without infantry cannot",
+"estado": "espejo",
+"de": [
+159
+]
+},
+{
+"i": 429,
+"p": 9,
+"s": "20 Terrain",
+"h": "d02034046e35",
+"t": "In an assault, if the defense approach is",
+"estado": "espejo",
+"de": [
+235,
+243,
+262
+]
+},
+{
+"i": 430,
+"p": 10,
+"s": "20 Terrain",
+"h": "abc452c0cbe3",
+"t": "Wide and Narrow Approaches: It takes at least",
+"estado": "espejo",
+"de": [
+57
+]
+},
+{
+"i": 431,
+"p": 10,
+"s": "20 Terrain",
+"h": "5dbcded0fe19",
+"t": "A wide approach blocked by one piece is",
+"estado": "espejo",
+"de": [
+58
+]
+},
+{
+"i": 432,
+"p": 10,
+"s": "20 Terrain",
+"h": "294f785a9465",
+"t": "A maneuver attack succeeds against an unblocked approach,",
+"estado": "espejo",
+"de": [
+176,
+177,
+178,
+179
+]
+},
+{
+"i": 433,
+"p": 10,
+"s": "20 Terrain",
+"h": "a782b656be47",
+"t": "(See section 9 for details.",
+"estado": "no_normativa",
+"motivo": "referencia"
+},
+{
+"i": 434,
+"p": 10,
+"s": "20 Terrain",
+"h": "165926691056",
+"t": "An assault across a narrow approach is limited",
+"estado": "espejo",
+"de": [
+233,
+241,
+260
+]
+},
+{
+"i": 435,
+"p": 10,
+"s": "20 Terrain",
+"h": "6cfbfa4e5339",
+"t": "An assault across a wide approach can have",
+"estado": "espejo",
+"de": [
+233,
+241,
+260
+]
+},
+{
+"i": 436,
+"p": 10,
+"s": "20 Terrain",
+"h": "03a03fcbf790",
+"t": "Locale Capacity: Pieces may not enter (even to",
+"estado": "espejo",
+"de": [
+67
+]
+},
+{
+"i": 437,
+"p": 10,
+"s": "20 Terrain",
+"h": "e7705fe9f0f7",
+"t": "Main and Local Roads: Used for road marches.",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 438,
+"p": 10,
+"s": "20 Terrain",
+"h": "a4b643e1396f",
+"t": "Marches entirely on main roads do not expend",
+"estado": "espejo",
+"de": [
+127
+]
+},
+{
+"i": 439,
+"p": 10,
+"s": "20 Terrain",
+"h": "332c64de6678",
+"t": "Cavalry can perform maneuver attacks during road marches.",
+"estado": "espejo",
+"de": [
+145
+]
+},
+{
+"i": 440,
+"p": 10,
+"s": "20 Terrain",
+"h": "ad2b8dec73b4",
+"t": "Cavalry continuation at the end of a road",
+"estado": "espejo",
+"de": [
+300
+]
+},
+{
+"i": 441,
+"p": 10,
+"s": "20 Terrain",
+"h": "628db4d62bca",
+"t": "Reinforcements enter by road march.",
+"estado": "espejo",
+"de": [
+348
+]
+},
+{
+"i": 442,
+"p": 10,
+"s": "21 Piece Types",
+"h": "640ec467e67a",
+"t": "For ease of reference, piece type rules distributed",
+"estado": "no_normativa",
+"motivo": "encabezado"
+},
+{
+"i": 443,
+"p": 10,
+"s": "21 Piece Types",
+"h": "e42346ff84f2",
+"t": "Infantry: A maneuver attack across a cavalry-obstructing defense",
+"estado": "espejo",
+"de": [
+159
+]
+},
+{
+"i": 444,
+"p": 10,
+"s": "21 Piece Types",
+"h": "67a4a91df0ba",
+"t": "In an assault: (1) one is subtracted from",
+"estado": "espejo",
+"de": [
+270,
+278
+]
+},
+{
+"i": 445,
+"p": 10,
+"s": "21 Piece Types",
+"h": "8f5d99565088",
+"t": "For retreat reductions: (1) from reserve, two infantry",
+"estado": "espejo",
+"de": [
+314,
+313
+]
+},
+{
+"i": 446,
+"p": 10,
+"s": "21 Piece Types",
+"h": "91a78dc7003b",
+"t": "Cavalry: During road marches, cavalry can carry out",
+"estado": "espejo",
+"de": [
+145
+]
+},
+{
+"i": 447,
+"p": 10,
+"s": "21 Piece Types",
+"h": "752018e1f95a",
+"t": "Without infantry, cavalry cannot make a maneuver attack",
+"estado": "espejo",
+"de": [
+159
+]
+},
+{
+"i": 448,
+"p": 10,
+"s": "21 Piece Types",
+"h": "4c5e6098c3b1",
+"t": "In an assault: (1) one is subtracted from",
+"estado": "espejo",
+"de": [
+270,
+278,
+235
+]
+},
+{
+"i": 449,
+"p": 10,
+"s": "21 Piece Types",
+"h": "cf0c48209dbb",
+"t": "Continuation moves can be made only by cavalry.",
+"estado": "espejo",
+"de": [
+294
+]
+},
+{
+"i": 450,
+"p": 10,
+"s": "21 Piece Types",
+"h": "f517b3470dcd",
+"t": "For retreat reductions: (1) cavalry in reserve does",
+"estado": "espejo",
+"de": [
+315,
+313
+]
+},
+{
+"i": 451,
+"p": 10,
+"s": "21 Piece Types",
+"h": "a1de25bfa6da",
+"t": "Bombardment actions can be made only by artillery.",
+"estado": "espejo",
+"de": [
+188
+]
+},
+{
+"i": 452,
+"p": 10,
+"s": "21 Piece Types",
+"h": "bf42ce5a0206",
+"t": "In an assault, qualifying artillery can carry out",
+"estado": "espejo",
+"de": [
+249
+]
+},
+{
+"i": 453,
+"p": 10,
+"s": "21 Piece Types",
+"h": "5c998ef4106a",
+"t": "If forced to retreat, artillery is eliminated.",
+"estado": "espejo",
+"de": [
+312
+]
+},
+{
+"i": 454,
+"p": 10,
+"s": "21 Piece Types",
+"h": "71ba6d23e21f",
+"t": "Austrian artillery cannot enter before the 7:00AM round.",
+"estado": "espejo",
+"de": [
+360
+]
+},
+{
+"i": 455,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "7a305723257f",
+"t": "This section is to highlight differences between TRIOMPHE",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 456,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "b12c5b738d25",
+"t": "This summary is not a substitute for a",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 457,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "098dda531134",
+"t": "The rules organization has changed.",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 458,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "d093a4281772",
+"t": "There are terminology changes: piece for unit, reduction",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 459,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "12adc16ba228",
+"t": "The game map has been redone.",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 460,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "6129714eedd1",
+"t": "There are many subtle changes to the layout",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 461,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "f0441332181e",
+"t": "Randomization now applies to French reinforcements as well",
+"estado": "espejo",
+"de": [
+83,
+87
+]
+},
+{
+"i": 462,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "1ec40229f78e",
+"t": "French activation has been replaced by French organization,",
+"estado": "espejo",
+"de": [
+331
+]
+},
+{
+"i": 463,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "34944aa5dc6a",
+"t": "Marches, bombardments and assaults, and organize (the latter",
+"estado": "espejo",
+"de": [
+96,
+97,
+98,
+99,
+103
+]
+},
+{
+"i": 464,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "a9a3c4a75eb9",
+"t": "A maximum of three pieces can participate in",
+"estado": "espejo",
+"de": [
+108
+]
+},
+{
+"i": 465,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "737050dcd6fe",
+"t": "A march to block an approach can now",
+"estado": "espejo",
+"de": [
+117
+]
+},
+{
+"i": 466,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "6fd1f6044637",
+"t": "A maneuver attack across a wide approach occupied",
+"estado": "espejo",
+"de": [
+57,
+58,
+179
+]
+},
+{
+"i": 467,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "0511e8628916",
+"t": "The number of defending pieces that can advance",
+"estado": "espejo",
+"de": [
+173
+]
+},
+{
+"i": 468,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "8ebd4af52ecc",
+"t": "Artillery can no longer march and declare a",
+"estado": "cubierta",
+"anclas": [
+"audit12_bombardeo.js#B1",
+"audit12_bombardeo.js#B3"
+]
+},
+{
+"i": 469,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "731170476955",
+"t": "The steps in the assault procedure have been",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 470,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "c60b973b64f3",
+"t": "The defender must now name the defense leading",
+"estado": "espejo",
+"de": [
+229,
+236
+]
+},
+{
+"i": 471,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "623c276f9ff0",
+"t": "Artillery defense cannot be made if there is",
+"estado": "espejo",
+"de": [
+253
+]
+},
+{
+"i": 472,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "333e22e9c3bd",
+"t": "Cavalry pursuit has been removed.",
+"estado": "no_normativa",
+"motivo": "regla eliminada"
+},
+{
+"i": 473,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "f8bc1a445f85",
+"t": "Counter-attack has been added.",
+"estado": "espejo",
+"de": [
+257
+]
+},
+{
+"i": 474,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "ec0dcabd2733",
+"t": "Reduction calculation is now based on a combination",
+"estado": "espejo",
+"de": [
+276
+]
+},
+{
+"i": 475,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "0811776b192d",
+"t": "A losing attacker no longer withdraws into reserve",
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#C1"
+]
+},
+{
+"i": 476,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "47c313b1e534",
+"t": "After a successful assault, the attacker is no",
+"estado": "espejo",
+"de": [
+221,
+222
+]
+},
+{
+"i": 477,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "eec239eeb374",
+"t": "The rule preventing cavalry continuation being used to",
+"estado": "cubierta",
+"anclas": [
+"audit17_continuacion.js#C1"
+]
+},
+{
+"i": 478,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "dc8c571587b7",
+"t": "In a retreat, two infantry reductions from reserve",
+"estado": "espejo",
+"de": [
+314,
+313
+]
+},
+{
+"i": 479,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "33154977558e",
+"t": "The retreat reduction exemption for pieces in the",
+"estado": "espejo",
+"de": [
+313
+]
+},
+{
+"i": 480,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "579b082bf8ba",
+"t": "Retreating now takes into account east-west directions as",
+"estado": "espejo",
+"de": [
+322
+]
+},
+{
+"i": 481,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "0f66038901dc",
+"t": "Pontoon bridge entry no longer requires a command.",
+"estado": "espejo",
+"de": [
+359
+]
+},
+{
+"i": 482,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "71ba6d23e21f",
+"t": "Austrian artillery cannot enter before the 7:00AM round.",
+"estado": "espejo",
+"de": [
+360
+]
+},
+{
+"i": 483,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "ad97dccc3978",
+"t": "Approach clean-up is now distinct from march movement",
+"estado": "espejo",
+"de": [
+364
+]
+},
+{
+"i": 484,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "40074c0955c3",
+"t": "The rules for shuffling pieces are more liberal.",
+"estado": "no_normativa",
+"motivo": "explicación"
+},
+{
+"i": 485,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "7d2a0f7041e0",
+"t": "Morale now uses morale tokens, which can be",
+"estado": "espejo",
+"de": [
+385
+]
+},
+{
+"i": 486,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "88a5c7097847",
+"t": "Morale can be gained over time.",
+"estado": "espejo",
+"de": [
+374
+]
+},
+{
+"i": 487,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "8ac1b7c59d11",
+"t": "The winner in an assault no longer takes",
+"estado": "espejo",
+"de": [
+391
+]
+},
+{
+"i": 488,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "dee148127953",
+"t": "Demoralization ends the game immediately.",
+"estado": "espejo",
+"de": [
+373
+]
+},
+{
+"i": 489,
+"p": 10,
+"s": "22 Differences from Bonaparte at Marengo",
+"h": "4ae8381f8647",
+"t": "Marginal victory is now awarded based on Austrian",
+"estado": "espejo",
+"de": [
+72
+]
+},
+{
+"i": 490,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "d0fcc281619d",
+"t": "This section is to give some insight in",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 491,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "0d2fb948684d",
+"t": "The discussion is neither complete, nor are the",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 492,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "ba264057703b",
+"t": "The types of the pieces are hidden.",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 493,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "02560180b1ce",
+"t": "For ease of reference, all pieces are face-down,",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 494,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "3dd9c0d6ab0e",
+"t": "In our first turn we can bring a",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 495,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "aef27f1c7a91",
+"t": "Should we simply move all four pieces to",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 496,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "067433db0e8b",
+"t": "Maybe this is too slow?",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 497,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "6798c48d8708",
+"t": "Or, should we split them in two groups,",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 498,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "421ef11d4bb3",
+"t": "Or, should we enter with maximum speed?",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 499,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "3c4003f3f672",
+"t": "We decide for the speed, and so we",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 500,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "b66187b86d13",
+"t": "Every piece has advanced its maximum distance.",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 501,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "66c42e19d3bd",
+"t": "Note that none of these moves required any",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 502,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "e6b51bec3655",
+"t": "Finally, one particular audacity is to lead with",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 503,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "7b1fb12b8d5d",
+"t": "Because in their 6AM turn the French cannot",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 504,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "e52fb83db8b6",
+"t": "The result is that we are threatening a",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 505,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "8ab6fdc6c169",
+"t": "(A maneuver attack from an approach where there",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 506,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "8598e00c29f6",
+"t": "This threat will stress the French, for sure.",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 507,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "d44dad27f1f4",
+"t": "If we think of possible French attack responses,",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 508,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "77f4a88c43b0",
+"t": "If we block the approach to locale 5",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 509,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "152c7297f68b",
+"t": "This would force our piece there to retreat,",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 510,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "33146a016560",
+"t": "The problem for the French here is that",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 511,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "7a0350e7eeac",
+"t": "Now, let’s consider what the French might do",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 512,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "6a89d6922954",
+"t": "One response might be to move both locale",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 513,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "d064cf206fc6",
+"t": "This would cover the northern road and avoid",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 514,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "fc8b79d2b1f2",
+"t": "This is an economical French solution in that",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 515,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "e0ffe4a4226c",
+"t": "Another French defensive response might be to accept",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 516,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "2f9921212690",
+"t": "Each move would cost two commands.",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 517,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "e983999806d6",
+"t": "Note that this is true even for the",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 518,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "6a1adbbeeee4",
+"t": "Alternatively, the piece could move on the main",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 519,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "ec8b166d1d5b",
+"t": "This is not the perfect blocking position, but",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 520,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "f7a202fe3a45",
+"t": "After having completed our move, we realize another",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 521,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "25277a5ed06f",
+"t": "If it were not for French disorganization, we",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 522,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "4e1ca71cb161",
+"t": "However, due to the fact that they would",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 523,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "49dbabc1e0fa",
+"t": "Looking ahead, regardless of the French response, we",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 524,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "5abe052f0fb7",
+"t": "One option would be to focus on the",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 525,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "31bb28b76088",
+"t": "Another option would be to attack the French",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 526,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "6f3b8c5fa3ac",
+"t": "Still another would be to work around the",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 527,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "a29cb9e5ea99",
+"t": "As we build up strength we will eventually",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 528,
+"p": 11,
+"s": "23 Game Play Example",
+"h": "54fde313e76b",
+"t": "Instead, we must prioritize and make choices.",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 529,
+"p": 11,
+"s": "Other considerations",
+"h": "a054efd94299",
+"t": "The above has only been an introduction.",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 530,
+"p": 11,
+"s": "Other considerations",
+"h": "ea2c06e781ef",
+"t": "Its focus on the first turn means that",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 531,
+"p": 11,
+"s": "Other considerations",
+"h": "b8817ea313a0",
+"t": "Regarding the differences between the types of pieces,",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 532,
+"p": 11,
+"s": "Other considerations",
+"h": "8baa916040db",
+"t": "This makes cavalry the dominant arm in mobile",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 533,
+"p": 11,
+"s": "Other considerations",
+"h": "9b398d49b2c2",
+"t": "Regarding bombardments and assaults, these two generally work",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 534,
+"p": 11,
+"s": "Other considerations",
+"h": "c64b6886484f",
+"t": "The main thing to understand is that taking",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 535,
+"p": 11,
+"s": "Other considerations",
+"h": "bc666216e679",
+"t": "Multiple assaults against the same position over multiple",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 536,
+"p": 11,
+"s": "Other considerations",
+"h": "8ffe1da1ee5e",
+"t": "The attacker ideally will want to have artillery",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 537,
+"p": 11,
+"s": "Other considerations",
+"h": "adfb0cc7af38",
+"t": "While players may pick up the basics pretty",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 538,
+"p": 11,
+"s": "Other considerations",
+"h": "3883d6158a6e",
+"t": "The armies have few pieces and few commands:",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 539,
+"p": 11,
+"s": "Other considerations",
+"h": "1846d42a0fed",
+"t": "Games often come down to having a single",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 540,
+"p": 11,
+"s": "Other considerations",
+"h": "04384b1920fb",
+"t": "It is by being far sighted, by anticipating",
+"estado": "ejemplo",
+"anclas": [
+"audit4.js"
+]
+},
+{
+"i": 541,
+"p": 12,
+"s": "Design Notes",
+"h": "b789d2da9a97",
+"t": "Starting in 2005, I created a series of",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 542,
+"p": 12,
+"s": "Design Notes",
+"h": "f7f134e773ea",
+"t": "Their most distinctive aspect was the way the",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 543,
+"p": 12,
+"s": "Design Notes",
+"h": "caf0c4e0d449",
+"t": "This appearance is what I came to call",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 544,
+"p": 12,
+"s": "Design Notes",
+"h": "00544366d681",
+"t": "I had played many conventional hex-andcardboard wargames over",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 545,
+"p": 12,
+"s": "Design Notes",
+"h": "c3fbb3f72cfb",
+"t": "Ironically, early wargames, the nineteenth century German Kriegspiel,",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 546,
+"p": 12,
+"s": "Design Notes",
+"h": "baa1121d7d7b",
+"t": "Really, what I was trying to do was",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 547,
+"p": 12,
+"s": "Design Notes",
+"h": "0d85d8c3bce2",
+"t": "Of course, it can be asked why a",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 548,
+"p": 12,
+"s": "Design Notes",
+"h": "9704bfcae28e",
+"t": "I think, however, that these things are bound",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 549,
+"p": 12,
+"s": "Design Notes",
+"h": "411933ce5894",
+"t": "How much fun a game is, how accurate",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 550,
+"p": 12,
+"s": "Design Notes",
+"h": "a3c026f5a483",
+"t": "And we are visual creatures.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 551,
+"p": 12,
+"s": "Design Notes",
+"h": "2f9144f07b52",
+"t": "We respond and understand first and foremost according",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 552,
+"p": 12,
+"s": "Design Notes",
+"h": "486b4c88fdb6",
+"t": "But the strictly gridless representation of the Kriegspiel",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 553,
+"p": 12,
+"s": "Design Notes",
+"h": "2afb910069b9",
+"t": "So some regulatory mechanism for quantizing position and",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 554,
+"p": 12,
+"s": "Design Notes",
+"h": "b3a46d2eba40",
+"t": "My first thought was a point-to-point system, but",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 555,
+"p": 12,
+"s": "Design Notes",
+"h": "f66d7416671c",
+"t": "Area-based systems had been used for many years,",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 556,
+"p": 12,
+"s": "Design Notes",
+"h": "aec09cbd2241",
+"t": "The key decision that transformed areas into a",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 557,
+"p": 12,
+"s": "Design Notes",
+"h": "d89745dd0e2e",
+"t": "And it was this choice that really locked",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 558,
+"p": 12,
+"s": "Design Notes",
+"h": "46e141d31716",
+"t": "Sadly, I had no game rules or mechanisms",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 559,
+"p": 12,
+"s": "Design Notes",
+"h": "15b562611f85",
+"t": "I knew how the game would look, but",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 560,
+"p": 12,
+"s": "Design Notes",
+"h": "7ca35110944a",
+"t": "My main game play objective was fast play.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 561,
+"p": 12,
+"s": "Design Notes",
+"h": "8c9a8ce17262",
+"t": "The goal was to make a game playable",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 562,
+"p": 12,
+"s": "Design Notes",
+"h": "3357ab2ab4eb",
+"t": "The first consequence of the quest for fast",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 563,
+"p": 12,
+"s": "Design Notes",
+"h": "58dd7687e3d2",
+"t": "It is very hard to have a game",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 564,
+"p": 12,
+"s": "Design Notes",
+"h": "b010b48bf0e4",
+"t": "More than that, the game needed to not",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 565,
+"p": 12,
+"s": "Design Notes",
+"h": "2d22c04f1f7d",
+"t": "The game needed to enable players to translate",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 566,
+"p": 12,
+"s": "Design Notes",
+"h": "6d1a432c7810",
+"t": "(Consider Chess: once a player has decided what",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 567,
+"p": 12,
+"s": "Design Notes",
+"h": "62ad9ada60b3",
+"t": "Chess play is think, move, think, move: that’s",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 568,
+"p": 12,
+"s": "Design Notes",
+"h": "a96964dd4677",
+"t": "But not wasting the players’ time isn’t only",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 569,
+"p": 12,
+"s": "Design Notes",
+"h": "5e79c4e6ab60",
+"t": "If a decision isn’t important, it shouldn’t be",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 570,
+"p": 12,
+"s": "Design Notes",
+"h": "3d186a6e3ebb",
+"t": "Players should always feel like every choice they",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 571,
+"p": 12,
+"s": "Design Notes",
+"h": "eebbc5aa7158",
+"t": "Part of the solution was to not only",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 572,
+"p": 12,
+"s": "Design Notes",
+"h": "9fd8c41a35bb",
+"t": "With few pieces and few areas, even a",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 573,
+"p": 12,
+"s": "Design Notes",
+"h": "18b8ee162e3f",
+"t": "Another aspect fell into my lap quite by",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 574,
+"p": 12,
+"s": "Design Notes",
+"h": "34842b7622d4",
+"t": "Early versions featured movement that was far too",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 575,
+"p": 12,
+"s": "Design Notes",
+"h": "dc0a008b4ee1",
+"t": "I needed to slow the speed down, to",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 576,
+"p": 12,
+"s": "Design Notes",
+"h": "fe8a65481b7d",
+"t": "And that was done by limiting the number",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 577,
+"p": 12,
+"s": "Design Notes",
+"h": "e30ff584460e",
+"t": "With few moves, every move also mattered.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 578,
+"p": 12,
+"s": "Design Notes",
+"h": "19e9c9e72792",
+"t": "A thing once done, could not be easily",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 579,
+"p": 12,
+"s": "Design Notes",
+"h": "f797a627f4cf",
+"t": "And the above got me to where I",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 580,
+"p": 12,
+"s": "Design Notes",
+"h": "280cc3bbb2d4",
+"t": "Every area mattered.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 581,
+"p": 12,
+"s": "Design Notes",
+"h": "0874608c3b82",
+"t": "Every move mattered.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 582,
+"p": 12,
+"s": "Design Notes",
+"h": "4bf3148db969",
+"t": "From a simulation point of view, the main",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 583,
+"p": 12,
+"s": "Design Notes",
+"h": "16b091fb6207",
+"t": "(This was a lesson I learned from Frank",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 584,
+"p": 12,
+"s": "Design Notes",
+"h": "6ce5f9c278d9",
+"t": "Differentiating the arms is everything.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 585,
+"p": 12,
+"s": "Design Notes",
+"h": "ee206f6f8143",
+"t": "The baseline arm is infantry.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 586,
+"p": 12,
+"s": "Design Notes",
+"h": "329c2e413e4a",
+"t": "And one of the most distinctive things about",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 587,
+"p": 12,
+"s": "Design Notes",
+"h": "ac8d7db57017",
+"t": "Casualties are inevitable when infantry clashes, and often",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 588,
+"p": 12,
+"s": "Design Notes",
+"h": "5853c6826c3d",
+"t": "Players used to wargames where “retreat” is a",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 589,
+"p": 12,
+"s": "Design Notes",
+"h": "ca81b9964b8f",
+"t": "The closed formations used historically to keep men",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 590,
+"p": 12,
+"s": "Design Notes",
+"h": "2f6afb0216ad",
+"t": "By contrast, cavalry is flexible and maneuverable.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 591,
+"p": 12,
+"s": "Design Notes",
+"h": "f36f815c25af",
+"t": "Closed situations with little room for maneuver tend",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 592,
+"p": 12,
+"s": "Design Notes",
+"h": "bea5223c4694",
+"t": "Artillery is the opposite pole from cavalry: of",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 593,
+"p": 12,
+"s": "Design Notes",
+"h": "7f0d0a668300",
+"t": "It is the ultimate positional arm.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 594,
+"p": 12,
+"s": "Design Notes",
+"h": "14d077931b87",
+"t": "TRIOMPHE À MARENGO is the fourth of the",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 595,
+"p": 12,
+"s": "Design Notes",
+"h": "d47a6586a09d",
+"t": "It had its origins as a new edition",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 596,
+"p": 12,
+"s": "Design Notes",
+"h": "16b96fb795ed",
+"t": "The order of battle is largely the same,",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 597,
+"p": 12,
+"s": "Design Notes",
+"h": "9dd5849d4f06",
+"t": "There are many small rules differences between this",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 598,
+"p": 12,
+"s": "Design Notes",
+"h": "8bce1b27856b",
+"t": "None of the earlier games I did had",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 599,
+"p": 12,
+"s": "Design Notes",
+"h": "9cb5143211ba",
+"t": "Its particular strength is the way that terrain",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 600,
+"p": 12,
+"s": "Design Notes",
+"h": "6616ee5924cd",
+"t": "I do think that players will find that",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 601,
+"p": 12,
+"s": "Design Notes",
+"h": "7415736c1d00",
+"t": "Bonaparte at Marengo is a good game.",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 602,
+"p": 12,
+"s": "Design Notes",
+"h": "811094ff1dcf",
+"t": "I was proud of it in 2005 and",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 603,
+"p": 12,
+"s": "Design Notes",
+"h": "949738944248",
+"t": "But I do feel that really only with",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 604,
+"p": 12,
+"s": "Design Notes",
+"h": "852490f46533",
+"t": "As it is, time and age have caught",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 605,
+"p": 12,
+"s": "Design Notes",
+"h": "f66a91ef30dd",
+"t": "I do feel that it is a good",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+},
+{
+"i": 606,
+"p": 12,
+"s": "Design Notes",
+"h": "21296dc33544",
+"t": "Rachel Simmons aka Bowen Simmons Sunnyvale, November 2021",
+"estado": "no_normativa",
+"motivo": "historia/diseño/componentes"
+}
+]

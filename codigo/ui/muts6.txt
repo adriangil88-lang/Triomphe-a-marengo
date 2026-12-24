@@ -1,0 +1,12 @@
+w01_side|||online.hostSide=$('ol-side').value;|||online.hostSide='A';
+w02_seedfloat|||online.seed=(Math.random()*1e9)|0;|||online.seed=(Math.random()*1e9);
+w03_guestH|||H=OPP(m.hs);g=new Game(D,m.s,{});undoStack=[];for(const f of RPCS)|||H=m.hs;g=new Game(D,m.s,{});undoStack=[];for(const f of RPCS)
+w04_noremote|||await online.pc.setRemoteDescription(o.d);olMsg('Conectando…');|||olMsg('Conectando…');
+w05_ws|||code=code.replace(/\s+/g,'');const k=code[0]|||const k=code[0]
+w06_hashkeep|||try{history.replaceState(null,'',location.href.split('#')[0]);}catch(e){}|||void 0;
+w07_nolost|||online.lost=true;toast('Se ha perdido la conexión con tu rival.',6000);|||toast('Se ha perdido la conexión con tu rival.',6000);
+w08_reseed|||seed:olKeep.seed,pend:olKeep.pend|||seed:1,pend:olKeep.pend
+w09_unzipcatch|||w.write(u).catch(()=>{});w.close().catch(()=>{});|||w.write(u);w.close();
+w10_prefix|||const code='TAMO:'+await zip(JSON.stringify({d:pc.localDescription,side:online.hostSide,seed:online.seed}));|||const code='TAMX:'+await zip(JSON.stringify({d:pc.localDescription,side:online.hostSide,seed:online.seed}));
+w11_answer|||$('ol-out2').value='TAMO:'+await zip(JSON.stringify({d:pc.localDescription}))|||$('ol-out2').value='TAMO:'+await zip(JSON.stringify({d:pc.localDescription,side:'A'}))
+w12_noerr|||olMsg('Código no válido: '+e.message);|||olMsg('');

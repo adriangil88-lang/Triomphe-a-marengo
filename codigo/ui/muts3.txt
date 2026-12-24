@@ -1,0 +1,16 @@
+q01_enc200|||log.slice(-200)|||log.slice(-100)
+q02_encutf|||btoa(unescape(encodeURIComponent(j)))|||btoa(j.replace(/[^\x00-\x7f]/g,'?'))
+q03_slots12|||L.slice(0,12)|||L.slice(0,13)
+q04_slotorder|||L.unshift(Object.assign(snapshot(),{name:n}))|||L.push(Object.assign(snapshot(),{name:n}))
+q05_defname|||`Partida ${L.length+1}`|||`Partida ${L.length}`
+q06_undo40|||if(undoStack.length>40)undoStack.shift();|||if(undoStack.length>40)undoStack.pop();
+q07_undopop|||okRun=false;undoStack.pop();toast(r.err|||okRun=false;toast(r.err
+q08_undoexc|||console.error(e);undoStack.pop();toast('Error: '|||console.error(e);toast('Error: '
+q09_undobusy|||function undo(){if(busy||!undoStack.length||g.T.side!==H)return;g.s=JSON.parse(undoStack.pop());|||function undo(){if(busy||!undoStack.length||g.T.side!==H)return;g.s=JSON.parse(undoStack[undoStack.length-1]);
+q10_savekey|||store.set('tam.save',JSON.stringify(snapshot()));|||store.set('tam.save',JSON.stringify({s:g.s,H:H==='A'?'F':'A',t:Date.now()}));
+q11_importcheck|||if(!o.s||!o.H)throw 0;cargar(o);|||cargar(o);
+q12_cargarstack|||function cargar(o){olClose();H=o.H;g=new Game(D,JSON.parse(JSON.stringify(o.s)),{});undoStack=[];|||function cargar(o){olClose();H=o.H;g=new Game(D,o.s,{});undoStack=[];
+q13_backupkeys|||if(k&&k.indexOf('tam.')===0)o.data[k]=localStorage.getItem(k);|||if(k)o.data[k]=localStorage.getItem(k);
+q14_delete|||b2.onclick=()=>{L.splice(i,1);|||b2.onclick=()=>{L.splice(0,1);
+q15_loadH|||function cargar(o){olClose();H=o.H;|||function cargar(o){olClose();H=H;
+q16_snapjson|||function snap(){if(online)return;undoStack.push(JSON.stringify(g.s));|||function snap(){if(online)return;undoStack.push(g.s);

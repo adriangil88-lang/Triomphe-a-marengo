@@ -1,0 +1,23 @@
+a01_tema|||['aj-tema','tema'],|||['aj-tema','temaX'],
+a02_rv|||['aj-rv','rv']];|||['aj-rv','vel']];
+a03_nosave|||cfg[k]=e.target.value;saveCfg();applyTheme();|||cfg[k]=e.target.value;applyTheme();
+a04_nosavechk|||cfg[k]=e.target.checked;saveCfg();if(g)|||cfg[k]=e.target.checked;if(g)
+a05_theme_else|||setAttribute('data-theme',cfg.tema);else document.documentElement.removeAttribute('data-theme');|||setAttribute('data-theme',cfg.tema);
+a06_cb|||r.classList.toggle('cb',!!cfg.daltonico);|||r.classList.toggle('cb',false);
+a07_ui|||({g:1.15,x:1.3})|||({g:1.15,x:1.2})
+a08_niv|||if(k==='niv'&&ai)ai.setLevel(cfg.niv);|||
+a09_vista|||if(k==='vista')set3D(cfg.vista==='3d');|||
+a10_vib|||function buzz(p){if(cfg.vib===false)return;|||function buzz(p){
+a11_conf|||if(!cfg.conf||!g)return fn();|||return fn();
+a12_coachreset|||if(cfg.coach)cfg.coachDone=false;|||
+a13_coachoff|||cfg.coach=false;cfg.coachDone=true;saveCfg();coachRender();|||cfg.coach=false;saveCfg();coachRender();
+a14_dur|||const dur=ms=>ms*(+cfg.vel)/speed();|||const dur=ms=>ms*(+cfg.vel);
+a15_tabla|||<tr><th>Defensa</th><td>− ${esc(m[3])}</td>|||<tr><th>Defensa</th><td>− ${esc(m[2])}</td>
+a16_esc|||<div class="cb-head">${esc(gr.open.replace(/\.$/,''))}</div>|||<div class="cb-head">${gr.open.replace(/\.$/,'')}</div>
+a17_veredicto|||/atacante/.test(m[6])?'att':'def'}">|||/atacante/.test(m[6])?'def':'att'}">
+a18_term|||/declara bombardeo|completa el bombardeo|recibe \d+ ficha|^Limpieza/.test(t)|||/declara bombardeo|completa el bombardeo|recibe \d+ ficha/.test(t)
+a19_txtsync|||$('ajx-txt').value=cfg.txt||'';|||$('ajx-txt').value='';
+a20_vistasync|||$('aj-vista').value=cfg.vista;|||
+a21_reveal|||const reveal=()=>cfg.revelar&&!online;|||const reveal=()=>cfg.revelar;
+a22_nombres|||gLb.style.display=(cfg.nombres||view.k>0.3)?'':'none';|||gLb.style.display=(view.k>0.3)?'':'none';
+a23_sinincid|||if(!asalto&&!gr.lines.length)h+='<div class="hint">Sin más incidencias.</div>';|||if(!gr.lines.length)h+='<div class="hint">Sin más incidencias.</div>';

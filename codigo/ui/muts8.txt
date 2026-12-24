@@ -1,0 +1,18 @@
+r01_same|||if(!first&&same&&!lines.length)return;|||
+r02_merge|||f.lines=f.lines.concat(lines);return;|||return;
+r03_lnoff|||const lines=s.log.slice(rec.ln).map(l=>l.t);|||const lines=s.log.slice(rec.ln+1).map(l=>l.t);
+r04_framelog|||rec.frames.push({s:JSON.stringify(Object.assign({},s,{log:[]})),lines,locs:[...changed]});|||rec.frames.push({s:JSON.stringify(Object.assign({},s)),lines,locs:[...changed]});
+r05_norestore|||finally{g.s=orig;[trails,hlPid,trStep]=trSave;|||finally{[trails,hlPid,trStep]=trSave;
+r06_nobusy|||replaying=true;busy=true;abortRep=false;paused=false;|||replaying=true;abortRep=false;paused=false;
+r07_guard|||if(!lastAI||lastAI.frames.length<2){toast('Todavía no hay un turno del rival que repetir.');return;}|||if(false){toast('Todavía no hay un turno del rival que repetir.');return;}
+r08_rstop|||function rstop(){abortRep=true;}|||function rstop(){}
+r09_pause|||if(!paused)left-=50;|||left-=50;
+r10_waitabort|||while(left>0){if(abortRep)return;|||while(left>0){
+r11_sep|||if(l.n!==last){last=l.n;|||if(false){last=l.n;
+r12_sub|||/^(Continuación|Limpieza|Líderes|Resultado|Ataque bloqueado|El atacante|Defensa|Contraataque)/.test(l.t)|||/^(Continuación|Líderes|Resultado|Ataque bloqueado|El atacante|Defensa|Contraataque)/.test(l.t)
+r13_solo|||b.className=cfg.solo?'solo':'';|||b.className='';
+r14_scroll|||b.scrollTop=b.scrollHeight;|||void 0;
+r15_lastframe|||if(rec){snapFrame();lastAI=rec;rec=null;}|||if(rec){lastAI=rec;rec=null;}
+r16_round|||rec={side:g.T.side,round:g.s.round,|||rec={side:g.T.side,round:g.s.round+1,
+r17_sideleyenda|||${TIMES[Math.min(lastAI.round,15)]} · ${SN[lastAI.side]}${f.lines.length|||${TIMES[Math.min(lastAI.round,15)]} · ${SN[H]}${f.lines.length
+r18_keepstrip|||finally{g.s=orig;[trails,hlPid,trStep]=trSave;replaying=false;abortRep=false;busy=false;showStrip(false);|||finally{g.s=orig;[trails,hlPid,trStep]=trSave;replaying=false;abortRep=false;busy=false;

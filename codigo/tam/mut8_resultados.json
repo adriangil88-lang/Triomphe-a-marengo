@@ -1,0 +1,350 @@
+{
+ "61:13": {
+  "L": 61,
+  "antes": "const NB = 12, NCTX = 3;               // base features per option × context crossings",
+  "despues": "const NB = 12, NCTX = 2;               // base features per option × context crossings",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "63:5": {
+  "L": 63,
+  "antes": "const th = { act: FEATS.map(k => (DEF_W[k] || 0) * SC[k]) };",
+  "despues": "const th = { act: FEATS.map(k => (DEF_W[k] && 0) * SC[k]) };",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "70:13": {
+  "L": 70,
+  "antes": "th.pass = mk({}); return { v: 3, gen: 0, theta: { A: th, F: JSON.parse(JSON.stringify(th)) } };",
+  "despues": "th.pass = mk({}); return { v: 2, gen: 0, theta: { A: th, F: JSON.parse(JSON.stringify(th)) } };",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "74:4": {
+  "L": 74,
+  "antes": "if (obj && obj.v === 3 && obj.theta) for (const s of ['A', 'F']) for (const k in base.theta[s]) if (obj.theta[",
+  "despues": "if (obj || obj.v === 3 && obj.theta) for (const s of ['A', 'F']) for (const k in base.theta[s]) if (obj.theta[",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "74:6": {
+  "L": 74,
+  "antes": "if (obj && obj.v === 3 && obj.theta) for (const s of ['A', 'F']) for (const k in base.theta[s]) if (obj.theta[",
+  "despues": "if (obj && obj.v !== 3 && obj.theta) for (const s of ['A', 'F']) for (const k in base.theta[s]) if (obj.theta[",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "74:13": {
+  "L": 74,
+  "antes": "if (obj && obj.v === 3 && obj.theta) for (const s of ['A', 'F']) for (const k in base.theta[s]) if (obj.theta[",
+  "despues": "if (obj && obj.v === 2 && obj.theta) for (const s of ['A', 'F']) for (const k in base.theta[s]) if (obj.theta[",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "75:6": {
+  "L": 75,
+  "antes": "if (obj && obj.v === 3) base.gen = obj.gen || 0;",
+  "despues": "if (obj && obj.v !== 3) base.gen = obj.gen || 0;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "75:5": {
+  "L": 75,
+  "antes": "if (obj && obj.v === 3) base.gen = obj.gen || 0;",
+  "despues": "if (obj && obj.v === 3) base.gen = obj.gen && 0;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "75:4": {
+  "L": 75,
+  "antes": "if (obj && obj.v === 3) base.gen = obj.gen || 0;",
+  "despues": "if (obj || obj.v === 3) base.gen = obj.gen || 0;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "75:13": {
+  "L": 75,
+  "antes": "if (obj && obj.v === 3) base.gen = obj.gen || 0;",
+  "despues": "if (obj && obj.v === 2) base.gen = obj.gen || 0;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "102:9": {
+  "L": 102,
+  "antes": "function sample(p, rnd) { let r = rnd(), a = 0; for (let i = 0; i < p.length; i++) { a += p[i]; if (r < a) ret",
+  "despues": "function sample(p, rnd) { let r = rnd(), a = 0; for (let i = 0; i < p.length; i++) { a += p[i]; if (r < a) ret",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "102:0": {
+  "L": 102,
+  "antes": "function sample(p, rnd) { let r = rnd(), a = 0; for (let i = 0; i < p.length; i++) { a += p[i]; if (r < a) ret",
+  "despues": "function sample(p, rnd) { let r = rnd(), a = 0; for (let i = 0; i <= p.length; i++) { a += p[i]; if (r < a) re",
+  "muerto": null
+ },
+ "108:6": {
+  "L": 108,
+  "antes": "const hid = d.s.pieces.filter(p => !p.dead && p.side !== side && !p.rev && !(p.side === 'A' && p.t === 'A' && ",
+  "despues": "const hid = d.s.pieces.filter(p => !p.dead && p.side !== side && !p.rev && !(p.side !== 'A' && p.t === 'A' && ",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "108:4": {
+  "L": 108,
+  "antes": "const hid = d.s.pieces.filter(p => !p.dead && p.side !== side && !p.rev && !(p.side === 'A' && p.t === 'A' && ",
+  "despues": "const hid = d.s.pieces.filter(p => !p.dead || p.side !== side && !p.rev && !(p.side === 'A' && p.t === 'A' && ",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "108:7": {
+  "L": 108,
+  "antes": "const hid = d.s.pieces.filter(p => !p.dead && p.side !== side && !p.rev && !(p.side === 'A' && p.t === 'A' && ",
+  "despues": "const hid = d.s.pieces.filter(p => !p.dead && p.side === side && !p.rev && !(p.side === 'A' && p.t === 'A' && ",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "108:0": {
+  "L": 108,
+  "antes": "const hid = d.s.pieces.filter(p => !p.dead && p.side !== side && !p.rev && !(p.side === 'A' && p.t === 'A' && ",
+  "despues": "const hid = d.s.pieces.filter(p => !p.dead && p.side !== side && !p.rev && !(p.side === 'A' && p.t === 'A' && ",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "110:2": {
+  "L": 110,
+  "antes": "for (let i = faces.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [faces[i], faces[j]] = [fa",
+  "despues": "for (let i = faces.length - 1; i >= 0; i--) { const j = Math.floor(rnd() * (i + 1)); [faces[i], faces[j]] = [f",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "110:8": {
+  "L": 110,
+  "antes": "for (let i = faces.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [faces[i], faces[j]] = [fa",
+  "despues": "for (let i = faces.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i - 1)); [faces[i], faces[j]] = [fa",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "110:9": {
+  "L": 110,
+  "antes": "for (let i = faces.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [faces[i], faces[j]] = [fa",
+  "despues": "for (let i = faces.length + 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [faces[i], faces[j]] = [fa",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "328:5": {
+  "L": 328,
+  "antes": "const cnt = {}; for (const t of traces) cnt[t.s + t.k] = (cnt[t.s + t.k] || 0) + 1;",
+  "despues": "const cnt = {}; for (const t of traces) cnt[t.s + t.k] = (cnt[t.s + t.k] && 0) + 1;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "328:8": {
+  "L": 328,
+  "antes": "const cnt = {}; for (const t of traces) cnt[t.s + t.k] = (cnt[t.s + t.k] || 0) + 1;",
+  "despues": "const cnt = {}; for (const t of traces) cnt[t.s + t.k] = (cnt[t.s + t.k] || 0) - 1;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "330:12": {
+  "L": 330,
+  "antes": "const th = params.theta[t.s][t.k]; if (!th || t.F.length < 2) continue;",
+  "despues": "const th = params.theta[t.s][t.k]; if (!th || t.F.length < 3) continue;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "330:10": {
+  "L": 330,
+  "antes": "const th = params.theta[t.s][t.k]; if (!th || t.F.length < 2) continue;",
+  "despues": "const th = params.theta[t.s][t.k]; if (!th || t.F.length < 2)",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "330:5": {
+  "L": 330,
+  "antes": "const th = params.theta[t.s][t.k]; if (!th || t.F.length < 2) continue;",
+  "despues": "const th = params.theta[t.s][t.k]; if (!th && t.F.length < 2) continue;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "330:0": {
+  "L": 330,
+  "antes": "const th = params.theta[t.s][t.k]; if (!th || t.F.length < 2) continue;",
+  "despues": "const th = params.theta[t.s][t.k]; if (!th || t.F.length <= 2) continue;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "331:0": {
+  "L": 331,
+  "antes": "const sc = t.F.map(r => { let s = 0; for (let i = 0; i < r.length; i++) s += th[i] * r[i]; return s; });",
+  "despues": "const sc = t.F.map(r => { let s = 0; for (let i = 0; i <= r.length; i++) s += th[i] * r[i]; return s; });",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "333:6": {
+  "L": 333,
+  "antes": "const isAct = t.k === 'act', norm = Math.min(1, 6 / cnt[t.s + t.k]) * (isAct ? 12 : 1.0), cap = isAct ? 1.5 : ",
+  "despues": "const isAct = t.k !== 'act', norm = Math.min(1, 6 / cnt[t.s + t.k]) * (isAct ? 12 : 1.0), cap = isAct ? 1.5 : ",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "334:0": {
+  "L": 334,
+  "antes": "for (let i = 0; i < th.length; i++) {",
+  "despues": "for (let i = 0; i <= th.length; i++) {",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "335:0": {
+  "L": 335,
+  "antes": "let g = t.F[t.c][i]; for (let j = 0; j < p.length; j++) g -= p[j] * t.F[j][i];",
+  "despues": "let g = t.F[t.c][i]; for (let j = 0; j <= p.length; j++) g -= p[j] * t.F[j][i];",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "337:2": {
+  "L": 337,
+  "antes": "if (th[i] > lim) th[i] = lim; if (th[i] < -lim) th[i] = -lim;",
+  "despues": "if (th[i] >= lim) th[i] = lim; if (th[i] < -lim) th[i] = -lim;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "337:0": {
+  "L": 337,
+  "antes": "if (th[i] > lim) th[i] = lim; if (th[i] < -lim) th[i] = -lim;",
+  "despues": "if (th[i] > lim) th[i] = lim; if (th[i] <= -lim) th[i] = -lim;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "342:5": {
+  "L": 342,
+  "antes": "opts = opts || {};",
+  "despues": "opts = opts && {};",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "343:5": {
+  "L": 343,
+  "antes": "const pickLv = () => { if (!opts.mix) return opts.level || 'medium'; const r = Math.random(); return r < 0.3 ?",
+  "despues": "const pickLv = () => { if (!opts.mix) return opts.level && 'medium'; const r = Math.random(); return r < 0.3 ?",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "343:0": {
+  "L": 343,
+  "antes": "const pickLv = () => { if (!opts.mix) return opts.level || 'medium'; const r = Math.random(); return r < 0.3 ?",
+  "despues": "const pickLv = () => { if (!opts.mix) return opts.level || 'medium'; const r = Math.random(); return r <= 0.3 ",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "344:5": {
+  "L": 344,
+  "antes": "const mk = side => new AI(side, params, { level: pickLv(), learn: true, maxCand: opts.maxCand || 30, samples: ",
+  "despues": "const mk = side => new AI(side, params, { level: pickLv(), learn: true, maxCand: opts.maxCand && 30, samples: ",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "347:4": {
+  "L": 347,
+  "antes": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "despues": "while (!g.s.over || n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "muerto": null
+ },
+ "347:0": {
+  "L": 347,
+  "antes": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "despues": "while (!g.s.over && n++ <= 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) brea",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "347:11": {
+  "L": 347,
+  "antes": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "despues": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over)  cons",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "347:6": {
+  "L": 347,
+  "antes": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "despues": "while (!g.s.over && n++ < 40) { const ai = g.s.side !== 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "348:3": {
+  "L": 348,
+  "antes": "const o = g.s.over || { winner: g.morale('A') >= g.morale('F') ? 'A' : 'F' };",
+  "despues": "const o = g.s.over || { winner: g.morale('A') > g.morale('F') ? 'A' : 'F' };",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "348:5": {
+  "L": 348,
+  "antes": "const o = g.s.over || { winner: g.morale('A') >= g.morale('F') ? 'A' : 'F' };",
+  "despues": "const o = g.s.over && { winner: g.morale('A') >= g.morale('F') ? 'A' : 'F' };",
+  "muerto": null
+ },
+ "353:5": {
+  "L": 353,
+  "antes": "state = state || { b: { A: 0, F: 0 } };",
+  "despues": "state = state && { b: { A: 0, F: 0 } };",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "355:5": {
+  "L": 355,
+  "antes": "const lr = (opts && opts.lr) || 0.03;",
+  "despues": "const lr = (opts && opts.lr) && 0.03;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "355:4": {
+  "L": 355,
+  "antes": "const lr = (opts && opts.lr) || 0.03;",
+  "despues": "const lr = (opts || opts.lr) || 0.03;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "358:6": {
+  "L": 358,
+  "antes": "const R = (r.winner === side ? 1 : -1) + 0.03 * (side === 'A' ? r.md : -r.md) + 0.12 * (side === 'A' ? 1 : -1)",
+  "despues": "const R = (r.winner !== side ? 1 : -1) + 0.03 * (side === 'A' ? r.md : -r.md) + 0.12 * (side === 'A' ? 1 : -1)",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "358:13": {
+  "L": 358,
+  "antes": "const R = (r.winner === side ? 1 : -1) + 0.03 * (side === 'A' ? r.md : -r.md) + 0.12 * (side === 'A' ? 1 : -1)",
+  "despues": "const R = (r.winner === side ? 1 : -1) + 0.03 * (side === 'A' ? r.md : -r.md) + 0.12 * (side === 'A' ? 1 : -1)",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "363:5": {
+  "L": 363,
+  "antes": "params.gen = (params.gen || 0) + 1;",
+  "despues": "params.gen = (params.gen && 0) + 1;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "363:8": {
+  "L": 363,
+  "antes": "params.gen = (params.gen || 0) + 1;",
+  "despues": "params.gen = (params.gen || 0) - 1;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "367:5": {
+  "L": 367,
+  "antes": "const A = new AI('A', pA, { level: levA || 'medium' }), F = new AI('F', pF, { level: levF || 'medium' });",
+  "despues": "const A = new AI('A', pA, { level: levA && 'medium' }), F = new AI('F', pF, { level: levF || 'medium' });",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "369:4": {
+  "L": 369,
+  "antes": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "despues": "while (!g.s.over || n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "369:6": {
+  "L": 369,
+  "antes": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "despues": "while (!g.s.over && n++ < 40) { const ai = g.s.side !== 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "369:0": {
+  "L": 369,
+  "antes": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "despues": "while (!g.s.over && n++ <= 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) brea",
+  "muerto": null
+ },
+ "369:11": {
+  "L": 369,
+  "antes": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over) break",
+  "despues": "while (!g.s.over && n++ < 40) { const ai = g.s.side === 'A' ? A : F; await ai.playTurn(g); if (g.s.over)  cons",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "370:3": {
+  "L": 370,
+  "antes": "const o = g.s.over || { winner: g.morale('A') >= g.morale('F') ? 'A' : 'F' };",
+  "despues": "const o = g.s.over || { winner: g.morale('A') > g.morale('F') ? 'A' : 'F' };",
+  "muerto": null
+ },
+ "370:5": {
+  "L": 370,
+  "antes": "const o = g.s.over || { winner: g.morale('A') >= g.morale('F') ? 'A' : 'F' };",
+  "despues": "const o = g.s.over && { winner: g.morale('A') >= g.morale('F') ? 'A' : 'F' };",
+  "muerto": null
+ },
+ "375:7": {
+  "L": 375,
+  "antes": "if (typeof module !== 'undefined' && module.exports) module.exports = out; else root.TAMAI = out;",
+  "despues": "if (typeof module === 'undefined' && module.exports) module.exports = out; else root.TAMAI = out;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "375:4": {
+  "L": 375,
+  "antes": "if (typeof module !== 'undefined' && module.exports) module.exports = out; else root.TAMAI = out;",
+  "despues": "if (typeof module !== 'undefined' || module.exports) module.exports = out; else root.TAMAI = out;",
+  "muerto": "audit26_ia_aprendizaje.js"
+ },
+ "376:7": {
+  "L": 376,
+  "antes": "})(typeof window !== 'undefined' ? window : globalThis);",
+  "despues": "})(typeof window === 'undefined' ? window : globalThis);",
+  "muerto": "audit26_ia_aprendizaje.js"
+ }
+}

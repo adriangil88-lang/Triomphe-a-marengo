@@ -1,0 +1,13 @@
+o01_noredact|||(p.side===online.hostSide&&!p.rev&&!p.dead)?Object.assign({},p,{t:'?',s:1,max:1}):p|||p
+o02_redactrev|||(p.side===online.hostSide&&!p.rev&&!p.dead)?|||(p.side===online.hostSide&&!p.dead)?
+o03_redactdead|||(p.side===online.hostSide&&!p.rev&&!p.dead)?|||(p.side===online.hostSide&&!p.rev)?
+o04_redactguest|||(p.side===online.hostSide&&!p.rev&&!p.dead)?|||(p.side!==online.hostSide&&!p.rev&&!p.dead)?
+o05_redactmax|||{t:'?',s:1,max:1}|||{t:'?',s:p.s,max:p.max}
+o06_log80|||log:g.s.log.slice(-80)|||log:g.s.log.slice(-200)
+o07_rpcwhite|||!RPCS.includes(m.fn)||g.s.over||g.T.side!==OPP(H)|||g.s.over||g.T.side!==OPP(H)
+o08_rpcover|||!RPCS.includes(m.fn)||g.s.over||g.T.side!==OPP(H)|||!RPCS.includes(m.fn)||g.T.side!==OPP(H)
+o09_rpcturn|||!RPCS.includes(m.fn)||g.s.over||g.T.side!==OPP(H)|||!RPCS.includes(m.fn)||g.s.over
+o10_chunk12|||j.slice(i*12000,(i+1)*12000)|||j.slice(i*12000,(i+1)*11999)
+o11_chunkcount|||if(b.filter(x=>x!=null).length===m.n)|||if(b.filter(x=>x!=null).length===m.n-1)
+o12_guestH|||H=OPP(m.hs);g=new Game(D,m.s,{})|||H=m.hs;g=new Game(D,m.s,{})
+o13_mutstate|||Object.assign({},g.s,{log:|||Object.assign(g.s,{log:

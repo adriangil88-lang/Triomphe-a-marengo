@@ -1,0 +1,13 @@
+r01_cap|||Math.min(p.s,p.t==='I'?3:p.t==='C'?2:1)|||Math.min(p.s,2)
+r02_back|||if(!vis)return pre+'back';|||if(false)return pre+'back';
+r03_seen|||function seen(p){return p.side===H||reveal()||p.rev;}|||function seen(p){return true;}
+r04_dis|||if(p.side==='F'&&!p.org&&vis){const dw=44|||if(p.side==='F'&&vis){const dw=44
+r05_bomb|||if(p.bomb&&p.side===H)el('image'|||if(p.bomb)el('image'
+r06_lado|||*ch};});}@@  const a=g.d.app[pos];const s=a.a===loc?1:-1;|||*ch};});}@@  const a=g.d.app[pos];const s=1;
+r07_solape|||const cw=d.w+6,ch=d.h+4|||const cw=4,ch=4
+r08_opac|||g.T.acted[p.id]&&p.side===g.T.side?.6:1|||g.T.acted[p.id]&&p.side===g.T.side?.9:1
+r09_3d_vis|||const vis = o.seen(p), key = o.sprKey(p, vis);|||const vis = true, key = o.sprKey(p, vis);
+r10_3d_dis|||rec.dis.visible = dis;|||rec.dis.visible = false;
+r11_3d_muerta|||meshes[id].m.visible = false; meshes[id].ring.visible = false;|||meshes[id].m.visible = true; meshes[id].ring.visible = false;
+r12_3d_pos|||rec.tx = pts[i].x; rec.tz = pts[i].y;|||rec.tx = pts[i].x; rec.tz = pts[0].y;
+r13_3d_bomb|||rec.bomb.visible = !!(p.bomb && p.side === o.getH());|||rec.bomb.visible = !!p.bomb;

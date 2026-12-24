@@ -1,0 +1,29 @@
+v01_rotl|||onclick="TAM.cam('rot',-20)">⟲|||onclick="TAM.cam('rot',-25)">⟲
+v02_rotr|||onclick="TAM.cam('rot',20)">⟳|||onclick="TAM.cam('rot',15)">⟳
+v03_tiltup|||onclick="TAM.cam('tilt',-10)">⤒|||onclick="TAM.cam('tilt',10)">⤒
+v04_top|||goTo(ctl.target.x, ctl.target.z, ctl.dist, 450, 89.5 * DEG, 0)|||goTo(ctl.target.x, ctl.target.z, ctl.dist, 450, 88 * DEG, 0)
+v05_topyaw|||goTo(ctl.target.x, ctl.target.z, ctl.dist, 450, 89.5 * DEG, 0)|||goTo(ctl.target.x, ctl.target.z, ctl.dist, 450, 89.5 * DEG)
+v06_low|||ctl.dist, 450, 24 * DEG)|||ctl.dist, 450, 25 * DEG)
+v07_obl|||ctl.dist, 450, 56 * DEG)|||ctl.dist, 450, 55 * DEG)
+v08_pmin|||ctl.pitch = Math.max(14 * DEG, Math.min(89.5 * DEG, ctl.pitch)); }|||ctl.pitch = Math.max(15 * DEG, Math.min(89.5 * DEG, ctl.pitch)); }
+v09_pmax|||ctl.pitch = Math.max(14 * DEG, Math.min(89.5 * DEG, ctl.pitch)); }|||ctl.pitch = Math.max(14 * DEG, Math.min(89 * DEG, ctl.pitch)); }
+v10_mind|||const minD = 260,|||const minD = 250,
+v11_maxd|||maxD = Math.max(W, H) * 2.1;|||maxD = Math.max(W, H) * 2.0;
+v12_wheel|||zoomTo(e.deltaY < 0 ? 1.18 : 1 / 1.18,|||zoomTo(e.deltaY < 0 ? 1.2 : 1 / 1.2,
+v13_zoomcomp|||ctl.target.x += before.x - after.x; ctl.target.z += before.z - after.z;|||ctl.target.x += before.x - after.x;
+v14_thr|||(pr.t === 'touch' ? 9 : 5)|||(pr.t === 'touch' ? 12 : 5)
+v15_pan|||Math.max(0.25, sp)) * k; ctl.target.z|||Math.max(0.3, sp)) * k; ctl.target.z
+v16_pinchyaw|||ctl.yaw -= da;|||ctl.yaw += da;
+v17_pinchzoom|||const f = d / pinch.d; zoomTo(f, mx - r.left, my - r.top);|||const f = d / pinch.d; zoomTo(f * 1.05, mx - r.left, my - r.top);
+v18_dbl|||Math.max(minD, ctl.dist / 1.8), 380)|||Math.max(minD, ctl.dist / 1.5), 380)
+v19_near|||if (bd > 120 * 120) best = null;|||if (bd > 100 * 100) best = null;
+v20_limp|||pickables.filter(m => m.visible)|||pickables
+v21_portrait|||v3.setYaw(portrait?(H==='A'?-90:90):0,instant)|||v3.setYaw(portrait?(H==='A'?90:-90):0,instant)
+v22_fill|||const pitch = 76 * DEG,|||const pitch = 75 * DEG,
+v23_keys|||else if(is3&&(k==='['||k==='q'||k==='Q'))cam('rot',-20);|||else if(is3&&(k==='['||k==='q'||k==='Q'))cam('rot',-15);
+v24_keyE|||else if(is3&&(k===']'||k==='e'||k==='E'))cam('rot',20);|||else if(is3&&(k===']'||k==='e'))cam('rot',20);
+v25_hover|||Locale ${h.id} · capacidad ${l.cap}|||Zona ${h.id} · capacidad ${l.cap}
+v26_hoverEast|||${l.east?' · este de la línea':''}`,x,y);return;}tip(null);}|||`,x,y);return;}tip(null);}
+v27_tap3|||if(h.kind==='piece')return pickPiece(h.id);|||if(h.kind==='piece')return;
+v28_poly|||if ((a[1] > y) !== (b[1] > y) && x < (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; }|||if ((a[1] > y) !== (b[1] > y) && x <= (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]) + a[0] + 30) c = !c; } return c; }
+v29_pinchcancel|||canvas.addEventListener('pointercancel', e => { ptrs.delete(e.pointerId); if (!ptrs.size) down = null; });|||canvas.addEventListener('pointercancel', e => { ptrs.delete(e.pointerId); });

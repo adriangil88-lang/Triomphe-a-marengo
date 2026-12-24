@@ -1,0 +1,386 @@
+{
+ "100:4": {
+  "L": 100,
+  "antes": "isHoldActive(h, side) { return this.s.pieces.some(p => !p.dead && p.side === side && p.hold === h); }",
+  "despues": "isHoldActive(h, side) { return this.s.pieces.some(p => !p.dead || p.side === side && p.hold === h); }",
+  "muerto": "audit16_refuerzos.js 100 2026"
+ },
+ "100:6": {
+  "L": 100,
+  "antes": "isHoldActive(h, side) { return this.s.pieces.some(p => !p.dead && p.side === side && p.hold === h); }",
+  "despues": "isHoldActive(h, side) { return this.s.pieces.some(p => !p.dead && p.side !== side && p.hold === h); }",
+  "muerto": "scen.js"
+ },
+ "104:4": {
+  "L": 104,
+  "antes": "for (const k of Object.keys(HOLD)) { if (k === 'AU' ? this.isHoldActive('AU', 'A') && side === 'F' : this.isHo",
+  "despues": "for (const k of Object.keys(HOLD)) { if (k === 'AU' ? this.isHoldActive('AU', 'A') || side === 'F' : this.isHo",
+  "muerto": "audit16_refuerzos.js 100 2026"
+ },
+ "104:6": {
+  "L": 104,
+  "antes": "for (const k of Object.keys(HOLD)) { if (k === 'AU' ? this.isHoldActive('AU', 'A') && side === 'F' : this.isHo",
+  "despues": "for (const k of Object.keys(HOLD)) { if (k !== 'AU' ? this.isHoldActive('AU', 'A') && side === 'F' : this.isHo",
+  "muerto": "audit16_refuerzos.js 100 2026"
+ },
+ "109:6": {
+  "L": 109,
+  "antes": "dirOf(key, from, to) { const ar = this.d.app[key].arrow; if (ar == null) return 0; return ar === to ? 1 /*east",
+  "despues": "dirOf(key, from, to) { const ar = this.d.app[key].arrow; if (ar == null) return 0; return ar !== to ? 1 /*east",
+  "muerto": "audit24_nombres_direccion.js"
+ },
+ "110:6": {
+  "L": 110,
+  "antes": "name(p) { if (this.hideFor && (this.hideFor === '*' || p.side === this.hideFor) && !p.rev) return `${p.side ==",
+  "despues": "name(p) { if (this.hideFor && (this.hideFor !== '*' || p.side === this.hideFor) && !p.rev) return `${p.side ==",
+  "muerto": "audit24_nombres_direccion.js"
+ },
+ "110:5": {
+  "L": 110,
+  "antes": "name(p) { if (this.hideFor && (this.hideFor === '*' || p.side === this.hideFor) && !p.rev) return `${p.side ==",
+  "despues": "name(p) { if (this.hideFor && (this.hideFor === '*' && p.side === this.hideFor) && !p.rev) return `${p.side ==",
+  "muerto": "audit24_nombres_direccion.js"
+ },
+ "110:4": {
+  "L": 110,
+  "antes": "name(p) { if (this.hideFor && (this.hideFor === '*' || p.side === this.hideFor) && !p.rev) return `${p.side ==",
+  "despues": "name(p) { if (this.hideFor || (this.hideFor === '*' || p.side === this.hideFor) && !p.rev) return `${p.side ==",
+  "muerto": "audit24_nombres_direccion.js"
+ },
+ "125:5": {
+  "L": 125,
+  "antes": "const tk = s.track[side][s.round] || 0;",
+  "despues": "const tk = s.track[side][s.round] && 0;",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "127:13": {
+  "L": 127,
+  "antes": "s.T = { side, cmds: 3, acted: {}, cross: {}, man: {}, noAcross: {}, noRoad: {}, org: {}, pontoon: false, roadA",
+  "despues": "s.T = { side, cmds: 2, acted: {}, cross: {}, man: {}, noAcross: {}, noRoad: {}, org: {}, pontoon: false, roadA",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "130:4": {
+  "L": 130,
+  "antes": "if (p.pos != null && !this.occ(this.other(p.pos, p.loc), OPP(side))) { p.pos = null; p.bomb = null; this.logm(",
+  "despues": "if (p.pos != null || !this.occ(this.other(p.pos, p.loc), OPP(side))) { p.pos = null; p.bomb = null; this.logm(",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "132:6": {
+  "L": 132,
+  "antes": "for (const p of this.s.pieces) if (!p.dead && p.side === side) p.rev = false;",
+  "despues": "for (const p of this.s.pieces) if (!p.dead && p.side !== side) p.rev = false;",
+  "muerto": null
+ },
+ "132:4": {
+  "L": 132,
+  "antes": "for (const p of this.s.pieces) if (!p.dead && p.side === side) p.rev = false;",
+  "despues": "for (const p of this.s.pieces) if (!p.dead || p.side === side) p.rev = false;",
+  "muerto": null
+ },
+ "137:4": {
+  "L": 137,
+  "antes": "if (ps.length && ps.some(p => p.org) && ps.some(p => !p.org)) { for (const p of ps) p.org = false; this.logm(`",
+  "despues": "if (ps.length || ps.some(p => p.org) && ps.some(p => !p.org)) { for (const p of ps) p.org = false; this.logm(`",
+  "muerto": "audit16_refuerzos.js 100 2026"
+ },
+ "142:6": {
+  "L": 142,
+  "antes": "if (T.side === 'F') {",
+  "despues": "if (T.side !== 'F') {",
+  "muerto": "scen2.js"
+ },
+ "145:4": {
+  "L": 145,
+  "antes": "if (ps.some(p => p.org && T.org[p.id]) && ps.some(p => !p.org)) return `Organizar en ${loc}: hay que organizar",
+  "despues": "if (ps.some(p => p.org || T.org[p.id]) && ps.some(p => !p.org)) return `Organizar en ${loc}: hay que organizar",
+  "muerto": "audit16_refuerzos.js 100 2026"
+ },
+ "154:4": {
+  "L": 154,
+  "antes": "for (const p of this.s.pieces) if (!p.dead && p.side === side && p.bomb && p.bomb.turn <= this.turnIdx() - 2) ",
+  "despues": "for (const p of this.s.pieces) if (!p.dead || p.side === side && p.bomb && p.bomb.turn <= this.turnIdx() - 2) ",
+  "muerto": "scen.js"
+ },
+ "154:6": {
+  "L": 154,
+  "antes": "for (const p of this.s.pieces) if (!p.dead && p.side === side && p.bomb && p.bomb.turn <= this.turnIdx() - 2) ",
+  "despues": "for (const p of this.s.pieces) if (!p.dead && p.side !== side && p.bomb && p.bomb.turn <= this.turnIdx() - 2) ",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "154:1": {
+  "L": 154,
+  "antes": "for (const p of this.s.pieces) if (!p.dead && p.side === side && p.bomb && p.bomb.turn <= this.turnIdx() - 2) ",
+  "despues": "for (const p of this.s.pieces) if (!p.dead && p.side === side && p.bomb && p.bomb.turn < this.turnIdx() - 2) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "154:12": {
+  "L": 154,
+  "antes": "for (const p of this.s.pieces) if (!p.dead && p.side === side && p.bomb && p.bomb.turn <= this.turnIdx() - 2) ",
+  "despues": "for (const p of this.s.pieces) if (!p.dead && p.side === side && p.bomb && p.bomb.turn <= this.turnIdx() - 3) ",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "158:10": {
+  "L": 158,
+  "antes": "const loc = +k; if (!com[k]) continue;",
+  "despues": "const loc = +k; if (!com[k])",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "160:4": {
+  "L": 160,
+  "antes": "if (enemyOcc || (!friendOcc && !enemyOcc && s.lastEnter[loc] === opp)) { this.logm(`${SIDE_NAME[side]} pierde ",
+  "despues": "if (enemyOcc || (!friendOcc || !enemyOcc && s.lastEnter[loc] === opp)) { this.logm(`${SIDE_NAME[side]} pierde ",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "160:5": {
+  "L": 160,
+  "antes": "if (enemyOcc || (!friendOcc && !enemyOcc && s.lastEnter[loc] === opp)) { this.logm(`${SIDE_NAME[side]} pierde ",
+  "despues": "if (enemyOcc && (!friendOcc && !enemyOcc && s.lastEnter[loc] === opp)) { this.logm(`${SIDE_NAME[side]} pierde ",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "160:6": {
+  "L": 160,
+  "antes": "if (enemyOcc || (!friendOcc && !enemyOcc && s.lastEnter[loc] === opp)) { this.logm(`${SIDE_NAME[side]} pierde ",
+  "despues": "if (enemyOcc || (!friendOcc && !enemyOcc && s.lastEnter[loc] !== opp)) { this.logm(`${SIDE_NAME[side]} pierde ",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "163:10": {
+  "L": 163,
+  "antes": "const loc = +k; if (!com[k]) continue;",
+  "despues": "const loc = +k; if (!com[k])",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "168:6": {
+  "L": 168,
+  "antes": "if (side === 'F' && s.round < 10) {",
+  "despues": "if (side !== 'F' && s.round < 10) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "168:0": {
+  "L": 168,
+  "antes": "if (side === 'F' && s.round < 10) {",
+  "despues": "if (side === 'F' && s.round <= 10) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "168:4": {
+  "L": 168,
+  "antes": "if (side === 'F' && s.round < 10) {",
+  "despues": "if (side === 'F' || s.round < 10) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "170:5": {
+  "L": 170,
+  "antes": "for (const k of Object.keys(com)) { const n = com[k] - (s.xfer[side][k] || 0); if (n > 0) el.push({ id: +k, la",
+  "despues": "for (const k of Object.keys(com)) { const n = com[k] - (s.xfer[side][k] && 0); if (n > 0) el.push({ id: +k, la",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "170:2": {
+  "L": 170,
+  "antes": "for (const k of Object.keys(com)) { const n = com[k] - (s.xfer[side][k] || 0); if (n > 0) el.push({ id: +k, la",
+  "despues": "for (const k of Object.keys(com)) { const n = com[k] - (s.xfer[side][k] || 0); if (n >= 0) el.push({ id: +k, l",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "174:4": {
+  "L": 174,
+  "antes": "if (pick != null && pick >= 0 && com[pick]) { com[pick]--; if (!com[pick]) delete com[pick]; s.unc.F++; this.l",
+  "despues": "if (pick != null || pick >= 0 && com[pick]) { com[pick]--; if (!com[pick]) delete com[pick]; s.unc.F++; this.l",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "174:3": {
+  "L": 174,
+  "antes": "if (pick != null && pick >= 0 && com[pick]) { com[pick]--; if (!com[pick]) delete com[pick]; s.unc.F++; this.l",
+  "despues": "if (pick != null && pick > 0 && com[pick]) { com[pick]--; if (!com[pick]) delete com[pick]; s.unc.F++; this.lo",
+  "muerto": null
+ },
+ "180:6": {
+  "L": 180,
+  "antes": "if (side === 'A') s.side = 'F';",
+  "despues": "if (side !== 'A') s.side = 'F';",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "182:2": {
+  "L": 182,
+  "antes": "if (s.round > 15) { this.finish(); return { ok: true, over: true }; }",
+  "despues": "if (s.round >= 15) { this.finish(); return { ok: true, over: true }; }",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "188:3": {
+  "L": 188,
+  "antes": "this.s.over = east >= 3 ? { winner: 'A', why: `Victoria marginal austriaca: ${east} piezas al este de la línea",
+  "despues": "this.s.over = east > 3 ? { winner: 'A', why: `Victoria marginal austriaca: ${east} piezas al este de la línea ",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "188:13": {
+  "L": 188,
+  "antes": "this.s.over = east >= 3 ? { winner: 'A', why: `Victoria marginal austriaca: ${east} piezas al este de la línea",
+  "despues": "this.s.over = east >= 2 ? { winner: 'A', why: `Victoria marginal austriaca: ${east} piezas al este de la línea",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "194:4": {
+  "L": 194,
+  "antes": "for (const side of ['A', 'F']) if (this.morale(side) <= 0 && !(side === 'A' && this.s.round === 0 && this.s.si",
+  "despues": "for (const side of ['A', 'F']) if (this.morale(side) <= 0 || !(side === 'A' && this.s.round === 0 && this.s.si",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "194:1": {
+  "L": 194,
+  "antes": "for (const side of ['A', 'F']) if (this.morale(side) <= 0 && !(side === 'A' && this.s.round === 0 && this.s.si",
+  "despues": "for (const side of ['A', 'F']) if (this.morale(side) < 0 && !(side === 'A' && this.s.round === 0 && this.s.sid",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "194:6": {
+  "L": 194,
+  "antes": "for (const side of ['A', 'F']) if (this.morale(side) <= 0 && !(side === 'A' && this.s.round === 0 && this.s.si",
+  "despues": "for (const side of ['A', 'F']) if (this.morale(side) <= 0 && !(side !== 'A' && this.s.round === 0 && this.s.si",
+  "muerto": "scen.js"
+ },
+ "203:1": {
+  "L": 203,
+  "antes": "const s = this.s; if (n <= 0) return;",
+  "despues": "const s = this.s; if (n < 0) return;",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "205:0": {
+  "L": 205,
+  "antes": "for (let i = 0; i < n; i++) {",
+  "despues": "for (let i = 0; i <= n; i++) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "206:10": {
+  "L": 206,
+  "antes": "if (s.unc[side] > 0) { s.unc[side]--; lost++; continue; }",
+  "despues": "if (s.unc[side] > 0) { s.unc[side]--; lost++;  }",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "206:2": {
+  "L": 206,
+  "antes": "if (s.unc[side] > 0) { s.unc[side]--; lost++; continue; }",
+  "despues": "if (s.unc[side] >= 0) { s.unc[side]--; lost++; continue; }",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "207:2": {
+  "L": 207,
+  "antes": "const ks = Object.keys(s.com[side]).filter(k => s.com[side][k] > 0);",
+  "despues": "const ks = Object.keys(s.com[side]).filter(k => s.com[side][k] >= 0);",
+  "muerto": null
+ },
+ "208:11": {
+  "L": 208,
+  "antes": "if (!ks.length) break;",
+  "despues": "if (!ks.length)",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "210:15": {
+  "L": 210,
+  "antes": "if (ks.length > 1) {",
+  "despues": "if (ks.length > 2) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "210:2": {
+  "L": 210,
+  "antes": "if (ks.length > 1) {",
+  "despues": "if (ks.length >= 1) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "212:4": {
+  "L": 212,
+  "antes": "const pk = Array.isArray(r) ? r[0] : r; if (pk != null && s.com[side][pk]) k = '' + pk;",
+  "despues": "const pk = Array.isArray(r) ? r[0] : r; if (pk != null || s.com[side][pk]) k = '' + pk;",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "222:0": {
+  "L": 222,
+  "antes": "for (let i = 0; i < n; i++) {",
+  "despues": "for (let i = 0; i <= n; i++) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "223:2": {
+  "L": 223,
+  "antes": "if (s.unc[side] > 0) { s.unc[side]--; s.com[side][loc] = (s.com[side][loc] || 0) + 1; done++; continue; }",
+  "despues": "if (s.unc[side] >= 0) { s.unc[side]--; s.com[side][loc] = (s.com[side][loc] || 0) + 1; done++; continue; }",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "223:8": {
+  "L": 223,
+  "antes": "if (s.unc[side] > 0) { s.unc[side]--; s.com[side][loc] = (s.com[side][loc] || 0) + 1; done++; continue; }",
+  "despues": "if (s.unc[side] > 0) { s.unc[side]--; s.com[side][loc] = (s.com[side][loc] || 0) - 1; done++; continue; }",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "223:5": {
+  "L": 223,
+  "antes": "if (s.unc[side] > 0) { s.unc[side]--; s.com[side][loc] = (s.com[side][loc] || 0) + 1; done++; continue; }",
+  "despues": "if (s.unc[side] > 0) { s.unc[side]--; s.com[side][loc] = (s.com[side][loc] && 0) + 1; done++; continue; }",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "223:10": {
+  "L": 223,
+  "antes": "if (s.unc[side] > 0) { s.unc[side]--; s.com[side][loc] = (s.com[side][loc] || 0) + 1; done++; continue; }",
+  "despues": "if (s.unc[side] > 0) { s.unc[side]--; s.com[side][loc] = (s.com[side][loc] || 0) + 1; done++;  }",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "224:7": {
+  "L": 224,
+  "antes": "const ks = Object.keys(s.com[side]).filter(k => +k !== loc && s.com[side][k] > 0);",
+  "despues": "const ks = Object.keys(s.com[side]).filter(k => +k === loc && s.com[side][k] > 0);",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "224:2": {
+  "L": 224,
+  "antes": "const ks = Object.keys(s.com[side]).filter(k => +k !== loc && s.com[side][k] > 0);",
+  "despues": "const ks = Object.keys(s.com[side]).filter(k => +k !== loc && s.com[side][k] >= 0);",
+  "muerto": null
+ },
+ "224:4": {
+  "L": 224,
+  "antes": "const ks = Object.keys(s.com[side]).filter(k => +k !== loc && s.com[side][k] > 0);",
+  "despues": "const ks = Object.keys(s.com[side]).filter(k => +k !== loc || s.com[side][k] > 0);",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "225:11": {
+  "L": 225,
+  "antes": "if (!ks.length) break;",
+  "despues": "if (!ks.length)",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "228:4": {
+  "L": 228,
+  "antes": "if (pk != null && pk >= 0 && s.com[side][pk]) {",
+  "despues": "if (pk != null || pk >= 0 && s.com[side][pk]) {",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "228:3": {
+  "L": 228,
+  "antes": "if (pk != null && pk >= 0 && s.com[side][pk]) {",
+  "despues": "if (pk != null && pk > 0 && s.com[side][pk]) {",
+  "muerto": null
+ },
+ "230:8": {
+  "L": 230,
+  "antes": "s.com[side][loc] = (s.com[side][loc] || 0) + 1; s.xfer[side][loc] = (s.xfer[side][loc] || 0) + 1; done++;",
+  "despues": "s.com[side][loc] = (s.com[side][loc] || 0) - 1; s.xfer[side][loc] = (s.xfer[side][loc] || 0) + 1; done++;",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "230:5": {
+  "L": 230,
+  "antes": "s.com[side][loc] = (s.com[side][loc] || 0) + 1; s.xfer[side][loc] = (s.xfer[side][loc] || 0) + 1; done++;",
+  "despues": "s.com[side][loc] = (s.com[side][loc] && 0) + 1; s.xfer[side][loc] = (s.xfer[side][loc] || 0) + 1; done++;",
+  "muerto": "audit23_moral_final.js 900 77"
+ },
+ "239:4": {
+  "L": 239,
+  "antes": "let k = 0; while (n > 0 && p.s > 0) { p.s--; n--; k++; }",
+  "despues": "let k = 0; while (n > 0 || p.s > 0) { p.s--; n--; k++; }",
+  "muerto": "scen.js"
+ },
+ "239:2": {
+  "L": 239,
+  "antes": "let k = 0; while (n > 0 && p.s > 0) { p.s--; n--; k++; }",
+  "despues": "let k = 0; while (n >= 0 && p.s > 0) { p.s--; n--; k++; }",
+  "muerto": "scen.js"
+ },
+ "240:1": {
+  "L": 240,
+  "antes": "if (p.s <= 0) { p.dead = true; p.loc = null; p.pos = null; p.bomb = null; }",
+  "despues": "if (p.s < 0) { p.dead = true; p.loc = null; p.pos = null; p.bomb = null; }",
+  "muerto": "scen4.js"
+ }
+}

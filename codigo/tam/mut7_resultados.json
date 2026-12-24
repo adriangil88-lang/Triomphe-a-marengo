@@ -1,0 +1,266 @@
+{
+ "7:6": {
+  "L": 7,
+  "antes": "const OPP = s => (s === 'A' ? 'F' : 'A');",
+  "despues": "const OPP = s => (s !== 'A' ? 'F' : 'A');",
+  "muerto": "scen9.js"
+ },
+ "13:13": {
+  "L": 13,
+  "antes": "TORT: { name: 'Tortona (11 AM)', round: 5, loc: 77, slots: 3 },",
+  "despues": "TORT: { name: 'Tortona (11 AM)', round: 5, loc: 77, slots: 2 },",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "18:12": {
+  "L": 18,
+  "antes": "const FR_START = [['I',3],['I',2],['I',2],['I',2],['I',3],['I',2],['I',2],['I',2],['C',2],['C',2],['C',2]];",
+  "despues": "const FR_START = [['I',3],['I',3],['I',2],['I',2],['I',3],['I',2],['I',2],['I',2],['C',2],['C',2],['C',2]];",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "18:13": {
+  "L": 18,
+  "antes": "const FR_START = [['I',3],['I',2],['I',2],['I',2],['I',3],['I',2],['I',2],['I',2],['C',2],['C',2],['C',2]];",
+  "despues": "const FR_START = [['I',2],['I',2],['I',2],['I',2],['I',3],['I',2],['I',2],['I',2],['C',2],['C',2],['C',2]];",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "19:13": {
+  "L": 19,
+  "antes": "const FR_REINF = [['I',3],['I',2],['I',2],['C',2],['I',3],['I',2],['I',2],['A',1]];",
+  "despues": "const FR_REINF = [['I',2],['I',2],['I',2],['C',2],['I',3],['I',2],['I',2],['A',1]];",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "19:12": {
+  "L": 19,
+  "antes": "const FR_REINF = [['I',3],['I',2],['I',2],['C',2],['I',3],['I',2],['I',2],['A',1]];",
+  "despues": "const FR_REINF = [['I',3],['I',3],['I',2],['C',2],['I',3],['I',2],['I',2],['A',1]];",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "20:12": {
+  "L": 20,
+  "antes": "const AU_OOB = [['I',2],['I',3],['I',3],['I',3],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2",
+  "despues": "const AU_OOB = [['I',3],['I',3],['I',3],['I',3],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "20:13": {
+  "L": 20,
+  "antes": "const AU_OOB = [['I',2],['I',3],['I',3],['I',3],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2",
+  "despues": "const AU_OOB = [['I',2],['I',2],['I',3],['I',3],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2],['I',2",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "22:5": {
+  "L": 22,
+  "antes": "class RNG { constructor(seed){ this.a = (seed >>> 0) || 123456789; }",
+  "despues": "class RNG { constructor(seed){ this.a = (seed >>> 0) && 123456789; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "25:8": {
+  "L": 25,
+  "antes": "shuffle(a){ for (let i = a.length - 1; i > 0; i--) { const j = this.int(i + 1); [a[i], a[j]] = [a[j], a[i]]; }",
+  "despues": "shuffle(a){ for (let i = a.length - 1; i > 0; i--) { const j = this.int(i - 1); [a[i], a[j]] = [a[j], a[i]]; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "25:2": {
+  "L": 25,
+  "antes": "shuffle(a){ for (let i = a.length - 1; i > 0; i--) { const j = this.int(i + 1); [a[i], a[j]] = [a[j], a[i]]; }",
+  "despues": "shuffle(a){ for (let i = a.length - 1; i >= 0; i--) { const j = this.int(i + 1); [a[i], a[j]] = [a[j], a[i]]; ",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "25:9": {
+  "L": 25,
+  "antes": "shuffle(a){ for (let i = a.length - 1; i > 0; i--) { const j = this.int(i + 1); [a[i], a[j]] = [a[j], a[i]]; }",
+  "despues": "shuffle(a){ for (let i = a.length + 1; i > 0; i--) { const j = this.int(i + 1); [a[i], a[j]] = [a[j], a[i]]; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "29:5": {
+  "L": 29,
+  "antes": "this.d = data.__idx || (data.__idx = Game.index(data));",
+  "despues": "this.d = data.__idx && (data.__idx = Game.index(data));",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "31:5": {
+  "L": 31,
+  "antes": "this.ctl = ctl || {};",
+  "despues": "this.ctl = ctl && {};",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "42:5": {
+  "L": 42,
+  "antes": "(I.between[bk] = I.between[bk] || []).push(a.key);",
+  "despues": "(I.between[bk] = I.between[bk] && []).push(a.key);",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "47:5": {
+  "L": 47,
+  "antes": "(I.crossBetween[bk] = I.crossBetween[bk] || []).push(c.id);",
+  "despues": "(I.crossBetween[bk] = I.crossBetween[bk] && []).push(c.id);",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "51:12": {
+  "L": 51,
+  "antes": "for (const k of (I.between[bk] || [])) { const a = I.app[k]; const dd = (a.x - c.x) ** 2 + (a.y - c.y) ** 2; i",
+  "despues": "for (const k of (I.between[bk] || [])) { const a = I.app[k]; const dd = (a.x - c.x) ** 3 + (a.y - c.y) ** 2; i",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "51:5": {
+  "L": 51,
+  "antes": "for (const k of (I.between[bk] || [])) { const a = I.app[k]; const dd = (a.x - c.x) ** 2 + (a.y - c.y) ** 2; i",
+  "despues": "for (const k of (I.between[bk] && [])) { const a = I.app[k]; const dd = (a.x - c.x) ** 2 + (a.y - c.y) ** 2; i",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "51:0": {
+  "L": 51,
+  "antes": "for (const k of (I.between[bk] || [])) { const a = I.app[k]; const dd = (a.x - c.x) ** 2 + (a.y - c.y) ** 2; i",
+  "despues": "for (const k of (I.between[bk] || [])) { const a = I.app[k]; const dd = (a.x - c.x) ** 2 + (a.y - c.y) ** 2; i",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "60:5": {
+  "L": 60,
+  "antes": "opts = opts || {};",
+  "despues": "opts = opts && {};",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "61:5": {
+  "L": 61,
+  "antes": "const rng = new RNG(opts.seed || (Math.random() * 1e9));",
+  "despues": "const rng = new RNG(opts.seed && (Math.random() * 1e9));",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "62:5": {
+  "L": 62,
+  "antes": "const s = { v: 1, seed: opts.seed || 0, rngState: rng.a, round: 0, side: 'A', over: null, pieces: [], log: [],",
+  "despues": "const s = { v: 1, seed: opts.seed && 0, rngState: rng.a, round: 0, side: 'A', over: null, pieces: [], log: [],",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "63:13": {
+  "L": 63,
+  "antes": "unc: { A: 0, F: 3 }, com: { A: {}, F: {} }, track: { A: {}, F: {} }, xfer: { A: {}, F: {} }, lastEnter: {},",
+  "despues": "unc: { A: 0, F: 2 }, com: { A: {}, F: {} }, track: { A: {}, F: {} }, xfer: { A: {}, F: {} }, lastEnter: {},",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "65:0": {
+  "L": 65,
+  "antes": "for (let i = 0; i < 6; i++) { s.track.A[i] = 2; s.track.F[i] = 1; }",
+  "despues": "for (let i = 0; i <= 6; i++) { s.track.A[i] = 2; s.track.F[i] = 1; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "65:12": {
+  "L": 65,
+  "antes": "for (let i = 0; i < 6; i++) { s.track.A[i] = 2; s.track.F[i] = 1; }",
+  "despues": "for (let i = 0; i < 6; i++) { s.track.A[i] = 3; s.track.F[i] = 1; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "66:13": {
+  "L": 66,
+  "antes": "s.track.F[6] = 2; s.track.F[10] = 3; s.track.F[11] = 1;",
+  "despues": "s.track.F[6] = 2; s.track.F[10] = 2; s.track.F[11] = 1;",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "66:12": {
+  "L": 66,
+  "antes": "s.track.F[6] = 2; s.track.F[10] = 3; s.track.F[11] = 1;",
+  "despues": "s.track.F[6] = 3; s.track.F[10] = 3; s.track.F[11] = 1;",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "68:5": {
+  "L": 68,
+  "antes": "const mk = (side, t, st, extra) => Object.assign({ id: id++, side, t, s: st, max: st, loc: null, pos: null, ho",
+  "despues": "const mk = (side, t, st, extra) => Object.assign({ id: id++, side, t, s: st, max: st, loc: null, pos: null, ho",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "75:0": {
+  "L": 75,
+  "antes": "const slots = []; for (const k of ['SALE', 'TORT', 'NOVI']) for (let i = 0; i < HOLD[k].slots; i++) slots.push",
+  "despues": "const slots = []; for (const k of ['SALE', 'TORT', 'NOVI']) for (let i = 0; i <= HOLD[k].slots; i++) slots.pus",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "82:5": {
+  "L": 82,
+  "antes": "clone(ctl) { const g = new Game({ __idx: this.d }, JSON.parse(JSON.stringify(this.s)), ctl || this.ctl); g.d =",
+  "despues": "clone(ctl) { const g = new Game({ __idx: this.d }, JSON.parse(JSON.stringify(this.s)), ctl && this.ctl); g.d =",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "89:5": {
+  "L": 89,
+  "antes": "onMap(side) { return this.s.pieces.filter(p => !p.dead && p.loc != null && (!side || p.side === side)); }",
+  "despues": "onMap(side) { return this.s.pieces.filter(p => !p.dead && p.loc != null && (!side && p.side === side)); }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "89:4": {
+  "L": 89,
+  "antes": "onMap(side) { return this.s.pieces.filter(p => !p.dead && p.loc != null && (!side || p.side === side)); }",
+  "despues": "onMap(side) { return this.s.pieces.filter(p => !p.dead || p.loc != null && (!side || p.side === side)); }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "89:6": {
+  "L": 89,
+  "antes": "onMap(side) { return this.s.pieces.filter(p => !p.dead && p.loc != null && (!side || p.side === side)); }",
+  "despues": "onMap(side) { return this.s.pieces.filter(p => !p.dead && p.loc != null && (!side || p.side !== side)); }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "90:4": {
+  "L": 90,
+  "antes": "at(loc, pos, side) { return this.s.pieces.filter(p => !p.dead && p.loc === loc && (pos === undefined || p.pos ",
+  "despues": "at(loc, pos, side) { return this.s.pieces.filter(p => !p.dead || p.loc === loc && (pos === undefined || p.pos ",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "90:6": {
+  "L": 90,
+  "antes": "at(loc, pos, side) { return this.s.pieces.filter(p => !p.dead && p.loc === loc && (pos === undefined || p.pos ",
+  "despues": "at(loc, pos, side) { return this.s.pieces.filter(p => !p.dead && p.loc !== loc && (pos === undefined || p.pos ",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "90:5": {
+  "L": 90,
+  "antes": "at(loc, pos, side) { return this.s.pieces.filter(p => !p.dead && p.loc === loc && (pos === undefined || p.pos ",
+  "despues": "at(loc, pos, side) { return this.s.pieces.filter(p => !p.dead && p.loc === loc && (pos === undefined && p.pos ",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "91:4": {
+  "L": 91,
+  "antes": "occ(loc, side) { return this.s.pieces.some(p => !p.dead && p.loc === loc && p.side === side); }",
+  "despues": "occ(loc, side) { return this.s.pieces.some(p => !p.dead || p.loc === loc && p.side === side); }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "91:6": {
+  "L": 91,
+  "antes": "occ(loc, side) { return this.s.pieces.some(p => !p.dead && p.loc === loc && p.side === side); }",
+  "despues": "occ(loc, side) { return this.s.pieces.some(p => !p.dead && p.loc !== loc && p.side === side); }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "93:12": {
+  "L": 93,
+  "antes": "need(key) { return this.d.app[key].wide ? 2 : 1; }",
+  "despues": "need(key) { return this.d.app[key].wide ? 3 : 1; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "94:6": {
+  "L": 94,
+  "antes": "other(key, loc) { const a = this.d.app[key]; return a.a === loc ? a.b : a.a; }",
+  "despues": "other(key, loc) { const a = this.d.app[key]; return a.a !== loc ? a.b : a.a; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "95:5": {
+  "L": 95,
+  "antes": "syms(key, loc) { return this.d.app[key].sym[loc] || []; }",
+  "despues": "syms(key, loc) { return this.d.app[key].sym[loc] && []; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "97:6": {
+  "L": 97,
+  "antes": "cnt(key, loc, sym) { return this.syms(key, loc).filter(x => x === sym).length; }",
+  "despues": "cnt(key, loc, sym) { return this.syms(key, loc).filter(x => x !== sym).length; }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "98:12": {
+  "L": 98,
+  "antes": "turnIdx() { return this.s.round * 2 + (this.s.side === 'F' ? 1 : 0); }",
+  "despues": "turnIdx() { return this.s.round * 3 + (this.s.side === 'F' ? 1 : 0); }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ },
+ "98:6": {
+  "L": 98,
+  "antes": "turnIdx() { return this.s.round * 2 + (this.s.side === 'F' ? 1 : 0); }",
+  "despues": "turnIdx() { return this.s.round * 2 + (this.s.side !== 'F' ? 1 : 0); }",
+  "muerto": "audit25_inicio_indices.js 120 200"
+ }
+}
