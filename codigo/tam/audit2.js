@@ -108,7 +108,7 @@ function refRoadPaths(g, S, p) {
       if (appsBetween(loc, to).some(a => S.noAcross[a.key]) && appsBetween(loc, to).every(a => S.noAcross[a.key])) continue;
       const enemy = occ(S, to, opp);
       if (S.noRoad && S.noRoad[to] && !enemy) continue;
-      if (enemy) { if (attackOK(loc, to) && !g.T.roadAtk[c.id]) out.set('A|' + sig.concat(c.id).join(','), { cost: (allMain && c.main) ? 0 : 1 }); continue; }
+      if (enemy) { if (attackOK(loc, to) && !g.T.roadAtk[c.id]) { out.set('A|' + sig.concat(c.id).join(','), { cost: (allMain && c.main) ? 0 : 1 }); rec(to, next, c.cc[to], allMain && c.main, sig.concat(c.id), usedPath.concat([{ c: c.id, dir }])); /* §8: la marcha puede continuar tras una victoria del atacante (y puede incluir más ataques) */ } continue; }
       if (lock.has(to) || LOC[to].cap - cnt(S, to, undefined, side) < 1) continue;
       const m = allMain && c.main; out.set(sig.concat(c.id).join(','), { cost: m ? 0 : 1 });
       if (side === 'F' && S.p.some(q => !q.dead && q.loc === to && q.side === 'F' && !q.org)) continue; // regla 14: la marcha termina al mezclarse

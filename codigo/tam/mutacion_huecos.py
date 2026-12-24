@@ -19,6 +19,10 @@ M.update({
 'g06_veto':("this.T.noAcross[key] = true;\n      const n = DL","\n      const n = DL"),
 'g09_orden':("type: 'defLeaders'","type: 'defLeadersX'"),
 'g10_refuerzos':("    const T = this.T;\n    if (T.side === 'F') {\n      for (const loc of new Set(this.onMap('F')","    const T = this.T; if (this.s.pieces.some(p => p.hold && p.side === T.side && !p.dead)) return 'x';\n    if (T.side === 'F') {\n      for (const loc of new Set(this.onMap('F')"),
+'g15_sin_continuar':("            rec(to, nextStep, { ent: false, id: cd.c }, { cc: cd.comp.cc }, m, st);\n            continue;\n          }\n          if (locked.has(to)) continue;","            continue;\n          }\n          if (locked.has(to)) continue;"),
+'g15_sigue_tras_perder':("ended = true; lostAtk = true; break;","ended = true; lostAtk = false; continue;"),
+'g15_sin_revalida':("if (attacked && !st.ent) {","if (false && attacked && !st.ent) {"),
+'g15_sin_marca_cruce':("T.roadAtk[st.c] = true; attacked = true;","attacked = true;"),
 'g07b_offroad':("if (this.occ(M, opp) || locked.has(M)) continue;\n        if (this.T.noAcross[a.key])","if (this.occ(M, opp) || locked.has(M) || this.T.noRoad[M]) continue;\n        if (this.T.noAcross[a.key])"),
 })
 

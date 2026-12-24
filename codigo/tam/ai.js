@@ -121,6 +121,7 @@ function rolloutCtl(rng) {
       case 'defResponse': return o.map(x => x.id).slice(0, req.max);
       case 'continuation': { const plan = {}; req.data.cavs.forEach((id, i) => plan[id] = req.data.targets[i % req.data.targets.length]); return R() < 0.7 ? plan : null; }
       case 'advance': return 1;
+      case 'roadAtkKey': return o[0].id;
       case 'retreatWho': { const c = o.map(x => P(x.id)).sort((a, b) => b.s - a.s); return c[0].id; }
       case 'defLeaders': { const c = o.map(x => P(x.id)).sort((a, b) => b.s - a.s); if (!c.length) return []; const t = c[0].t; return c.filter(p => p.t === t).slice(0, req.max).map(p => p.id); }
       case 'atkPieces': { const c = o.map(x => ({ x, p: P(x.id) })).sort((a, b) => b.p.s - a.p.s); const pieces = c.slice(0, 3).map(z => z.p.id); const ld = c.filter(z => z.x.canLead); const L = ld.length ? [ld[0].p.id] : []; if (L.length && !pieces.includes(L[0])) pieces[2] = L[0]; if (req.data.wide && ld.length > 1 && ld[1].p.t === ld[0].p.t) { L.push(ld[1].p.id); if (!pieces.includes(ld[1].p.id)) pieces[1] = ld[1].p.id; } return { pieces: [...new Set(pieces)], leaders: L }; }
@@ -249,6 +250,7 @@ class AI {
       }
       case 'artDefense': { if (o.length <= 1) return -1; const rows = o.map((x, i) => cross(x.id < 0 ? NONE_ROW() : pf(x.id), ctx)); return o[this._pick('artDefense', rows, g)].id; }
       case 'advance': { const rows = o.map(x => { const f = new Array(NB).fill(0); if (x.id === 1) { const ps = req.data.ids.map(P).filter(p => !p.dead); f[0] = ps.reduce((a, p) => a + p.s, 0) / 6; f[7] = Math.min(1, adjEnemyN(g, req.data.loc, side) / 3); f[11] = 0; } else f[11] = 1; return cross(f, ctx); }); return o[this._pick('advance', rows, g)].id; }
+      case 'roadAtkKey': return one('retreatDest', x => lFeat(g, req.data.Ld, side)).id;
       case 'retreatWho': return one('retreatWho', x => pf(x.id)).id;
       case 'retreatDest': { const r = one('retreatDest', x => lFeat(g, x.id, side)); return r.id; }
       case 'retreatReduce': case 'bombReduce': case 'assaultReduce': case 'artTarget': case 'oddReduce': return one('reduce', x => { const f = pf(x.id); f[11] = req.type === 'assaultReduce' ? 0.5 : 0; return f; }).id;

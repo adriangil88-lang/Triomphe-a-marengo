@@ -169,7 +169,7 @@ function maneuver(S, side, ids, La, key, road, fromPos, q, Z) {
         const a = Array.isArray(d.ans) ? d.ans : []; ok('O-defResp', a.length <= ps.length && a.every(i => res.some(p => p.id === i)) && new Set(a).size === a.length && d.opts.length === res.length, 'defResponse: respuesta/opciones ilegales');
         for (const i of a) if (res.some(p => p.id === i)) place(S, S.P[i], Ld, key);
       }
-    } else ok('Q-defResp0', !q.rest().some(d => d.type === 'defResponse'), 'defResponse sin piezas en reserva');
+    } else ok('Q-defResp0', q.rest().filter(d => d.type === 'defResponse').length <= (S.laterAtk || 0), 'defResponse sin piezas en reserva'); /* en una marcha por carretera con varios ataques quedan en la cola las preguntas de los ataques posteriores */
   }
   const blockers = at(S, Ld, key, opp).length;
   const blocked = blockers >= need(key) || (blockers > 0 && ps.length === 1 && first);
@@ -379,23 +379,33 @@ function roadMarch(S, side, act, q, Z) {
   // el coste solo se conoce por las órdenes realmente gastadas: el oráculo lo calcula aquí
   const pont = steps.some(st => st !== 'W' && st.pont);
   T.cmds -= (free || pont) ? 0 : 1; T.acted[act.id] = true;
-  let step = 0, loc = fromHold ? HOLDLOC[p.hold] : p.loc, attacked = false, won = false, lastCid = null;
-  for (const st of steps) {
-    step++; if (st === 'W') continue;
+  let step = 0, loc = fromHold ? HOLDLOC[p.hold] : p.loc, attacked = false, won = false, lastCid = null, lost = false, endsWon = false;
+  const opp = OPP(side), lock = lockedSet(S, side), lastStep = steps[steps.length - 1];
+  // aproximaciones legales de ataque de una pieza de reserva de La contra Ld (reglamento §9, escrito aquí de forma independiente)
+  const keysFor = (La, Ld) => ADJ[La].filter(a => a.to === Ld && occ(S, Ld, opp) && LOC[Ld].cap >= 1 && !lock.has(Ld) && at(S, Ld, a.key, opp).length < need(a.key) && !(syms(a.key, Ld).includes('O') && p.t !== 'I')).map(a => a.key);
+  for (const st0 of steps) {
+    let st = st0; step++; if (st === 'W') continue;
+    if (attacked && !st.ent) { // tras una victoria el camino se revalida con el estado real (§8: la marcha continúa tras la victoria del atacante)
+      if (occ(S, st.to, opp)) { if (!(p.t === 'C' && p.org && !T.roadAtk[st.c] && !lock.has(st.to) && keysFor(loc, st.to).length)) break; st = Object.assign({}, st, { atk: true }); }
+      else { if (lock.has(st.to) || freeRoom(S, side, st.to) < 1 || T.noRoad[st.to]) break; st = Object.assign({}, st, { atk: false }); }
+    }
     const u = T.cross[st.c] || (T.cross[st.c] = { n: 0, max: 0, dir: null });
     ok('R8-traffic', u.n < 3 && step > u.max || st.pont, `tráfico: cruce ${st.c} n=${u.n} max=${u.max} paso=${step}`);
     u.n++; u.max = step; u.dir = st.ent ? 'E' : (loc + '>' + st.to); lastCid = st.c;
     if (st.ent) { p.hold = null; place(S, p, st.to, null); if (p.side === 'F') p.org = true; loc = st.to; mix(S, loc); if (p.side === 'F' && !p.org) break; continue; }
     if (st.atk) {
-      T.roadAtk[st.c] = true; attacked = true;
-      won = maneuver(S, side, [p.id], loc, act.atk, true, null, q, Z); if (S.over) return;
-      if (won) { loc = st.to; if (p.dead) break; continue; } break;
+      const before = attacked; T.roadAtk[st.c] = true; attacked = true;
+      const ks = keysFor(loc, st.to); let key = ks.includes(act.atk) && st0 === lastStep ? act.atk : ks[0];
+      if (st0 !== lastStep && ks.length > 1) { const d = q.take('roadAtkKey', side); if (ok('Q-roadAtkKey', !!d, 'falta roadAtkKey')) { const a = Array.isArray(d.ans) ? d.ans[0] : d.ans; ok('O-roadAtkKey', ks.includes(a) && d.opts.length === ks.length && d.opts.every(o => ks.includes(o.id)), 'roadAtkKey ilegal'); if (ks.includes(a)) key = a; } }
+      S.laterAtk = steps.slice(steps.indexOf(st0) + 1).filter(x => x !== 'W' && !x.ent).length; won = maneuver(S, side, [p.id], loc, key, true, null, q, Z); S.laterAtk = 0; if (S.over) return;
+      if (won) { loc = st.to; endsWon = true; if (p.dead) break; continue; } lost = true; break;
     }
+    endsWon = false;
     place(S, p, st.to, null); loc = st.to; mix(S, loc); if (p.side === 'F' && !p.org) break;
   }
-  if (p.t === 'C' && !p.dead && p.pos == null && p.loc != null && !(attacked && !won)) {
-    if (!attacked) { const c0 = lastCid != null && T.cross[lastCid] ? CR[lastCid] : null; continuation(S, side, [p], [p.id], 'road', c0 ? c0.cc[loc] : 'any', q); }
-    else if (won) continuation(S, side, [p], [p.id], 'any', null, q);
+  if (p.t === 'C' && !p.dead && p.pos == null && p.loc != null && !lost) {
+    if (!endsWon) { const c0 = lastCid != null && T.cross[lastCid] ? CR[lastCid] : null; continuation(S, side, [p], [p.id], 'road', c0 ? c0.cc[loc] : 'any', q); }
+    else continuation(S, side, [p], [p.id], 'any', null, q);
   }
 }
 
@@ -488,7 +498,7 @@ function indepRoad(S, g, p) {
         if (occ(S, to, opp)) {
           if (p.t !== 'C' || !p.org || T.roadAtk[c.id] || lock.has(to)) continue;
           const aks = []; for (const a of ADJ[loc]) { if (a.to !== to) continue; if (at(S, to, a.key, opp).length >= need(a.key)) continue; if (syms(a.key, to).includes('O') && p.t !== 'I') continue; if (LOC[to].cap < 1) continue; aks.push(a.key); }
-          if (aks.length) out.set(sg.join(','), { dest: to, free: f2, atk: aks.sort().join() }); continue;
+          if (aks.length) { out.set(sg.join(','), { dest: to, free: f2, atk: aks.sort().join() }); rec(to, ns, c.cc[to], false, f2, sg, usedHere.concat([{ c: c.id, from: loc }]), true); /* §8: la marcha continúa tras la victoria del atacante */ } continue;
         }
         if (lock.has(to) || freeRoom(S, side, to) < 1) continue;
         out.set(sg.join(','), { dest: to, free: f2, atk: null });

@@ -150,7 +150,7 @@ async function refuerzos(g, S) {
   if ([...lm].sort().join() !== [...le].sort().join()) B('B1 lockedFor', { modelo: [...lm], motor: [...le] });
   const lm2 = lockedModelo(g, T.side === 'A' ? 'F' : 'A'), le2 = g.lockedFor(T.side === 'A' ? 'F' : 'A'); if ([...lm2].sort().join() !== [...le2].sort().join()) B('B1b lockedFor otro bando', {});
   for (const p of g.s.pieces) {
-    const o = entradas(g, p); const eng = g.roadPaths(p.id).filter(r => !r.atk && r.steps.some(x => x.ent));
+    const o = entradas(g, p); const eng = g.roadPaths(p.id).filter(r => !r.atk && !r.nAtk && r.steps.some(x => x.ent));
     if (o === null) { if (p.hold && p.loc == null && g.roadPaths(p.id).length) B('R0 ruta para pieza que no puede entrar', { id: p.id, n: g.roadPaths(p.id).length }); continue; }
     piezas++; const e = new Map(); for (const r of eng) e.set(JSON.stringify(r.steps.map(x => x === 'W' ? 'W' : x.c)), { dest: r.dest, free: !!r.free });
     for (const [k, v] of o) { rutas++; const w = e.get(k); if (!w || w.dest !== v.dest || w.free !== v.free) B('R1 falta/difiere en motor', { id: p.id, hold: p.hold, round: g.s.round, ruta: k, oraculo: v, motor: w || null }); }
@@ -158,9 +158,9 @@ async function refuerzos(g, S) {
   }
   S.piezas += piezas; S.rutas += rutas;
   // ejecución real de una ruta de entrada al azar
-  const cand = g.s.pieces.filter(p => p.hold && p.loc == null && g.roadPaths(p.id).some(r => !r.atk));
+  const cand = g.s.pieces.filter(p => p.hold && p.loc == null && g.roadPaths(p.id).some(r => !r.atk && !r.nAtk));
   if (cand.length && rnd() < 0.5) {
-    const p = pick(cand); const rs = g.roadPaths(p.id).filter(r => !r.atk); const r = pick(rs); const snap = JSON.parse(JSON.stringify(g.s));
+    const p = pick(cand); const rs = g.roadPaths(p.id).filter(r => !r.atk && !r.nAtk); const r = pick(rs); const snap = JSON.parse(JSON.stringify(g.s));
     g.ctl = { A: { decide: async () => null }, F: { decide: async () => null } };
     const sig = r.steps.map(x => x === 'W' ? 'W' : x.c); const cmds0 = g.T.cmds; const cross0 = JSON.parse(JSON.stringify(g.T.cross));
     const res = await g.roadMarch(p.id, r.steps, null); ejec++; S.ejec++;

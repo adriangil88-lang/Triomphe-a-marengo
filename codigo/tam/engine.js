@@ -412,8 +412,10 @@ class Game {
             // cavalry may attack here: choose defense approach later (UI/AI)
             const aks = this.attackKeys(loc, to, 1, [p]);
             if (!aks.length) continue;
-            const st = steps.concat([{ c: cd.c, to, from: loc, atk: true }]);
+            const st = steps.concat([{ c: cd.c, to, from: loc, atk: true, aks }]);
             res.push({ steps: st, dest: to, free: m, endComp: cd.comp, main: m, atk: aks, attackFrom: loc, lastIsAttack: true });
+            // reglamento §8: la marcha por carretera puede continuar tras una victoria del atacante (y puede incluir más ataques de maniobra)
+            rec(to, nextStep, { ent: false, id: cd.c }, { cc: cd.comp.cc }, m, st);
             continue;
           }
           if (locked.has(to)) continue;
@@ -438,7 +440,7 @@ class Game {
       const st = r.steps.slice(); while (st.length && st[st.length - 1] === 'W') st.pop();
       if (!st.length) continue;
       const sig = JSON.stringify(st.map(x => x === 'W' ? 'W' : x.c)); if (seen.has(sig)) continue; seen.add(sig);
-      r.steps = st; r.cost = r.free ? 0 : 1; if (r.cost > T.cmds) continue; out.push(r); // solo se ofrecen marchas que se pueden pagar
+      r.steps = st; r.nAtk = st.filter(x => x.atk).length; r.cost = r.free ? 0 : 1; if (r.cost > T.cmds) continue; out.push(r); // solo se ofrecen marchas que se pueden pagar
     }
     return out;
   }
@@ -467,12 +469,26 @@ class Game {
     const fromHold = p.loc == null;
     this.spend(path.cost);
     T.acted[pid] = true;
-    let step = 0, loc = fromHold ? HOLD[p.hold].loc : p.loc, lastComp = null, attacked = false, ended = false, wonAtk = false;
+    let step = 0, loc = fromHold ? HOLD[p.hold].loc : p.loc, lastComp = null, attacked = false, ended = false, wonAtk = false, lostAtk = false, endsWonAtk = false;
     const startLoc = p.loc;
     let lastCid = null;
-    for (const st of path.steps) {
+    const lastStep = path.steps[path.steps.length - 1];
+    for (const st0 of path.steps) {
+      let st = st0;
       step++;
       if (st === 'W') continue;
+      if (attacked && !st.ent) {
+        // tras una victoria el camino se revalida con el estado real: la retirada del defensor pudo ocupar o llenar el siguiente locale (reglamento §8)
+        const occ = this.occ(st.to, OPP(side));
+        if (occ) {
+          const okAtk = p.t === 'C' && p.org && !T.roadAtk[st.c] && !this.lockedFor(side).has(st.to) && this.attackKeys(loc, st.to, 1, [p]).length;
+          if (!okAtk) { this.logm('La marcha por carretera termina: el camino está ocupado por el enemigo.'); break; }
+          st = Object.assign({}, st, { atk: true });
+        } else {
+          if (this.lockedFor(side).has(st.to) || this.freeCount(side, st.to) < 1 || T.noRoad[st.to]) { this.logm('La marcha por carretera termina: el siguiente locale no está disponible.'); break; }
+          st = Object.assign({}, st, { atk: false });
+        }
+      }
       const u = T.cross[st.c] || (T.cross[st.c] = { n: 0, max: 0, dir: null });
       u.n++; u.max = step; u.dir = st.ent ? 'E' : (loc + '>' + st.to);
       lastCid = st.c;
@@ -483,27 +499,30 @@ class Game {
         continue;
       }
       if (st.atk) {
+        const attackedBefore = attacked;
         T.roadAtk[st.c] = true; attacked = true;
-        const keys = path.atk;
-        const key = atkKey && keys.includes(atkKey) ? atkKey : keys[0];
+        const keys = attackedBefore ? this.attackKeys(loc, st.to, 1, [p]) : (st.aks || path.atk);
+        let key = atkKey && keys.includes(atkKey) && st0 === lastStep ? atkKey : keys[0];
+        if (st0 !== lastStep && keys.length > 1) { const r0 = await this.ask(side, { type: 'roadAtkKey', title: `Marcha por carretera: ¿por qué aproximación atacas ${st.to}?`, options: keys.map(k => ({ id: k, label: `Aproximación ${k}` })), data: { loc, Ld: st.to } }); const v0 = Array.isArray(r0) ? r0[0] : r0; if (keys.includes(v0)) key = v0; }
         const r = await this.resolveManeuver([p], loc, key, { road: true });
         wonAtk = r.won; if (this.s.over) return { ok: true };
-        if (r.won) { loc = st.to; if (p.dead) break; continue; }
-        ended = true; break;
+        if (r.won) { loc = st.to; endsWonAtk = true; if (p.dead) break; continue; }
+        ended = true; lostAtk = true; break;
       }
+      endsWonAtk = false;
       this.setPlace(p, st.to, null); loc = st.to; this.mixCheck(loc);
       if (p.side === 'F' && !p.org) break;
     }
     this.logm(`${SIDE_NAME[side]}: marcha por carretera ${this.name(p)} → locale ${loc} (coste ${path.cost}).`);
     this.ev({ type: 'move' });
-    if (p.t === 'C' && !p.dead && p.pos == null && p.loc != null && !(attacked && !wonAtk)) {
-      if (!attacked) {
+    if (p.t === 'C' && !p.dead && p.pos == null && p.loc != null && !lostAtk) {
+      if (!endsWonAtk) {
         const c0 = lastCid != null && T.cross[lastCid] ? this.d.crossById[lastCid] : null;
         let comp = 'any';
         if (c0) comp = c0.cc[loc];
-        else if (typeof lastCid === 'string' && lastCid.startsWith('E_')) { const mc = (this.d.crossByLoc[loc] || []).map(id => this.d.crossById[id]).find(c => c.main); if (mc) comp = mc.cc[loc]; } // la entrada de refuerzos es por carretera principal: la continuación debe seguir esa carretera
+        else if (typeof lastCid === 'string' && lastCid.startsWith('E_')) { const mc = (this.d.crossByLoc[loc] || []).map(id => this.d.crossById[id]).find(c => c.main); if (mc) comp = mc.cc[loc]; } // la entrada de refuerzos es por carretera principal
         await this.continuation([p], { mode: 'road', roadComp: comp, ids: [p.id] });
-      } else if (wonAtk) { await this.continuation([p], { mode: 'any', ids: [p.id] }); }
+      } else { await this.continuation([p], { mode: 'any', ids: [p.id] }); } // la continuación al final de un ataque de maniobra ganado termina la marcha (§12)
     }
     return { ok: true };
   }

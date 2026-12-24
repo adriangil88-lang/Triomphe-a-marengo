@@ -101,7 +101,7 @@ async function marchas(S) {
   }
   // por carretera, solo caballería sola
   const cv = grupo.find(p => !p.dead && p.t === 'C' && p.pos == null); if (!cv) return; T.acted = {}; T.cross = {}; T.cmds = ri(0, 3);
-  const rs = g.roadPaths(cv.id).filter(r => !r.atk && !r.steps.some(x => x.ent)); if (!rs.length) return;
+  const rs = g.roadPaths(cv.id).filter(r => !r.atk && !r.nAtk && !r.steps.some(x => x.ent)); if (!rs.length) return;
   const r = pick(rs); const ult = r.steps.filter(x => x !== 'W').pop(); const dest = r.dest; const c0 = X.find(c => c.id === ult.c);
   const comp = c0.cc[dest]; const t = objetivos(g, side, dest, 'road', comp); S.plan = {}; S.plan[cv.id] = t.length ? pick(t) : null; S.pedidos = []; S.car++;
   const res = await g.roadMarch(cv.id, r.steps, null); if (!res.ok) { Bd('M3 roadMarch rechazó ruta ofrecida', {}); return; }
@@ -117,7 +117,7 @@ async function entradaCab(S) {
   for (const p of s.pieces) if (p.side === 'A') { p.loc = null; p.hold = null; p.dead = true; }
   // enemigos en los locales vecinos del de entrada
   const vec = ADJ[loc].map(a => a.to); const ones = s.pieces.filter(p => p.side === 'A'); for (const p of ones) p.dead = false; vec.forEach((v, i) => { if (ones[i] && rnd() < 0.7) { ones[i].loc = v; } });
-  const rs = g.roadPaths(cav.id).filter(r => !r.atk && r.steps.length === 1 && r.steps[0].ent); if (!rs.length) return;
+  const rs = g.roadPaths(cav.id).filter(r => !r.atk && !r.nAtk && r.steps.length === 1 && r.steps[0].ent); if (!rs.length) return;
   const ctl = { decide: async req => { if (req.type === 'continuation') { S.pedidos.push(req); return null; } return null; } }; g.ctl = { A: ctl, F: ctl }; S.pedidos = [];
   const mains = X.filter(c => (c.a === loc || c.b === loc) && c.main).map(c => c.cc[loc]); const comp = mains[0]; const t = objetivos(g, 'F', loc, 'road', comp); S.ent++;
   await g.roadMarch(cav.id, rs[0].steps, null); const ofrecida = S.pedidos.length > 0; const got = ofrecida ? S.pedidos[0].data.targets.slice().sort() : [];

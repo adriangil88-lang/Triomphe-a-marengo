@@ -1592,8 +1592,11 @@
 "s": "8 Road Marches",
 "h": "5606770dde87",
 "t": "The road march can continue after a win",
-"estado": "hueco_conocido",
-"id": "PENDIENTE_G15"
+"estado": "cubierta",
+"anclas": [
+"audit28_huecos_reglamento.js#G15",
+"audit10_carreteras.js"
+]
 },
 {
 "i": 148,

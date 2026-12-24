@@ -260,11 +260,11 @@ function manList(ids,mo){return mo.map(m=>({loc:m.Ld,pos:null,cost:1,kind:'atk',
 function chooseOff(ids){setDests(offList(ids),'Marcha campo a través: elige destino');}
 function chooseMan(ids,mo){setDests(manList(ids,mo),'Ataque de maniobra: elige objetivo');}
 function roadList(pid){
-  const best={};for(const r of g.roadPaths(pid)){const k=r.dest+'|'+(r.lastIsAttack?'A':'M')+'|'+(r.atk?r.atk.join():'')+(r.pont?'|P':'');if(!best[k]||r.steps.length<best[k].steps.length)best[k]=r;}
+  const best={};for(const r of g.roadPaths(pid)){const k=r.dest+'|'+(r.lastIsAttack?'A':'M')+'|'+(r.atk?r.atk.join():'')+'|n'+(r.nAtk||0)+(r.pont?'|P':'');if(!best[k]||r.steps.length<best[k].steps.length)best[k]=r;}
   const L=[];
   for(const k in best){const r=best[k];
-    if(r.atk){for(const ak of r.atk)L.push({loc:r.dest,pos:null,cost:r.cost,kind:'atk',label:`⚔ Atacar ${r.dest} (aprox. ${ak}) · coste ${r.cost}`,run:()=>run(()=>g.roadMarch(pid,r.steps,ak))});}
-    else L.push({loc:r.dest,pos:null,cost:r.pont?0:r.cost,kind:'road',label:r.pont?`Puente de pontones → locale ${r.dest} (gratis, termina ahí)`:`Locale ${r.dest} · ${r.steps.filter(s=>s!=='W').length} tramo(s) · coste ${r.cost}`,run:()=>run(()=>g.roadMarch(pid,r.steps))});}
+    if(r.atk){for(const ak of r.atk)L.push({loc:r.dest,pos:null,cost:r.cost,kind:'atk',label:`⚔ Atacar ${r.dest} (aprox. ${ak})${r.nAtk>1?' tras '+(r.nAtk-1)+' ataque(s) previo(s) en el camino':''} · coste ${r.cost}`,run:()=>run(()=>g.roadMarch(pid,r.steps,ak))});}
+    else L.push({loc:r.dest,pos:null,cost:r.pont?0:r.cost,kind:'road',label:r.pont?`Puente de pontones → locale ${r.dest} (gratis, termina ahí)`:`Locale ${r.dest} · ${r.steps.filter(s=>s!=='W').length} tramo(s)${r.nAtk?' · ⚔ '+r.nAtk+' ataque(s) en el camino':''} · coste ${r.cost}`,run:()=>run(()=>g.roadMarch(pid,r.steps))});}
   for(const o of g.roadContOptions(pid)){const p=g.P(pid);L.push({loc:p.loc,pos:o.key,cost:o.main?0:1,kind:'road',label:`Caballería a aprox. ${o.key} (${o.main?'carretera principal, gratis':'coste 1'})`,run:()=>run(()=>g.roadContMarch(pid,o.key))});}
   return L;
 }

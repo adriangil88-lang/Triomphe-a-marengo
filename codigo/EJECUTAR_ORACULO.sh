@@ -112,3 +112,7 @@ echo "== Pasada 47: prueba visual de ventanas en 5 tamaños y arrastre con toque
 (cd ui && node uiventanas.js ../tam_offline.html)
 echo "== Pasada 47: mutantes de la interfaz de ventanas (9)"
 (cd ui && python3 mutui15.py)
+echo "== Pasada 48: marcha por carretera con ataques encadenados (§8, mecánica implementada): G15 y sus 4 mutantes (dentro de mutacion_huecos.py), audit20 P1/P2/P6, modelos sombra audit2/audit3"
+(cd tam && node audit28_huecos_reglamento.js && python3 mutacion_huecos.py && node audit20_ataque_carretera.js 12 92 && node audit2.js >/dev/null && node audit3.js >/dev/null)
+echo "== Pasada 48: la interfaz ofrece, pregunta y ejecuta el camino con ataques encadenados (ORÁCULO 46)"
+(cd ui && node uig15.js ../tam_offline.html)

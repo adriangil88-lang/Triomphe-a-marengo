@@ -48,7 +48,7 @@ function oracle(g, p) {
         g.T.cross = {}; if (rep) for (const c of X) if (rnd() < 0.25 * rep) g.T.cross[c.id] = { n: Math.floor(rnd() * 4), max: Math.floor(rnd() * 4), dir: rnd() < 0.5 ? null : (rnd() < 0.5 ? c.a + '>' + c.b : c.b + '>' + c.a) };
         const cm = g.T.cmds; if (rep === 2) g.T.cmds = Math.floor(rnd() * 3); states++;
         for (const p of g.s.pieces) { const o = oracle(g, p); if (o === null) { const ex = g.roadPaths(p.id).filter(r => !r.steps.some(s => s.ent)); if (ex.length) bad.push({ tipo: 'ruta para pieza que no puede marchar', pieza: p.id, n: ex.length }); continue; } pieces++;
-          const e = new Map(); for (const r of g.roadPaths(p.id)) { if (r.atk || r.pont || r.steps.some(s => s.ent)) continue; e.set(JSON.stringify(r.steps.map(s => s === 'W' ? 'W' : s.c)), { dest: r.dest, free: !!r.free }); }
+          const e = new Map(); for (const r of g.roadPaths(p.id)) { if (r.atk || r.nAtk || r.pont || r.steps.some(s => s.ent)) continue; e.set(JSON.stringify(r.steps.map(s => s === 'W' ? 'W' : s.c)), { dest: r.dest, free: !!r.free }); }
           // el motor poda marchas no pagables; el oráculo igual. Comparar conjuntos.
           for (const [k, v] of o) { paths++; const w = e.get(k); if (!w || w.dest !== v.dest || w.free !== v.free) bad.push({ tipo: 'falta/difiere en motor', game: gi, turno: g.s.round, pieza: p.id, ruta: k, oraculo: v, motor: w || null }); }
           for (const [k, w] of e) if (!o.has(k)) bad.push({ tipo: 'sobra en motor', game: gi, turno: g.s.round, pieza: p.id, ruta: k, motor: w }); }

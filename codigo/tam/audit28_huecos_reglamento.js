@@ -6,7 +6,7 @@
    G09 orden de las preguntas del asalto: líderes defensores, piezas y líderes atacantes, defensa de artillería, contraataque; G10 los refuerzos nunca están obligados a entrar (se puede terminar el turno sin entrar); G11 la caballería que ataca en una marcha por carretera queda revelada;
    G12 una pieza francesa desorganizada que se retira sigue desorganizada; G13 sin símbolos de aproximación impasable en los datos (la regla de aproximaciones impasables no tiene casos en este tablero: se comprueba el conjunto de símbolos);
    G14 una marcha campo a través de infantería ofrece el mismo conjunto de destinos con el tráfico de los cruces saturado.
-   LÍMITE DECLARADO DENTRO DEL ORÁCULO: PENDIENTE_G15 «la marcha por carretera puede continuar tras una victoria del atacante (y puede incluir otros ataques de maniobra)»: el motor termina el camino en el primer ataque (el camino enumerado solo admite el ataque como último paso) y ofrece solo la continuación de caballería. Se imprime como hueco conocido.
+   G15 (§8, implementada en la pasada 47; antes PENDIENTE_G15): la marcha por carretera continúa tras una victoria del atacante y puede incluir más ataques de maniobra: G15a camino X→Y(ataque)→Z hasta Z con tráfico y cruce marcado; G15b si el defensor se retira a Z el paso se revalida y se ataca de nuevo; G15c si el atacante pierde la marcha termina. LÍMITE DECLARADO: la pregunta roadAtkKey (aproximación de un ataque intermedio con varias opciones) no tiene prueba dirigida aquí (la vigila el modelo sombra de audit3).
    Uso: node audit28_huecos_reglamento.js */
 const Game = require('./engine.js'); globalThis.TAMGame = Game; const D = require('./data.json');
 const res = []; const T = (id, name, cond, info) => res.push({ id, name, pass: !!cond, info: cond ? undefined : info });
@@ -84,5 +84,33 @@ function mkGame(ans, round, side, data) {
     T('G12', 'una pieza francesa desorganizada que se retira (y sobrevive) sigue desorganizada en el nuevo locale', !!r12 && r12.f.org === false, { r12 }); }
   // G13 símbolos
   { const syms = new Set(); for (const a of D.approaches) for (const k of Object.keys(a.sym)) for (const s of a.sym[k]) syms.add(s); T('G13', 'los símbolos de aproximación de los datos son solo C, I, A y O (sin aproximaciones impasables en este tablero)', [...syms].sort().join('') === 'ACIO', { syms: [...syms] }); }
-  const bad = res.filter(r => !r.pass); console.log(JSON.stringify({ total: res.length, fallos: bad.length, detalle: bad, hueco_conocido: 'PENDIENTE_G15: la marcha por carretera no continúa tras la victoria del atacante (el camino termina en el primer ataque)' }, null, 1)); process.exit(bad.length ? 1 : 0);
+  // G15 (§8) la marcha por carretera continúa tras una victoria del atacante y puede incluir más ataques de maniobra
+  {
+    const cc = (c, l) => c.cc[l]; const loc = id => L[id]; const adjL = l => new Set(D.approaches.filter(a => a.a === l || a.b === l).map(a => a.a === l ? a.b : a.a));
+    const free = l => !used0.has(l) && L[l] && L[l].cap >= 2; let sc = null;
+    for (const c1 of D.crossings) { for (const Y of [c1.a, c1.b]) { const X = c1.a === Y ? c1.b : c1.a; if (!free(X) || !free(Y)) continue;
+      for (const c2 of D.crossings) { if (c2.id === c1.id || !(c2.a === Y || c2.b === Y)) continue; const Z = c2.a === Y ? c2.b : c2.a; if (Z === X || !free(Z) || cc(c1, Y) == null || cc(c2, Y) !== cc(c1, Y)) continue;
+        const ax = adjL(Y); if (!ax.has(X) || !ax.has(Z)) continue; const W = [...ax].find(w => w !== X && w !== Z && free(w)); if (W == null) continue; sc = sc || { c1, c2, X, Y, Z, W }; } } if (sc) break; }
+    T('G15pre', 'hay una cadena X-Y-Z de dos cruces de la misma carretera con un locale de retirada W libre', !!sc, {});
+    if (sc) { const { c1, c2, X, Y, Z, W } = sc;
+      const build = (ans, extraZ) => { const x = mkGame(ans, 2, 'A'); const cav = x.mk('A', 'C', 3, X, null); const e = x.mk('F', 'I', 2, Y, null); const e2 = extraZ ? x.mk('F', 'I', 2, Z, null) : null; return { ...x, cav, e, e2 }; };
+      const attLines = g => g.s.log.filter(l => /ataque de maniobra:/.test(l.t)).length;
+      // a) victoria y continuación hasta Z
+      { const x = build(req => req.type === 'retreatDest' ? (req.options.find(o => o.id === W) || req.options[0]).id : req.type === 'defResponse' ? [] : null); const g = x.g;
+        const path = g.roadPaths(x.cav.id).find(r => r.nAtk === 1 && !r.atk && r.dest === Z && r.steps.filter(q => q !== 'W').length === 2);
+        T('G15a0', 'roadPaths ofrece un camino que ataca Y y continúa hasta Z (X→Y atacando, Y→Z marchando)', !!path, { n: g.roadPaths(x.cav.id).map(r => [r.dest, r.nAtk]) });
+        if (path) { const r = await g.roadMarch(x.cav.id, path.steps); T('G15a1', 'tras ganar el ataque la caballería sigue hasta Z', r.ok && x.cav.loc === Z && x.cav.pos == null, { loc: x.cav.loc, Z }); T('G15a2', 'hubo un solo ataque y el defensor se retiró a W', attLines(g) === 1 && x.e.loc === W, { att: attLines(g), eloc: x.e.loc, W });
+          T('G15a3', 'el tráfico registra una vez cada cruce y el cruce atacado queda marcado', g.T.cross[c1.id] && g.T.cross[c1.id].n === 1 && g.T.cross[c2.id] && g.T.cross[c2.id].n === 1 && g.T.roadAtk[c1.id] === true && !g.T.roadAtk[c2.id], { cross: g.T.cross, ra: g.T.roadAtk }); } }
+      // b) la retirada llena el siguiente locale con el enemigo: el paso Y→Z se convierte en otro ataque (o la marcha termina si no se puede atacar)
+      { let toZ = false; const x = build(req => { if (req.type === 'retreatDest') { const o = req.options.find(o => o.id === Z); if (o && !toZ) { toZ = true; return o.id; } return req.options[0].id; } return req.type === 'defResponse' ? [] : null; }); const g = x.g;
+        const path = g.roadPaths(x.cav.id).find(r => r.nAtk === 1 && !r.atk && r.dest === Z && r.steps.filter(q => q !== 'W').length === 2);
+        if (path) { const r = await g.roadMarch(x.cav.id, path.steps); const ks = toZ ? g.attackKeys(Y, Z, 1, [x.cav]) : [];
+          T('G15b', 'si el defensor se retira a Z, el siguiente paso se revalida: se ataca otra vez a Z (2 ataques) si es legal; si no, la marcha termina en Y', r.ok && toZ && attLines(g) === 2, { toZ, att: attLines(g), loc: x.cav.loc, log: g.s.log.slice(-6).map(l => l.t) }); } }
+      // c) ataque perdido: la marcha termina, no hay más cruces ni más ataques
+      { const x = build(req => req.type === 'defResponse' ? req.options.map(o => o.id) : null); const g = x.g;
+        const path = g.roadPaths(x.cav.id).find(r => r.nAtk === 1 && !r.atk && r.dest === Z && r.steps.filter(q => q !== 'W').length === 2);
+        if (path) { const r = await g.roadMarch(x.cav.id, path.steps); T('G15c', 'si el atacante pierde el primer ataque la marcha termina sin pasar a Z ni usar el segundo cruce', r.ok && x.cav.loc !== Z && !g.T.cross[c2.id] && attLines(g) === 1, { loc: x.cav.loc, cross: g.T.cross, att: attLines(g) }); } }
+    }
+  }
+  const bad = res.filter(r => !r.pass); console.log(JSON.stringify({ total: res.length, fallos: bad.length, detalle: bad, hueco_conocido: 'ninguno de reglamento §8 (G15 implementado en la pasada 47); límite: la elección de aproximación en ataques intermedios con varias opciones se pregunta al jugador (tipo roadAtkKey)' }, null, 1)); process.exit(bad.length ? 1 : 0);
 })();
