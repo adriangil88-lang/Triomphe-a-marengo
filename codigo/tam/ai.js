@@ -65,7 +65,7 @@ function priorParams() {
   // priors encode the former fixed behaviour only as a *starting point*; training moves every number
   th.defResponse = mk({ 0: 0.3, 11: -0.2 }); th.defLeaders = mk({ 0: 0.8, 11: -0.3 }); th.counter = mk({ 0: 0.4, 11: -0.5 });
   th.atkPieces = mk({ 0: 0.8, 11: -1 }); th.atkLeaders = mk({ 0: 0.8 }); th.artDefense = mk({ 11: -0.3 }); th.advance = mk({ 0: 0.2 });
-  th.retreatWho = mk({ 0: 0.6 }); th.retreatDest = mk({ 0: 0.5, 8: 0.2 }); th.reduce = mk({ 0: -0.6, 4: -0.2 });
+  th.retreatWho = mk({ 0: 0.6 }); th.retreatDest = mk({ 0: 0.5, 8: 0.2 }); th.roadAtkKey = mk({ 0: 0.5, 8: 0.2 }); th.reduce = mk({ 0: -0.6, 4: -0.2 });
   th.contPick = mk({ 0: 0.3, 11: -0.2 }); th.moraleTake = mk({ 0: 0.2 }); th.moraleMove = mk({ 11: 0.2 }); th.returnMorale = mk({ 11: 0.2 });
   th.pass = mk({}); return { v: 3, gen: 0, theta: { A: th, F: JSON.parse(JSON.stringify(th)) } };
 }
@@ -250,7 +250,7 @@ class AI {
       }
       case 'artDefense': { if (o.length <= 1) return -1; const rows = o.map((x, i) => cross(x.id < 0 ? NONE_ROW() : pf(x.id), ctx)); return o[this._pick('artDefense', rows, g)].id; }
       case 'advance': { const rows = o.map(x => { const f = new Array(NB).fill(0); if (x.id === 1) { const ps = req.data.ids.map(P).filter(p => !p.dead); f[0] = ps.reduce((a, p) => a + p.s, 0) / 6; f[7] = Math.min(1, adjEnemyN(g, req.data.loc, side) / 3); f[11] = 0; } else f[11] = 1; return cross(f, ctx); }); return o[this._pick('advance', rows, g)].id; }
-      case 'roadAtkKey': return one('retreatDest', x => lFeat(g, req.data.Ld, side)).id;
+      case 'roadAtkKey': return one('roadAtkKey', x => lFeat(g, req.data.Ld, side)).id;
       case 'retreatWho': return one('retreatWho', x => pf(x.id)).id;
       case 'retreatDest': { const r = one('retreatDest', x => lFeat(g, x.id, side)); return r.id; }
       case 'retreatReduce': case 'bombReduce': case 'assaultReduce': case 'artTarget': case 'oddReduce': return one('reduce', x => { const f = pf(x.id); f[11] = req.type === 'assaultReduce' ? 0.5 : 0; return f; }).id;

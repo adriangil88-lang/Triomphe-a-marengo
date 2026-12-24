@@ -42,6 +42,6 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     if (R.c2 !== (rama === 'ganado')) ok(false, 'U3', `rama ${rama} pero c2=${R.c2}`); if (R.c2) { ramas.ganado++; ok(R.dead || R.loc === sc.Z || R.att >= 2, 'U3', `ataque ganado pero no llegó a Z: ${JSON.stringify(R)}`); } else { ramas.perdido++; ok(R.loc !== sc.Z, 'U3', `ataque perdido pero llegó a Z: ${JSON.stringify(R)}`); }
   }
   ok(err.length === 0, 'U3', 'errores de página: ' + err.slice(0, 3).join(' | '));
-  console.log(JSON.stringify({ comprobaciones: N, ramas, fallos: F.length ? F : 'ninguno', errores: err.length, limites: ['la respuesta del rival se fuerza (sin bloqueo = ataque ganado; todos bloquean = perdido) sustituyendo su controlador; no se prueba la decisión real de la IA', 'no se pulsa el botón con un toque: se llama a la acción de la lista'] }, null, 1));
+  console.log(JSON.stringify({ comprobaciones: N, ramas, fallos: F.length ? F : 'ninguno', errores: err.length, limites: ['Registro completo en oráculo 45 (L08, L09)', 'la respuesta del rival se fuerza (sin bloqueo = ataque ganado; todos bloquean = perdido) sustituyendo su controlador; no se prueba la decisión real de la IA', 'no se pulsa el botón con un toque: se llama a la acción de la lista'] }, null, 1));
   await b.close(); process.exit(F.length || err.length ? 1 : 0);
 })();
