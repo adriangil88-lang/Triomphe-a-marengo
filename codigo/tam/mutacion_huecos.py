@@ -23,6 +23,11 @@ M.update({
 'g15_sigue_tras_perder':("ended = true; lostAtk = true; break;","ended = true; lostAtk = false; continue;"),
 'g15_sin_revalida':("if (attacked && !st.ent) {","if (false && attacked && !st.ent) {"),
 'g15_sin_marca_cruce':("T.roadAtk[st.c] = true; attacked = true;","attacked = true;"),
+'g15_sin_pregunta':("if (st0 !== lastStep && keys.length > 1) {","if (false && st0 !== lastStep && keys.length > 1) {"),
+'g15_resp_invalida':("if (keys.includes(v0)) key = v0; }","key = v0; }"),
+'g15_cont_siempre_road':("if (!endsWonAtk) {","if (true) {"),
+'g15_cont_tras_perder':("&& !lostAtk) {","&& true) {"),
+'g15_final_pregunta':("let key = atkKey && keys.includes(atkKey) && st0 === lastStep ? atkKey : keys[0];","let key = keys[0];"),
 'g07b_offroad':("if (this.occ(M, opp) || locked.has(M)) continue;\n        if (this.T.noAcross[a.key])","if (this.occ(M, opp) || locked.has(M) || this.T.noRoad[M]) continue;\n        if (this.T.noAcross[a.key])"),
 })
 
