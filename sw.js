@@ -1,5 +1,5 @@
 /* Service worker de Triomphe à Marengo. La versión V la sella construir_pwa.py (huella del contenido): cambia en CADA publicación. */
-const V = 'tam-ff157a6818bd';
+const V = 'tam-b9630a329e42';
 const FILES = ['index.html', 'pwa.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   // instalación atómica: si falla un fichero no se activa a medias

@@ -68,7 +68,7 @@ const NBX = 36; (async () => {
     if (P6.gen !== gen0 + 1) B('G6 gen', { gi }); for (const s of ['A', 'F']) for (const k in P6.theta[s]) for (const v of P6.theta[s][k]) if (!fin(v) || Math.abs(v) > (k === 'act' ? 400 : 25) + 1e-9) B('G6 parámetro fuera de rango', { s, k, v }); }
   { // partidas fijadas (generador determinista) con 5 y 3 piezas austriacas al este: comprueba el tope de 3 en la recompensa
     const real = Math.random; try { let hechos = 0, sobreTope = 0; for (let i = 1; i <= 120 && (hechos < 2 || !sobreTope); i++) { let a = (i * 7919 + 5) >>> 0; Math.random = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-      const st2 = { b: { A: 0.2, F: -0.1 } }, b0 = { A: 0.2, F: -0.1 }; const r = await AI.trainStep(D, P6, st2, 9100 + i, { level: 'easy', maxCand: 12 }); g6++; const g = r.g; const eastA = g.onMap('A').filter(p => g.d.loc[p.loc].east).length; if (eastA < 3) continue; hechos++; if (eastA > 3) sobreTope++; /* la partida fijada se busca entre las semillas 1..120 (el desarrollo de la partida cambia cuando cambia el motor) */
+      const st2 = { b: { A: 0.2, F: -0.1 } }, b0 = { A: 0.2, F: -0.1 }; const r = await AI.trainStep(D, AI.priorParams(), st2, 9100 + i, { level: 'easy', maxCand: 12 });   /* política previa fija: la cobertura de esta prueba no depende de lo que haya aprendido la IA enviada */ g6++; const g = r.g; const eastA = g.onMap('A').filter(p => g.d.loc[p.loc].east).length; if (eastA < 3) continue; hechos++; if (eastA > 3) sobreTope++; /* la partida fijada se busca entre las semillas 1..120 (el desarrollo de la partida cambia cuando cambia el motor) */
       for (const side of ['A', 'F']) { const R = (r.winner === side ? 1 : -1) + 0.03 * (side === 'A' ? r.md : -r.md) + 0.12 * (side === 'A' ? 1 : -1) * Math.min(3, eastA) / 3; const exp = b0[side] + 0.05 * (R - b0[side]); if (Math.abs(st2.b[side] - exp) > 1e-12) B('G6 recompensa con tope de 3', { i, side, eastA, motor: st2.b[side], modelo: exp }); } } if (hechos < 2 || !sobreTope) B('G6 cobertura: no se halló partida fijada con ≥3 y otra con >3 piezas al este', { hechos, sobreTope }); } finally { Math.random = real; } }
   { const snap = JSON.stringify(P6); await AI.play(D, 777, P6, P6, 'easy', 'medium'); if (JSON.stringify(P6) !== snap) B('G6 play() modifica los parámetros', {}); }
   // G7 _pick: softmax y muestreo por función de distribución inversa con un generador controlado (modelo independiente); deslizamiento (slip) del nivel fácil
@@ -83,5 +83,52 @@ const NBX = 36; (async () => {
     const a = await AI.selfPlayGame(D, P8, 12); if (a.A.level !== 'medium' || !a.A.learn || a.A.L.maxCand !== 30 || a.A.L.samples !== 1 || !a.g.s.over) B('G8 valores por defecto de selfPlayGame', { lv: a.A.level, learn: a.A.learn, mc: a.A.L.maxCand, sm: a.A.L.samples, over: !!a.g.s.over });
     const b = await AI.selfPlayGame(D, P8, 13, { level: 'hard', maxCand: 9 }); if (b.A.level !== 'hard' || b.F.L.maxCand !== 9 || b.A.L.samples !== 1 || !b.g.s.over || b.g.s.turnNo > 34) B('G8 opciones de selfPlayGame', { lv: b.A.level, mc: b.F.L.maxCand, sm: b.A.L.samples, tn: b.g.s.turnNo });
     const c = await AI.play(D, 14, P8, P8); if (c.g.ctl.A.level !== 'medium' || c.g.ctl.F.level !== 'medium') B('G8 play nivel por defecto', { a: c.g.ctl.A.level });  const c2 = await AI.play(D, 14, P8, P8, 'easy', 'hard'); if (c2.g.ctl.A.level !== 'easy' || c2.g.ctl.F.level !== 'hard') B('G8 play niveles dados', {}); if (!c.g.s.over || !c2.g.s.over) B('G8 play no termina', {}); }
+  // G9 entropía: el paso de reinforce con ventaja 0 y beta>0 sigue el gradiente de la entropía H (diferencias finitas, independiente) y solo actúa donde las opciones valen parecido
+  let g9 = 0, g9gate = 0;
+  for (let t = 0; t < 150; t++) {
+    const d = 8, n = ri(2, 5), tau = 0.5 + rnd() * 2, F = Array.from({ length: n }, () => Array.from({ length: d }, () => rnd() * 2 - 1)), th0 = Array.from({ length: d }, () => (rnd() - 0.5) * (t % 3 ? 0.4 : 6));
+    const H = th => { const sc = F.map(r => r.reduce((a, v, i) => a + v * th[i], 0)), m = Math.max(...sc), e = sc.map(x => Math.exp((x - m) / tau)), z = e.reduce((a, b) => a + b, 0); return -e.reduce((a, x) => a + (x / z) * Math.log(x / z + 1e-300), 0); };
+    const P = AI.priorParams(); P.theta.A.retreatDest = th0.concat(new Array(36 - d).fill(0)); const F36 = F.map(r => r.concat(new Array(36 - d).fill(0)));
+    const sc = F.map(r => r.reduce((a, v, i) => a + v * th0[i], 0)).sort((a, b) => b - a), gate = (sc[0] - sc[1]) / tau < 1.5;
+    const before = P.theta.A.retreatDest.slice(); AI.reinforce(P, [{ k: 'retreatDest', s: 'A', F: F36, c: 0, tau }], 0, 0.03, { beta: 0.5, gap: 1.5 });
+    const dv = P.theta.A.retreatDest.map((v, i) => v - before[i]);
+    if (!gate) { g9gate++; if (dv.some(v => v !== 0)) B('G9 entropía actúa con hueco grande', { t }); continue; }
+    for (let i = 0; i < d; i++) { const h = 1e-6, a = th0.slice(), b = th0.slice(); a[i] += h; b[i] -= h; const gr = (H(a) - H(b)) / (2 * h); const exp = Math.max(-0.05, Math.min(0.05, 0.03 * 0.5 * Math.min(1, 6 / 1) * gr)); if (Math.abs(dv[i] - exp) > 1e-7 + 1e-4 * Math.abs(exp)) B('G9 gradiente de entropía', { t, i, got: dv[i], exp }); }
+    g9++;
+  }
+  // G10 imitación de la búsqueda: la traza 'exit' se ignora con exit=0 y con exit>0 sube la probabilidad de lo que eligió la búsqueda (parámetro 'act' del bando)
+  let g10 = 0;
+  for (let t = 0; t < 120; t++) {
+    const d = AI.FEATS.length, n = ri(2, 6), tau = 2.5, F = Array.from({ length: n }, () => Array.from({ length: d }, () => rnd() * 2 - 1)), c = ri(0, n - 1), P = AI.priorParams();
+    const ref = JSON.stringify(P); AI.reinforce(P, [{ k: 'exit', s: 'F', F, c, tau }], 0.7, 0.03); if (JSON.stringify(P) !== ref) B('G10 exit sin peso modifica', { t });
+    const th0 = P.theta.F.act.slice(); const l0 = logp(th0, F, c, tau); AI.reinforce(P, [{ k: 'exit', s: 'F', F, c, tau }], 0.7, 0.03, { exit: 0.4 });
+    if (JSON.stringify(P.theta.A) !== JSON.stringify(AI.priorParams().theta.A)) B('G10 toca el otro bando', { t });
+    const l1 = logp(P.theta.F.act, F, c, tau); const moved = P.theta.F.act.some((v, i) => v !== th0[i]), clipped = P.theta.F.act.some(v => Math.abs(v) >= 399.999);
+    if (moved && !clipped && l1 < l0 - 1e-9) B('G10 exit baja la prob del objetivo', { t, l0, l1 }); g10++;
+  }
+  // G11 liga: el rival pasivo nunca inicia órdenes; el aprendiz sí deja trazas; recompensa recalculada aparte; el archivo de la liga se juega con rival congelado (sin trazas)
+  const P11 = AI.loadParams(JSON.parse(fs.readFileSync('shipped_params.json'))); let g11 = 0, ordenesPasiva = 0;
+  for (const side of ['A', 'F']) for (let k = 0; k < 3; k++) {
+    const r = await AI.leagueGame(D, P11, P11, 900 + k, { side, lvL: 'medium', lvO: 'medium', pasiva: true });
+    const opp = r.opp; if (!opp.pasiva || opp.trace.length || opp.learn) B('G11 rival pasivo con trazas/aprendizaje', { side, k });
+    if (!r.trace.length) B('G11 aprendiz sin trazas', { side, k }); if (r.trace.some(t => t.s !== side)) B('G11 trazas del bando equivocado', { side, k });
+    const eastA = r.g.onMap('A').filter(p => r.g.d.loc[p.loc].east).length, other = side === 'A' ? 'F' : 'A';
+    const exp = (r.won ? 1 : -1) + 0.03 * (r.g.morale(side) - r.g.morale(other)) + 0.12 * (side === 'A' ? 1 : -1) * Math.min(3, eastA) / 3 + 0.30 * (r.rec.objN ? r.rec.obj / r.rec.objN : 0) + 0.05 * Math.max(-3, Math.min(3, r.rec.forced));
+    if (Math.abs(AI.leagueReward(r, side) - exp) > 1e-9) B('G11 recompensa de liga', { side, k, got: AI.leagueReward(r, side), exp });
+    if (r.rec.objN < 1) B('G11 sin turnos medidos', { side, k }); g11++;
+    // la pasiva no emite ninguna orden: contamos con onAct
+    const ctlP = new AI.AI(side === 'A' ? 'F' : 'A', P11, { level: 'medium', pasiva: true }); const gg = Game.create(D, { seed: 5 }, { A: ctlP, F: ctlP }); let calls = 0; await ctlP.playTurn(gg, () => { calls++; }); ordenesPasiva += calls;
+  }
+  if (ordenesPasiva) B('G11 la pasiva emite órdenes', { ordenesPasiva });
+  // G12 VARIACIÓN en cada clase de decisión (medida sin trampas): partidas reales con la política enviada; cada decisión con ≥2 opciones se vuelve a muestrear 24 veces desde su misma distribución
+  const P12 = AI.loadParams(JSON.parse(fs.readFileSync('shipped_params.json'))); const cls = {};
+  for (let k = 0; k < 60; k++) { const LV12 = ['easy', 'medium', 'hard'][k % 3]; const r = await AI.selfPlayGame(D, P12, 4000 + k, { level: LV12, maxCand: 30 });
+    for (const ai of [r.A, r.F]) for (const t of ai.trace) { if (t.k === 'exit' || t.F.length < 2) continue; const th = P12.theta[t.s][t.k]; const sc = t.F.map(row => row.reduce((a, v, i) => a + v * th[i], 0)), m = Math.max(...sc), e = sc.map(x => Math.exp((x - m) / t.tau)), z = e.reduce((a, b) => a + b, 0), p = e.map(x => x / z);
+      const o = cls[t.k + '|' + LV12] || (cls[t.k + '|' + LV12] = { n: 0, ent: 0, var: 0, pmax: 0 }); o.n++; o.ent += -p.reduce((a, x) => a + (x > 0 ? x * Math.log(x) : 0), 0) / Math.log(p.length); o.pmax += Math.max(...p);
+      const seen = new Set(); for (let q = 0; q < 24; q++) { let u = rnd(), a = 0, ch = p.length - 1; for (let i = 0; i < p.length; i++) { a += p[i]; if (u < a) { ch = i; break; } } seen.add(ch); } if (seen.size > 1) o.var++; } }
+  const clases = {}, sinDatos = []; for (const k in cls) { const o = cls[k]; if (o.n < 25) { sinDatos.push(k + ':' + o.n); continue; } clases[k] = { decisiones: o.n, entropiaNormMedia: +(o.ent / o.n).toFixed(3), fraccionConVariacion: +(o.var / o.n).toFixed(3), pmaxMedia: +(o.pmax / o.n).toFixed(3) };
+    if (o.var / o.n < 0.15) B('G12 clase de decisión casi determinista', { clase: k, fraccionConVariacion: +(o.var / o.n).toFixed(3), n: o.n }); }
+  if (!Object.keys(clases).length) B('G12 sin clases medidas', {});
+  console.log('G9-G12', JSON.stringify({ entropia_pruebas: g9, entropia_puerta_cerrada: g9gate, exit_pruebas: g10, liga_pruebas: g11, variacion_por_clase: clases, clases_sin_datos_suficientes: sinDatos }));
   console.log(JSON.stringify({ gradientes: g1, trazas_reinforce: g2, trazas_ignoradas: skipped, saturadas: sat, determinizaciones: g5, con_variacion: varied, pasos_de_entrenamiento: g6, _pick: g7, _pick_con_fallback: fb, discrepancias: bad.length, ejemplos: bad.slice(0, 5) }, null, 1)); process.exit(bad.length ? 1 : 0);
 })();

@@ -200,6 +200,7 @@ class AI {
     this.level = opts.level || 'medium'; this.L = Object.assign({}, LEVELS[this.level] || LEVELS.medium);
     if (opts.tau != null) this.L.tau = opts.tau; if (opts.tauAct != null) this.L.tauAct = opts.tauAct; if (opts.maxCand) this.L.maxCand = opts.maxCand; if (opts.samples) this.L.samples = opts.samples;
     this.learn = !!opts.learn; this.trace = []; this.rng = opts.rng || Math.random;
+    this.pasiva = !!opts.pasiva; this.nDec = 0;   // pasiva: rival de referencia que nunca inicia órdenes (solo responde a lo que le obliga el juego)
     this.opts = { maxCand: this.L.maxCand };   // kept for the UI
   }
   setLevel(level) { this.level = level; this.L = Object.assign({}, LEVELS[level] || LEVELS.medium); this.opts.maxCand = this.L.maxCand; }
@@ -228,6 +229,7 @@ class AI {
     return chosen;
   }
   decide(req, g) {
+    this.nDec++;
     const prev = VIEWER; VIEWER = req.side || this.side;
     try { return this._decide(req, g); } finally { VIEWER = prev; }
   }
@@ -285,6 +287,7 @@ class AI {
     // roll-outs model every forced / optional reply (defence, leaders, retreats, advances…) with the SAME learned policy, sampled — never a fixed script
     const rollA = this._rollCtl('A', rnd), rollF = this._rollCtl('F', rnd);
     while (!g.s.over && guard++ < 24) {
+      if (this.pasiva) break;
       let cands = enumerate(g);
       if (g.T.cmds <= 0) cands = cands.filter(c => c.k !== 'org' && c.k !== 'asl' && c.k !== 'man');   // only actions that can be free
       if (!cands.length) break;
@@ -314,6 +317,8 @@ class AI {
       const sc = all.map(score); const p = softmax(sc, L.tauAct);
       let c = (L.slip && rnd() < L.slip) ? Math.floor(rnd() * all.length) : sample(p, rnd);
       if (this.learn) this.trace.push({ k: 'act', s: side, F: all, c, tau: L.tauAct });
+      // expert iteration: the multi-world search (hard) chose `c`; a 1-world student (medium) must learn to pick it from its own, cheaper view
+      if (this.learn && L.samples > 1 && L.top && c < rows.length) this.trace.push({ k: 'exit', s: side, F: res.map(r => r.fvs[0]).concat([passRow]), c, tau: LEVELS.medium.tauAct });
       if (c === rows.length) break;                      // pass: stop issuing orders
       const best = res[c].c;
       if (onAct) await onAct(describe(g, best), best);
@@ -326,16 +331,24 @@ class AI {
 }
 
 /* ---------------- learning (REINFORCE self-play) ---------------- */
-function reinforce(params, traces, adv, lr) {
+function reinforce(params, traces, adv, lr, opt) {
+  // opt.beta: bonus de entropía (solo donde varias opciones valen parecido: hueco de puntuación < opt.gap·tau);
+  // opt.exit: peso de la imitación de la búsqueda (trazas 'exit', entropía cruzada hacia lo que eligió la búsqueda multi-mundo)
+  opt = opt || {}; const beta = opt.beta || 0, gapT = opt.gap == null ? 1.5 : opt.gap, exW = opt.exit || 0;
   const cnt = {}; for (const t of traces) cnt[t.s + t.k] = (cnt[t.s + t.k] || 0) + 1;
   for (const t of traces) {
-    const th = params.theta[t.s][t.k]; if (!th || t.F.length < 2) continue;
+    const isExit = t.k === 'exit'; if (isExit && !exW) continue;
+    const key = isExit ? 'act' : t.k, th = params.theta[t.s][key]; if (!th || t.F.length < 2) continue;
     const sc = t.F.map(r => { let s = 0; for (let i = 0; i < r.length; i++) s += th[i] * r[i]; return s; });
     const p = softmax(sc, t.tau);
-    const isAct = t.k === 'act', norm = Math.min(1, 6 / cnt[t.s + t.k]) * (isAct ? 12 : 1.0), cap = isAct ? 1.5 : 0.05, lim = isAct ? 400 : 25;
+    const isAct = key === 'act', norm = Math.min(1, 6 / cnt[t.s + t.k]) * (isAct ? 12 : 1.0), cap = isAct ? 1.5 : 0.05, lim = isAct ? 400 : 25;
+    const A = isExit ? exW : adv;
+    let useEnt = false; if (beta && !isExit) { const q = sc.slice().sort((a, b) => b - a); useEnt = (q[0] - q[1]) / t.tau < gapT; }
     for (let i = 0; i < th.length; i++) {
-      let g = t.F[t.c][i]; for (let j = 0; j < p.length; j++) g -= p[j] * t.F[j][i];
-      let d = lr * adv * g / t.tau * norm; d = Math.max(-cap, Math.min(cap, d)); th[i] += d;
+      let g = t.F[t.c][i], mean = 0; for (let j = 0; j < p.length; j++) { g -= p[j] * t.F[j][i]; mean += p[j] * t.F[j][i]; }
+      let d = lr * A * g / t.tau * norm;
+      if (useEnt) { let h = 0; for (let j = 0; j < p.length; j++) if (p[j] > 1e-12) h -= p[j] * Math.log(p[j]) * (t.F[j][i] - mean); d += lr * beta * h / t.tau * norm; }
+      d = Math.max(-cap, Math.min(cap, d)); th[i] += d;
       if (th[i] > lim) th[i] = lim; if (th[i] < -lim) th[i] = -lim;
     }
   }
@@ -365,6 +378,44 @@ async function trainStep(data, params, state, seed, opts) {
   params.gen = (params.gen || 0) + 1;
   return r;
 }
+/* ---------------- liga de autojuego (coevolución) ---------------- */
+/** Ventaja de objetivo de un bando en este instante: Austria gana puntos al llevar piezas al este (hasta 3, su condición de victoria);
+ *  Francia los gana impidiéndolo. Se mide por la VENTAJA que produce la posición, no por haber hecho una acción concreta. */
+function objAdv(g, side) {
+  const eastA = Math.min(3, g.onMap('A').filter(p => g.d.loc[p.loc].east).length) / 3;
+  const md = (g.morale(side) - g.morale(OPP(side))) / 12;
+  return (side === 'A' ? eastA : -eastA) + 0.5 * md;
+}
+/** Partida de liga: el aprendiz (learner, con trazas) contra un rival CONGELADO (otra política guardada, variante o pasivo).
+ *  Devuelve también la señal por objetivos: ventaja media de objetivo y ventaja ganada en turnos en que el rival tuvo que decidir (forzado). */
+async function leagueGame(data, learnerP, oppP, seed, o) {
+  o = o || {}; const side = o.side || 'A', other = OPP(side);
+  const mkL = new AI(side, learnerP, { level: o.lvL || 'medium', learn: true, maxCand: o.maxCand || 30, samples: 1 });
+  const mkO = new AI(other, oppP, { level: o.lvO || 'medium', learn: false, maxCand: o.maxCand || 30, samples: 1, pasiva: !!o.pasiva });
+  const ctl = { A: side === 'A' ? mkL : mkO, F: side === 'F' ? mkL : mkO };
+  const g = G.create(data, { seed }, ctl); let n = 0; const rec = { obj: 0, objN: 0, forced: 0, acts: 0 };
+  while (!g.s.over && n++ < 40) {
+    const ai = g.s.side === 'A' ? ctl.A : ctl.F, mine = g.s.side === side;
+    const md0 = g.morale(side) - g.morale(other), d0 = mkO.nDec;
+    await ai.playTurn(g);
+    if (mine) {
+      const md1 = g.morale(side) - g.morale(other), forced = mkO.nDec - d0;
+      rec.obj += objAdv(g, side); rec.objN++;
+      if (forced > 0) rec.forced += Math.max(-1, Math.min(1, (md1 - md0) / 4));   // ventaja que produjo el turno en que el rival tuvo que responder
+    }
+    if (g.s.over) break; const r = await g.endTurn(); if (!r.ok) break;
+  }
+  const w = g.s.over ? g.s.over.winner : (g.morale('A') >= g.morale('F') ? 'A' : 'F');
+  const md = g.morale(side) - g.morale(other);
+  return { g, winner: w, won: w === side, md, trace: mkL.trace, rec, learner: mkL, opp: mkO };
+}
+/** recompensa de liga: resultado + margen + objetivo sostenido + ventaja obtenida al forzar al rival (todo medido en ventaja, no en acciones) */
+function leagueReward(r, side, w) {
+  const wo = (w && w.obj != null) ? w.obj : 0.30, wf = (w && w.forced != null) ? w.forced : 0.05;
+  const eastA = r.g.onMap('A').filter(p => r.g.d.loc[p.loc].east).length;
+  return (r.won ? 1 : -1) + 0.03 * r.md + 0.12 * (side === 'A' ? 1 : -1) * Math.min(3, eastA) / 3
+    + wo * (r.rec.objN ? r.rec.obj / r.rec.objN : 0) + wf * Math.max(-3, Math.min(3, r.rec.forced));
+}
 async function play(data, seed, pA, pF, levA, levF) {
   const A = new AI('A', pA, { level: levA || 'medium' }), F = new AI('F', pF, { level: levF || 'medium' });
   const g = G.create(data, { seed }, { A, F }); let n = 0;
@@ -373,6 +424,6 @@ async function play(data, seed, pA, pF, levA, levF) {
   return { winner: o.winner, md: g.morale('A') - g.morale('F'), g };
 }
 
-const out = { __viewer: () => VIEWER, AI, rolloutCtl, defaultCtl: rolloutCtl, evaluate, features, enumerate, apply, DEF_W, FEATS, LEVELS, priorParams, loadParams, trainStep, selfPlayGame, play, reinforce, determinize };
+const out = { __viewer: () => VIEWER, AI, rolloutCtl, defaultCtl: rolloutCtl, evaluate, features, enumerate, apply, DEF_W, FEATS, LEVELS, priorParams, loadParams, trainStep, selfPlayGame, play, reinforce, determinize, leagueGame, leagueReward, objAdv };
 if (typeof module !== 'undefined' && module.exports) module.exports = out; else root.TAMAI = out;
 })(typeof window !== 'undefined' ? window : globalThis);
