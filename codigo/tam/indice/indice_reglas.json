@@ -908,8 +908,11 @@
 "s": "4 Set-up",
 "h": "d9d01aaf8160",
 "t": "The French player may look at the faces",
-"estado": "no_normativa",
-"motivo": "físico: sorteo con piezas"
+"estado": "cubierta",
+"anclas": [
+"audit6_vista.js",
+"audit6_leak.js"
+]
 },
 {
 "i": 87,
@@ -928,8 +931,11 @@
 "s": "4 Set-up",
 "h": "ea36c0dda16b",
 "t": "The French player may look at the faces",
-"estado": "no_normativa",
-"motivo": "físico: sorteo con piezas"
+"estado": "cubierta",
+"anclas": [
+"audit6_vista.js",
+"audit6_leak.js"
+]
 },
 {
 "i": 89,
@@ -937,8 +943,11 @@
 "s": "4 Set-up",
 "h": "0a8a62e188b9",
 "t": "(6) The Austrian player hides the faces of",
-"estado": "no_normativa",
-"motivo": "físico: sorteo con piezas"
+"estado": "cubierta",
+"anclas": [
+"audit6_vista.js",
+"audit6_leak.js"
+]
 },
 {
 "i": 90,
@@ -2917,8 +2926,10 @@
 "s": "11 Assaults",
 "h": "b2084f531d61",
 "t": "(There is no defense benefit in naming counter-attacking",
-"estado": "no_normativa",
-"motivo": "nota/encabezado"
+"estado": "cubierta",
+"anclas": [
+"audit15_asalto.js#S4"
+]
 },
 {
 "i": 267,
@@ -2927,7 +2938,7 @@
 "h": "9d1218b2a312",
 "t": "Result calculation.",
 "estado": "no_normativa",
-"motivo": "nota/encabezado"
+"motivo": "encabezado"
 },
 {
 "i": 268,
@@ -3574,8 +3585,11 @@
 "s": "13 Retreats",
 "h": "468824ebbdaf",
 "t": "(The attacking player does see which pieces retreat",
-"estado": "no_normativa",
-"motivo": "componente"
+"estado": "cubierta",
+"anclas": [
+"audit18_retirada.js#R9",
+"audit6_leak.js"
+]
 },
 {
 "i": 328,
@@ -3951,8 +3965,11 @@
 "s": "15 Reinforcements",
 "h": "28323ed34484",
 "t": "Prior that round it stays face-up in the",
-"estado": "no_normativa",
-"motivo": "componente"
+"estado": "cubierta",
+"anclas": [
+"audit16_refuerzos.js#R",
+"audit6_leak.js"
+]
 },
 {
 "i": 362,

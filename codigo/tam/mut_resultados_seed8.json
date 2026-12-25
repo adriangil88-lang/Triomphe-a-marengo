@@ -1,0 +1,422 @@
+{
+ "247:4": {
+  "L": 247,
+  "antes": "canBlock(side) { return !(side === 'F' && this.s.round === 0); }",
+  "despues": "canBlock(side) { return !(side === 'F' || this.s.round === 0); }",
+  "muerto": "scen2.js"
+ },
+ "259:5": {
+  "L": 259,
+  "antes": "if (ps.some(p => p.loc !== loc || p.pos !== pos)) return 'Todas las piezas deben estar en el mismo locale y po",
+  "despues": "if (ps.some(p => p.loc !== loc && p.pos !== pos)) return 'Todas las piezas deben estar en el mismo locale y po",
+  "muerto": "scen4.js"
+ },
+ "269:4": {
+  "L": 269,
+  "antes": "const dis = side === 'F' && ps.some(p => !p.org);",
+  "despues": "const dis = side === 'F' || ps.some(p => !p.org);",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "275:1": {
+  "L": 275,
+  "antes": "out.push({ loc, pos: a.key, cost: after <= this.need(a.key) ? 0 : 1 });",
+  "despues": "out.push({ loc, pos: a.key, cost: after < this.need(a.key) ? 0 : 1 });",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "278:5": {
+  "L": 278,
+  "antes": "const M = a.to; if (this.occ(M, opp) || locked.has(M)) continue;",
+  "despues": "const M = a.to; if (this.occ(M, opp) && locked.has(M)) continue;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "280:0": {
+  "L": 280,
+  "antes": "if (this.freeCount(side, M) < ps.length) continue;",
+  "despues": "if (this.freeCount(side, M) <= ps.length) continue;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "286:3": {
+  "L": 286,
+  "antes": "if (!dis && !this.occ(M, opp) && !locked.has(M) && !this.T.noAcross[pos] && this.freeCount(side, M) >= ps.leng",
+  "despues": "if (!dis && !this.occ(M, opp) && !locked.has(M) && !this.T.noAcross[pos] && this.freeCount(side, M) > ps.lengt",
+  "muerto": "scen4.js"
+ },
+ "297:5": {
+  "L": 297,
+  "antes": "if (g.ps[0].loc !== g.loc || true) { this.mixCheck(dest.loc); }",
+  "despues": "if (g.ps[0].loc !== g.loc && true) { this.mixCheck(dest.loc); }",
+  "muerto": null
+ },
+ "311:6": {
+  "L": 311,
+  "antes": "const cs = (this.d.crossBetween[Math.min(loc, a.to) + '-' + Math.max(loc, a.to)] || []).filter(c => { const c0",
+  "despues": "const cs = (this.d.crossBetween[Math.min(loc, a.to) + '-' + Math.max(loc, a.to)] || []).filter(c => { const c0",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "329:4": {
+  "L": 329,
+  "antes": "const others = (opt.ids || []).filter(i => !cavs.some(c => c.id === i) && !this.P(i).dead && this.P(i).loc ===",
+  "despues": "const others = (opt.ids || []).filter(i => !cavs.some(c => c.id === i) || !this.P(i).dead && this.P(i).loc ===",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "329:5": {
+  "L": 329,
+  "antes": "const others = (opt.ids || []).filter(i => !cavs.some(c => c.id === i) && !this.P(i).dead && this.P(i).loc ===",
+  "despues": "const others = (opt.ids && []).filter(i => !cavs.some(c => c.id === i) && !this.P(i).dead && this.P(i).loc ===",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "333:2": {
+  "L": 333,
+  "antes": "const stays = others > 0 || cavs.length > moved.length;",
+  "despues": "const stays = others >= 0 || cavs.length > moved.length;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "337:8": {
+  "L": 337,
+  "antes": "while (extra > this.T.cmds && moved.length) { const m = moved.pop(); dests.clear(); moved.forEach(([, k]) => d",
+  "despues": "while (extra > this.T.cmds && moved.length) { const m = moved.pop(); dests.clear(); moved.forEach(([, k]) => d",
+  "muerto": null
+ },
+ "337:4": {
+  "L": 337,
+  "antes": "while (extra > this.T.cmds && moved.length) { const m = moved.pop(); dests.clear(); moved.forEach(([, k]) => d",
+  "despues": "while (extra > this.T.cmds || moved.length) { const m = moved.pop(); dests.clear(); moved.forEach(([, k]) => d",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "358:6": {
+  "L": 358,
+  "antes": "if (p.side === 'A' && p.t === 'A' && this.s.round < 1) return res;",
+  "despues": "if (p.side !== 'A' && p.t === 'A' && this.s.round < 1) return res;",
+  "muerto": "scen.js"
+ },
+ "359:6": {
+  "L": 359,
+  "antes": "if (p.side !== (p.hold === 'AU' ? 'A' : 'F')) return res;",
+  "despues": "if (p.side !== (p.hold !== 'AU' ? 'A' : 'F')) return res;",
+  "muerto": "scen.js"
+ },
+ "366:4": {
+  "L": 366,
+  "antes": "const dir = from + '>' + to; if (u.dir && u.dir !== dir) return false; return true;",
+  "despues": "const dir = from + '>' + to; if (u.dir || u.dir !== dir) return false; return true;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "369:9": {
+  "L": 369,
+  "antes": "if (steps.length > 0 && !(steps[steps.length - 1] === 'W' && steps.every(x => x === 'W'))) {",
+  "despues": "if (steps.length > 0 && !(steps[steps.length + 1] === 'W' && steps.every(x => x === 'W'))) {",
+  "muerto": null
+ },
+ "385:7": {
+  "L": 385,
+  "antes": "if (c.cc[loc] == null || lastComp == null || c.cc[loc] !== lastComp.cc) continue;",
+  "despues": "if (c.cc[loc] == null || lastComp == null || c.cc[loc] === lastComp.cc) continue;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "395:4": {
+  "L": 395,
+  "antes": "const u = used(cd.c); if (u.n >= (cd.pont ? 1 : 3) || (!cd.pont && nextStep <= u.max)) continue;",
+  "despues": "const u = used(cd.c); if (u.n >= (cd.pont ? 1 : 3) || (!cd.pont || nextStep <= u.max)) continue;",
+  "muerto": "audit3.js 8 31"
+ },
+ "396:0": {
+  "L": 396,
+  "antes": "if (cd.pont) { if (this.freeCount(side, cd.to) < 1) continue; const st0 = steps.concat([{ c: cd.c, to: cd.to, ",
+  "despues": "if (cd.pont) { if (this.freeCount(side, cd.to) <= 1) continue; const st0 = steps.concat([{ c: cd.c, to: cd.to,",
+  "muerto": null
+ },
+ "397:10": {
+  "L": 397,
+  "antes": "if (this.T.pontoon === 'x') continue;",
+  "despues": "if (this.T.pontoon === 'x')",
+  "muerto": "scen.js"
+ },
+ "403:10": {
+  "L": 403,
+  "antes": "if (side === 'F' && this.at(to, undefined, 'F').some(x => !x.org)) continue; // regla 14: al mezclarse con des",
+  "despues": "if (side === 'F' && this.at(to, undefined, 'F').some(x => !x.org))  // regla 14: al mezclarse con desorganizad",
+  "muerto": "audit3.js 8 31"
+ },
+ "411:4": {
+  "L": 411,
+  "antes": "if (this.T.noRoad[to] && !this.occ(to, opp)) continue;",
+  "despues": "if (this.T.noRoad[to] || !this.occ(to, opp)) continue;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "413:7": {
+  "L": 413,
+  "antes": "if (p.t !== 'C' || !p.org || false) continue;",
+  "despues": "if (p.t === 'C' || !p.org || false) continue;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "413:10": {
+  "L": 413,
+  "antes": "if (p.t !== 'C' || !p.org || false) continue;",
+  "despues": "if (p.t !== 'C' || !p.org || false)",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "421:10": {
+  "L": 421,
+  "antes": "continue;",
+  "despues": "",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "423:10": {
+  "L": 423,
+  "antes": "if (locked.has(to)) continue;",
+  "despues": "if (locked.has(to))",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "445:4": {
+  "L": 445,
+  "antes": "const st = r.steps.slice(); while (st.length && st[st.length - 1] === 'W') st.pop();",
+  "despues": "const st = r.steps.slice(); while (st.length || st[st.length - 1] === 'W') st.pop();",
+  "muerto": "scen.js"
+ },
+ "448:2": {
+  "L": 448,
+  "antes": "r.steps = st; r.cost = r.free ? 0 : 1; if (r.cost > T.cmds) continue; out.push(r); // solo se ofrecen marchas ",
+  "despues": "r.steps = st; r.cost = r.free ? 0 : 1; if (r.cost >= T.cmds) continue; out.push(r); // solo se ofrecen marchas",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "469:6": {
+  "L": 469,
+  "antes": "const sig = JSON.stringify(steps.map(x => x === 'W' ? 'W' : x.c));",
+  "despues": "const sig = JSON.stringify(steps.map(x => x !== 'W' ? 'W' : x.c));",
+  "muerto": "scen.js"
+ },
+ "470:6": {
+  "L": 470,
+  "antes": "const path = paths.find(r => JSON.stringify(r.steps.map(x => x === 'W' ? 'W' : x.c)) === sig);",
+  "despues": "const path = paths.find(r => JSON.stringify(r.steps.map(x => x !== 'W' ? 'W' : x.c)) === sig);",
+  "muerto": "scen.js"
+ },
+ "482:6": {
+  "L": 482,
+  "antes": "if (st === 'W') continue;",
+  "despues": "if (st !== 'W') continue;",
+  "muerto": "scen.js"
+ },
+ "489:6": {
+  "L": 489,
+  "antes": "if (p.side === 'F' && !p.org) break;",
+  "despues": "if (p.side !== 'F' && !p.org) break;",
+  "muerto": null
+ },
+ "502:11": {
+  "L": 502,
+  "antes": "if (p.side === 'F' && !p.org) break;",
+  "despues": "if (p.side === 'F' && !p.org)",
+  "muerto": "scen.js"
+ },
+ "506:4": {
+  "L": 506,
+  "antes": "if (p.t === 'C' && !p.dead && p.pos == null && p.loc != null && !(attacked && !wonAtk)) {",
+  "despues": "if (p.t === 'C' || !p.dead && p.pos == null && p.loc != null && !(attacked && !wonAtk)) {",
+  "muerto": null
+ },
+ "508:4": {
+  "L": 508,
+  "antes": "const c0 = lastCid != null && T.cross[lastCid] ? this.d.crossById[lastCid] : null;",
+  "despues": "const c0 = lastCid != null || T.cross[lastCid] ? this.d.crossById[lastCid] : null;",
+  "muerto": null
+ },
+ "518:4": {
+  "L": 518,
+  "antes": "if (!p || p.dead || p.t !== 'C' || p.loc == null || p.pos != null || this.T.acted[pid] || (side === 'F' && !p.",
+  "despues": "if (!p || p.dead || p.t !== 'C' || p.loc == null || p.pos != null || this.T.acted[pid] || (side === 'F' || !p.",
+  "muerto": "scen4.js"
+ },
+ "575:4": {
+  "L": 575,
+  "antes": "let blocked = blockers >= this.need(key) || (blockers > 0 && ps.length === 1 && first);",
+  "despues": "let blocked = blockers >= this.need(key) || (blockers > 0 || ps.length === 1 && first);",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "576:5": {
+  "L": 576,
+  "antes": "T.man[key] = (T.man[key] || 0) + 1;",
+  "despues": "T.man[key] = (T.man[key] && 0) + 1;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "576:8": {
+  "L": 576,
+  "antes": "T.man[key] = (T.man[key] || 0) + 1;",
+  "despues": "T.man[key] = (T.man[key] || 0) - 1;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "579:2": {
+  "L": 579,
+  "antes": "const n = (wide && ps.length > 1 && first) ? 2 : 1;",
+  "despues": "const n = (wide && ps.length >= 1 && first) ? 2 : 1;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "579:12": {
+  "L": 579,
+  "antes": "const n = (wide && ps.length > 1 && first) ? 2 : 1;",
+  "despues": "const n = (wide && ps.length > 1 && first) ? 3 : 1;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "598:4": {
+  "L": 598,
+  "antes": "if (!opt.road) await this.continuation(ps.filter(p => p.t === 'C' && !p.dead), { mode: 'any', ids: ps.map(p =>",
+  "despues": "if (!opt.road) await this.continuation(ps.filter(p => p.t === 'C' || !p.dead), { mode: 'any', ids: ps.map(p =>",
+  "muerto": null
+ },
+ "617:7": {
+  "L": 617,
+  "antes": "const cand = this.at(loc, key, side).filter(p => p.t !== 'A');",
+  "despues": "const cand = this.at(loc, key, side).filter(p => p.t === 'A');",
+  "muerto": null
+ },
+ "620:7": {
+  "L": 620,
+  "antes": "while (n > 0 && this.at(loc, key, side).filter(p => p.t !== 'A').length) {",
+  "despues": "while (n > 0 && this.at(loc, key, side).filter(p => p.t === 'A').length) {",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "623:15": {
+  "L": 623,
+  "antes": "if (c.length > 1) { const r = await this.ask(side, { type: 'retreatReduce', title: `Retirada: elige la pieza q",
+  "despues": "if (c.length > 2) { const r = await this.ask(side, { type: 'retreatReduce', title: `Retirada: elige la pieza q",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "633:5": {
+  "L": 633,
+  "antes": "if (c.length > 1) { const r = await this.ask(side, { type: 'retreatReduce', title: 'Retirada: elige la infante",
+  "despues": "if (c.length > 1) { const r = await this.ask(side, { type: 'retreatReduce', title: 'Retirada: elige la infante",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "651:10": {
+  "L": 651,
+  "antes": "if (this.freeCount(side, M) - used < 1) continue;",
+  "despues": "if (this.freeCount(side, M) - used < 1)",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "665:4": {
+  "L": 665,
+  "antes": "if (free < queue.length && free > 0) {",
+  "despues": "if (free < queue.length || free > 0) {",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "681:6": {
+  "L": 681,
+  "antes": "if (side === 'A') p._ret = (p._ret || 0) + 1;",
+  "despues": "if (side !== 'A') p._ret = (p._ret || 0) + 1;",
+  "muerto": null
+ },
+ "711:6": {
+  "L": 711,
+  "antes": "return !!(p && !p.dead && p.side === side && p.bomb && p.bomb.turn === this.turnIdx() - 2 && p.loc != null && ",
+  "despues": "return !!(p && !p.dead && p.side !== side && p.bomb && p.bomb.turn === this.turnIdx() - 2 && p.loc != null && ",
+  "muerto": "scen.js"
+ },
+ "720:6": {
+  "L": 720,
+  "antes": "let c = targets.filter(t => t.pos === p.pos);",
+  "despues": "let c = targets.filter(t => t.pos !== p.pos);",
+  "muerto": null
+ },
+ "724:2": {
+  "L": 724,
+  "antes": "if (c.length > 1) { const r = await this.ask(opp, { type: 'bombReduce', title: `Bombardeo sobre ${M}: elige la",
+  "despues": "if (c.length >= 1) { const r = await this.ask(opp, { type: 'bombReduce', title: `Bombardeo sobre ${M}: elige l",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "724:15": {
+  "L": 724,
+  "antes": "if (c.length > 1) { const r = await this.ask(opp, { type: 'bombReduce', title: `Bombardeo sobre ${M}: elige la",
+  "despues": "if (c.length > 2) { const r = await this.ask(opp, { type: 'bombReduce', title: `Bombardeo sobre ${M}: elige la",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "746:14": {
+  "L": 746,
+  "antes": "const elig = ps.filter(p => p.s >= 2 && p.t !== 'A' && !(obstruct && p.t === 'C'));",
+  "despues": "const elig = ps.filter(p => p.s >= 1 && p.t !== 'A' && !(obstruct && p.t === 'C'));",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "769:12": {
+  "L": 769,
+  "antes": "const maxL = wide ? 2 : 1;",
+  "despues": "const maxL = wide ? 3 : 1;",
+  "muerto": "scen4.js"
+ },
+ "776:7": {
+  "L": 776,
+  "antes": "const aPool = this.at(loc, key, side).filter(p => !this.T.acted[p.id] && (side !== 'F' || p.org));",
+  "despues": "const aPool = this.at(loc, key, side).filter(p => !this.T.acted[p.id] && (side === 'F' || p.org));",
+  "muerto": "scen4.js"
+ },
+ "782:4": {
+  "L": 782,
+  "antes": "if (r && r.pieces) { aPieces = r.pieces.filter(id => aPool.some(p => p.id === id)).slice(0, 3); aLead = (r.lea",
+  "despues": "if (r || r.pieces) { aPieces = r.pieces.filter(id => aPool.some(p => p.id === id)).slice(0, 3); aLead = (r.lea",
+  "muerto": null
+ },
+ "782:6": {
+  "L": 782,
+  "antes": "if (r && r.pieces) { aPieces = r.pieces.filter(id => aPool.some(p => p.id === id)).slice(0, 3); aLead = (r.lea",
+  "despues": "if (r && r.pieces) { aPieces = r.pieces.filter(id => aPool.some(p => p.id !== id)).slice(0, 3); aLead = (r.lea",
+  "muerto": null
+ },
+ "799:6": {
+  "L": 799,
+  "antes": "const artC = D.filter(p => p.t === 'A' && !dLead.includes(p.id) && p.bombTurn !== this.turnIdx() - 1 && !this.",
+  "despues": "const artC = D.filter(p => p.t !== 'A' && !dLead.includes(p.id) && p.bombTurn !== this.turnIdx() - 1 && !this.",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "807:5": {
+  "L": 807,
+  "antes": "if (AL.length > 1) { const r2 = await this.ask(side, { type: 'artTarget', title: 'Defensa de artillería: elige",
+  "despues": "if (AL.length > 1) { const r2 = await this.ask(side, { type: 'artTarget', title: 'Defensa de artillería: elige",
+  "muerto": null
+ },
+ "817:7": {
+  "L": 817,
+  "antes": "const cOpts = D.filter(p => !p.dead && !dLead.includes(p.id) && p.s >= 2 && p.t !== 'A' && !(obstruct && p.t =",
+  "despues": "const cOpts = D.filter(p => !p.dead && !dLead.includes(p.id) && p.s >= 2 && p.t === 'A' && !(obstruct && p.t =",
+  "muerto": "scen3.js"
+ },
+ "843:4": {
+  "L": 843,
+  "antes": "aRed += CA.filter(p => !p.dead && p.t === 'C').length;",
+  "despues": "aRed += CA.filter(p => !p.dead || p.t === 'C').length;",
+  "muerto": "audit3.js scen 400 31"
+ },
+ "844:12": {
+  "L": 844,
+  "antes": "if (!attWins) { const curAS = AL.reduce((a, p) => a + (p.dead ? 0 : p.s), 0); if (-result >= curAS) aRed += AL",
+  "despues": "if (!attWins) { const curAS = AL.reduce((a, p) => a + (p.dead ? 0 : p.s), 0); if (-result >= curAS) aRed += AL",
+  "muerto": "scen4.js"
+ },
+ "886:2": {
+  "L": 886,
+  "antes": "await this.retreat(opp, Ld, { fromLoc: loc, wideMulti: wide && A.filter(p => !p.dead).length > 1, cause: 'assa",
+  "despues": "await this.retreat(opp, Ld, { fromLoc: loc, wideMulti: wide && A.filter(p => !p.dead).length >= 1, cause: 'ass",
+  "muerto": null
+ },
+ "886:15": {
+  "L": 886,
+  "antes": "await this.retreat(opp, Ld, { fromLoc: loc, wideMulti: wide && A.filter(p => !p.dead).length > 1, cause: 'assa",
+  "despues": "await this.retreat(opp, Ld, { fromLoc: loc, wideMulti: wide && A.filter(p => !p.dead).length > 2, cause: 'assa",
+  "muerto": null
+ },
+ "908:7": {
+  "L": 908,
+  "antes": "if (this.T.side !== 'F' || this.T.cmds < 1) return null;",
+  "despues": "if (this.T.side === 'F' || this.T.cmds < 1) return null;",
+  "muerto": null
+ },
+ "933:4": {
+  "L": 933,
+  "antes": "if (typeof module !== 'undefined' && module.exports) module.exports = Game; else root.TAMGame = Game;",
+  "despues": "if (typeof module !== 'undefined' || module.exports) module.exports = Game; else root.TAMGame = Game;",
+  "muerto": null
+ },
+ "934:7": {
+  "L": 934,
+  "antes": "})(typeof window !== 'undefined' ? window : globalThis);",
+  "despues": "})(typeof window === 'undefined' ? window : globalThis);",
+  "muerto": "scen.js"
+ }
+}
