@@ -13,7 +13,7 @@ let rs = SEED; const rnd = () => { rs = (rs * 1664525 + 1013904223) >>> 0; retur
 (async () => {
   const shipped = AIm.loadParams(globalThis.TAMPRE);
   let params = clone(shipped), archive = [], st = { b: { A: 0, F: 0 }, g: 0 };
-  if (RESUME && fs.existsSync('liga_params.json')) { params = AIm.loadParams(JSON.parse(fs.readFileSync('liga_params.json'))); const pb = JSON.parse(fs.readFileSync('liga_poblacion.json')); archive = pb.archive.map(a => ({ gen: a.gen, p: AIm.loadParams(a.p) })); st = pb.st; }
+  if (RESUME && fs.existsSync((process.env.OUT||'liga')+'_params.json')) { params = AIm.loadParams(JSON.parse(fs.readFileSync((process.env.OUT||'liga')+'_params.json'))); const pb = JSON.parse(fs.readFileSync((process.env.OUT||'liga')+'_poblacion.json')); archive = pb.archive.map(a => ({ gen: a.gen, p: AIm.loadParams(a.p) })); st = pb.st; }
   if (!archive.length) archive.push({ gen: params.gen || 0, p: clone(params) });
   const fixed = { prior: AIm.loadParams(null), agresiva: variant(shipped, { adv: 2.5, east: 2.5, bomb: 2, art: 2 }), defensiva: variant(shipped, { adv: 0.2, east: 0.2, block: 2.5, front: 2.5, thr: 2 }) };
   const stats = {}; const bump = (k, w, ent, pas) => { const o = stats[k] || (stats[k] = { n: 0, w: 0 }); o.n++; o.w += w ? 1 : 0; };
@@ -36,8 +36,8 @@ let rs = SEED; const rnd = () => { rs = (rs * 1664525 + 1013904223) >>> 0; retur
     for (const t of res.trace) if (t.k === 'act') { actN++; if (t.c === t.F.length - 1) passN++; }
     if (st.g % CFG.snapEvery === 0) { archive.push({ gen: params.gen, p: clone(params) }); if (archive.length > CFG.maxArchive) archive.splice(1 + Math.floor(rnd() * (archive.length - 5)), 1); }
     if ((i + 1) % 50 === 0 || i === N - 1) {
-      fs.writeFileSync('liga_params.json', JSON.stringify({ v: 3, gen: params.gen, theta: params.theta }));
-      fs.writeFileSync('liga_poblacion.json', JSON.stringify({ st, archive: archive.map(a => ({ gen: a.gen, p: { v: 3, gen: a.p.gen, theta: a.p.theta } })) }));
+      fs.writeFileSync((process.env.OUT||'liga')+'_params.json', JSON.stringify({ v: 3, gen: params.gen, theta: params.theta }));
+      fs.writeFileSync((process.env.OUT||'liga')+'_poblacion.json', JSON.stringify({ st, archive: archive.map(a => ({ gen: a.gen, p: { v: 3, gen: a.p.gen, theta: a.p.theta } })) }));
       const out = { partidas: i + 1, gen: params.gen, seg: Math.round((Date.now() - t0) / 1000), archivo: archive.length, pasesAct: +(passN / Math.max(1, actN)).toFixed(3), win: Object.fromEntries(Object.entries(stats).map(([k, v]) => [k, `${v.w}/${v.n}`])), cfg: CFG };
       console.log(JSON.stringify(out));
     }
