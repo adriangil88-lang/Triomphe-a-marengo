@@ -1,26 +1,22 @@
-name: Publicar en GitHub Pages
+name: Sellar versión de la app
+# Pages sirve la rama main tal cual. Este flujo regenera index.html + sw.js (versión sellada con la huella del contenido)
+# cuando cambia el juego o la carpeta pwa/, también si se edita desde la web de GitHub.
 on:
   push:
     branches: [main]
+    paths: ['tam_offline.html', 'pwa/**', 'construir_pwa.py']
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
-  id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: true
+  contents: write
 jobs:
-  deploy:
+  sellar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.d.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 construir_pwa.py _site
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: d
-        uses: actions/deploy-pages@v4
+      - run: python3 construir_pwa.py .
+      - name: Subir si cambió
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Sellar versión de la app [skip ci]" && git push)
