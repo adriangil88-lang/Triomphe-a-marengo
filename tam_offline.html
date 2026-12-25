@@ -391,15 +391,15 @@ function create(o) {
   let renderer;
   try { renderer = new T.WebGLRenderer({ canvas, antialias: Q.aa, powerPreference: 'high-performance', alpha: false }); }
   catch (e) { canvas.remove(); return null; }
-  renderer.outputEncoding = T.sRGBEncoding; renderer.toneMapping = T.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+  renderer.outputEncoding = T.sRGBEncoding; renderer.toneMapping = T.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.88;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap;
   const maxAniso = renderer.capabilities.getMaxAnisotropy();
   const scene = new T.Scene(); scene.background = new T.Color(0x1b2a20);
   const cam = new T.PerspectiveCamera(38, 1, 20, 40000);
 
   /* ---------- lights ---------- */
-  const hemi = new T.HemisphereLight(0xfff4e0, 0x2a3a2e, 0.85); scene.add(hemi);
-  const sun = new T.DirectionalLight(0xfff0d6, 1.05); sun.position.set(W * 0.15, 1900, H * 1.1); sun.target.position.set(W / 2, 0, H / 2); sun.castShadow = true;
+  const hemi = new T.HemisphereLight(0xfff4e0, 0x2a3a2e, 0.62); scene.add(hemi);
+  const sun = new T.DirectionalLight(0xfff0d6, 0.82); sun.position.set(W * 0.15, 1900, H * 1.1); sun.target.position.set(W / 2, 0, H / 2); sun.castShadow = true;
   Object.assign(sun.shadow.camera, { left: -W * 0.62, right: W * 0.62, top: H * 0.62, bottom: -H * 0.62, near: 100, far: 5000 }); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 1.2;
   scene.add(sun, sun.target);
   function applyQ() {
@@ -418,7 +418,7 @@ function create(o) {
   table.rotation.x = -Math.PI / 2; table.position.set(W / 2, -16, H / 2); table.receiveShadow = true; scene.add(table);
   const boardTex = tex(o.board, true); boardTex.generateMipmaps = true; boardTex.minFilter = T.LinearMipmapLinearFilter;
   const side = new T.MeshStandardMaterial({ color: 0x3a2d1f, roughness: 0.9 });
-  const bTop = new T.MeshStandardMaterial({ map: boardTex, roughness: 0.92, metalness: 0 });
+  const bTop = new T.MeshStandardMaterial({ map: boardTex, roughness: 1, metalness: 0, color: 0xdcd8cc });
   const board = new T.Mesh(new T.BoxGeometry(W, 16, H), [side, side, bTop, side, side, side]);
   board.position.set(W / 2, -8, H / 2); board.receiveShadow = true; board.castShadow = false; scene.add(board);
 
@@ -433,13 +433,13 @@ function create(o) {
     const t = new T.Texture(); const img = new Image(); img.onload = () => { t.image = img; t.needsUpdate = true; need(); }; img.src = o.SPR[key];
     t.encoding = T.sRGBEncoding; t.anisotropy = Math.min(Q.aniso, maxAniso); t.minFilter = T.LinearMipmapLinearFilter; return (texCache[key] = t);
   }
-  const woodA = new T.MeshStandardMaterial({ color: 0xb02a22, roughness: 0.6 }), woodF = new T.MeshStandardMaterial({ color: 0x1e5f94, roughness: 0.6 });
+  const woodA = new T.MeshStandardMaterial({ color: 0xb02a22, roughness: 0.8 }), woodF = new T.MeshStandardMaterial({ color: 0x1e5f94, roughness: 0.8 });
   const BH = 15;
   const meshes = {};   // pid -> {m, tx,tz, ty, ring, dis, bomb, key}
   function mkPiece(p) {
     const d = o.dims(p.side); const geo = new T.BoxGeometry(d.w, BH, d.h);
     const wood = p.side === 'F' ? woodF : woodA;
-    const top = new T.MeshStandardMaterial({ map: sprTex('FRback'), roughness: 0.55 });
+    const top = new T.MeshStandardMaterial({ map: sprTex('FRback'), roughness: 0.8 });
     const m = new T.Mesh(geo, [wood, wood, top, wood, wood, wood]); m.castShadow = true; m.receiveShadow = true; m.userData.pid = p.id;
     gPieces.add(m); pickables.push(m);
     const ring = new T.Mesh(new T.RingGeometry(Math.max(d.w, d.h) * 0.0 + 1, 2, 4), new T.MeshBasicMaterial({ color: 0xffd34d, side: T.DoubleSide, transparent: true, opacity: 0.95, depthTest: false }));
@@ -540,7 +540,7 @@ function create(o) {
   /* ---------- morale tokens (committed discs on the map, uncommitted rows by the board), time token ---------- */
   const tokGeo = new T.CylinderGeometry(15, 15, 6, 32);
   const tokTex = { A: o.tokA ? tex(o.tokA, true) : null, F: o.tokF ? tex(o.tokF, true) : null };
-  const tokMat = s => new T.MeshStandardMaterial({ color: tokTex[s] ? 0xffffff : (s === 'A' ? 0xa80d1c : 0x0b5373), map: tokTex[s], roughness: 0.45 });
+  const tokMat = s => new T.MeshStandardMaterial({ color: tokTex[s] ? 0xffffff : (s === 'A' ? 0xa80d1c : 0x0b5373), map: tokTex[s], roughness: 0.78 });
   const tm = { A: tokMat('A'), F: tokMat('F') };
   let clockMesh = null;
   function drawTokens() {
